@@ -3,6 +3,7 @@
   "level": "year6",
   "topic": "emotions",
   "decoys": "none",
+  "wrongChoices": "question",
   "note": "PROTOTYPE - not merged into database.json. Human review required.",
   "orderedBy": "stage ascending, then fine difficulty (easiest first)",
   "stageLegend": {
@@ -136,13 +137,18 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year6_emotions.json",
   "tasks": [
     {
-      "id": "st_year6_emotions_009",
+      "id": "st_year6_emotions_010",
       "level": "year6",
       "topic": "emotions",
       "imageId": "img945",
       "image": "koleksigambar/basic_year6_emotions_scream.webp",
       "sourceSentenceId": "s003",
       "original": "His terrified reaction shows a strong feeling of panic.",
+      "translation": {
+        "ms": "Reaksi ketakutannya menunjukkan perasaan panik yang kuat.",
+        "zh": "他惊恐的反应显示出强烈的恐慌感。",
+        "iba": "Reaksi takut amat iya nunjukka perasa takut kelalu ti kering."
+      },
       "kernel": "His reaction shows.",
       "parts": [
         {
@@ -190,6 +196,17 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "under the pale sky",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "near the green bushes",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -208,6 +225,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "near the green bushes",
+              "reason": "question"
+            },
+            {
+              "text": "badly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -240,13 +268,18 @@
       "order": 1
     },
     {
-      "id": "st_year6_emotions_008",
+      "id": "st_year6_emotions_009",
       "level": "year6",
       "topic": "emotions",
       "imageId": "img945",
       "image": "koleksigambar/basic_year6_emotions_scream.webp",
       "sourceSentenceId": "s002",
       "original": "Something sudden must have startled him badly.",
+      "translation": {
+        "ms": "Sesuatu yang tiba-tiba pasti telah mengejutkannya dengan teruk.",
+        "zh": "一定是有什么突发状况把他吓坏了。",
+        "iba": "Utai ti enda dumaka pasti ngasuh iya tekenyit amat."
+      },
       "kernel": "Something must have startled.",
       "parts": [
         {
@@ -292,6 +325,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "badly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "loudly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -311,6 +356,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "badly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "near the green bushes",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -329,6 +385,13 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a few minutes",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -371,6 +434,11 @@
       "image": "koleksigambar/basic_year6_emotions_embarrassed.webp",
       "sourceSentenceId": "s003",
       "original": "A small sweat drop appears above her head.",
+      "translation": {
+        "ms": "Setitik peluh kecil muncul di atas kepalanya.",
+        "zh": "一滴小汗珠出现在她的头顶上方。",
+        "iba": "Sitit peluh mit pansut ba atas pala iya."
+      },
       "kernel": "A sweat drop appears.",
       "parts": [
         {
@@ -412,6 +480,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "above her head",
+              "reason": "question"
+            },
+            {
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -430,6 +509,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "her red cheeks",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -466,6 +557,11 @@
       "image": "koleksigambar/basic_year6_emotions_astonished.webp",
       "sourceSentenceId": "s004",
       "original": "Something astonishing has just happened in the room.",
+      "translation": {
+        "ms": "Sesuatu yang menakjubkan baru sahaja berlaku di dalam bilik itu.",
+        "zh": "刚才房间里发生了一件令人震惊的事。",
+        "iba": "Utai ti alit ati baru nya nyadi dalam bilik nya."
+      },
       "kernel": "Something has just happened.",
       "parts": [
         {
@@ -513,6 +609,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "in the room",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "suddenly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -531,6 +639,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "astonishing",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "both arms",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -567,6 +687,11 @@
       "image": "koleksigambar/basic_year6_emotions_astonished.webp",
       "sourceSentenceId": "s002",
       "original": "He throws his hands up in surprise.",
+      "translation": {
+        "ms": "Dia mengangkat kedua-dua belah tangannya kerana terkejut.",
+        "zh": "他惊讶地举起双手。",
+        "iba": "Iya ngangkat dua leman iya ketegal kejut."
+      },
       "kernel": "He throws up.",
       "parts": [
         {
@@ -608,6 +733,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "in surprise",
+              "reason": "question"
+            },
+            {
+              "text": "in the room",
+              "reason": "question",
+              "answers": "where"
+            }
           ]
         },
         {
@@ -626,6 +762,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "his hands",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "suddenly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -672,6 +820,11 @@
       "image": "koleksigambar/basic_year6_emotions_astonished.webp",
       "sourceSentenceId": "s003",
       "original": "His eyes open wide with amazement.",
+      "translation": {
+        "ms": "Matanya terbeliak luas kerana kagum.",
+        "zh": "他的眼睛因惊叹而睁得大大的。",
+        "iba": "Mata iya kembuh besai ketegal sitok ati."
+      },
       "kernel": "Eyes open wide.",
       "parts": [
         {
@@ -709,6 +862,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "with amazement",
+              "reason": "question"
+            },
+            {
+              "text": "in the room",
+              "reason": "question",
+              "answers": "where"
+            }
           ]
         },
         {
@@ -727,6 +891,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "his hands",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because such a surprise feels amazing",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -763,6 +939,11 @@
       "image": "koleksigambar/basic_year6_emotions_embarrassed.webp",
       "sourceSentenceId": "s004",
       "original": "She peeks out shyly between her fingers.",
+      "translation": {
+        "ms": "Dia mengintai dengan malu-malu di celah jarinya.",
+        "zh": "她害羞地从指缝间偷看。",
+        "iba": "Iya ngintai enggau malu ari selat jari iya."
+      },
       "kernel": "She peeks out.",
       "parts": [
         {
@@ -800,6 +981,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "her red cheeks",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because she feels embarrassed",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -818,6 +1011,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "shyly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "after the mistake",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -854,13 +1059,18 @@
       "order": 7
     },
     {
-      "id": "st_year6_emotions_010",
+      "id": "st_year6_emotions_011",
       "level": "year6",
       "topic": "emotions",
       "imageId": "img945",
       "image": "koleksigambar/basic_year6_emotions_scream.webp",
       "sourceSentenceId": "s004",
       "original": "It takes a few minutes before he can calm down completely.",
+      "translation": {
+        "ms": "Ia mengambil masa beberapa minit sebelum dia dapat bertenang sepenuhnya.",
+        "zh": "过了几分钟他才能完全平静下来。",
+        "iba": "Makai sekeda minit sebelum iya ulih lantang baru penuh."
+      },
       "kernel": "It takes.",
       "parts": [
         {
@@ -898,6 +1108,17 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "near the green bushes",
+              "reason": "question"
+            },
+            {
+              "text": "loudly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -916,6 +1137,13 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a few minutes",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -955,13 +1183,18 @@
       "order": 8
     },
     {
-      "id": "st_year6_emotions_011",
+      "id": "st_year6_emotions_012",
       "level": "year6",
       "topic": "emotions",
       "imageId": "img945",
       "image": "koleksigambar/basic_year6_emotions_scream.webp",
       "sourceSentenceId": "s005",
       "original": "Under the pale sky, the frightened young boy shouts loudly near the green bushes.",
+      "translation": {
+        "ms": "Di bawah langit yang pucat itu, budak lelaki muda yang ketakutan itu menjerit dengan kuat berhampiran pokok renek hijau.",
+        "zh": "在苍白的天空下，那个受惊的小男孩在绿色灌木旁大声喊叫。",
+        "iba": "Ba baruh langit ti lasi nya, anak lelaki biak ti takut nya nyawa enggau inggar semak kayu mit gadong."
+      },
       "kernel": "The boy shouts.",
       "parts": [
         {
@@ -1015,6 +1248,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "frightened",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "terrified",
+              "reason": "question",
+              "answers": "whatkind"
+            }
           ]
         },
         {
@@ -1033,6 +1278,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "loudly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "badly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -1053,6 +1310,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "under the pale sky",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "badly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1072,6 +1341,13 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "a few minutes",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1090,6 +1366,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "badly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1129,6 +1417,11 @@
       "image": "koleksigambar/basic_year6_emotions_embarrassed.webp",
       "sourceSentenceId": "s002",
       "original": "Her cheeks turn pink as she blushes.",
+      "translation": {
+        "ms": "Pipinya bertukar merah jambu semasa dia tersipu-sipu.",
+        "zh": "她脸红时，脸颊变成了粉红色。",
+        "iba": "Pipi iya nyadi abang muda maya iya mansau muka."
+      },
       "kernel": "Cheeks turn pink.",
       "parts": [
         {
@@ -1166,6 +1459,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because she feels embarrassed",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "shyly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1184,6 +1489,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "shy",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "little",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1213,6 +1530,281 @@
       "order": 10
     },
     {
+      "id": "st_year6_emotions_008",
+      "level": "year6",
+      "topic": "emotions",
+      "imageId": "img944",
+      "image": "koleksigambar/basic_year6_emotions_embarrassed.webp",
+      "sourceSentenceId": "s005",
+      "original": "After the mistake, the shy little girl quickly covers her red cheeks because she feels embarrassed.",
+      "translation": {
+        "ms": "Selepas kesilapan itu, budak perempuan kecil yang pemalu itu dengan cepat menutup pipinya yang merah kerana dia berasa malu.",
+        "zh": "犯错之后，那个害羞的小女孩迅速捂住她红红的脸颊，因为她感到很尴尬。",
+        "iba": "Udah salah, anak indu mit ti malu nya enggau jampat nutup pipi iya ti mansau laban iya ngasaika malu."
+      },
+      "kernel": "The girl covers.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "girl"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "covers"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after the mistake",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because she feels embarrassed",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "her red cheeks",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "shy",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after the mistake",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "shyly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "little",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "shyly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "quickly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because she feels embarrassed",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "her red cheeks",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "her red cheeks",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "between her fingers",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because she feels embarrassed",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "cheek"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 20.6,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 3.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year6 would normally show at once (3)"
+      ],
+      "order": 11
+    },
+    {
       "id": "st_year6_emotions_004",
       "level": "year6",
       "topic": "emotions",
@@ -1220,6 +1812,11 @@
       "image": "koleksigambar/basic_year6_emotions_astonished.webp",
       "sourceSentenceId": "s005",
       "original": "After the big news, the astonished young child suddenly lifts both arms because such a surprise feels amazing.",
+      "translation": {
+        "ms": "Selepas berita besar itu, kanak-kanak muda yang terpegun itu mengangkat kedua-dua belah tangannya secara tiba-tiba kerana kejutan seperti itu terasa sangat menakjubkan.",
+        "zh": "听到那个大消息后，惊讶的小孩突然举起双臂，因为这样的惊喜实在太棒了。",
+        "iba": "Udah berita besai nya, anak mit ti alit ati nya ngangkat duai belah jari iya enggau pegai laban utai ti ngenjuk ati baka nya berasai manah bendar."
+      },
       "kernel": "The child lifts.",
       "parts": [
         {
@@ -1281,6 +1878,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because such a surprise feels amazing",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "his hands",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1299,6 +1908,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after the big news",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "in surprise",
+              "reason": "question"
             }
           ]
         },
@@ -1319,6 +1939,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because such a surprise feels amazing",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "in the room",
+              "reason": "question",
+              "answers": "where"
+            }
           ]
         },
         {
@@ -1337,6 +1969,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "both arms",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "his hands",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -1357,6 +2001,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "suddenly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "in surprise",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -1375,6 +2030,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "his hands",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1409,7 +2076,7 @@
       "warnings": [
         "6 slots - more than year6 would normally show at once (3)"
       ],
-      "order": 11
+      "order": 12
     }
   ]
 }

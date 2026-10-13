@@ -3,6 +3,7 @@
   "level": "year4",
   "topic": "history",
   "decoys": "none",
+  "wrongChoices": "question",
   "note": "PROTOTYPE - not merged into database.json. Human review required.",
   "orderedBy": "stage ascending, then fine difficulty (easiest first)",
   "stageLegend": {
@@ -136,13 +137,18 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_history.json",
   "tasks": [
     {
-      "id": "st_year4_history_009",
+      "id": "st_year4_history_011",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
       "image": "koleksigambar/basic_year4_history_poor.webp",
       "sourceSentenceId": "s003",
       "original": "He owns only one empty basket.",
+      "translation": {
+        "ms": "Dia hanya mempunyai satu bakul yang kosong.",
+        "zh": "他只拥有一个空篮子。",
+        "iba": "Iya semina bisi siti raga ti kosong."
+      },
       "kernel": "He owns.",
       "parts": [
         {
@@ -175,6 +181,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he has no food",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "outside his small hut",
+              "reason": "question"
             }
           ]
         }
@@ -213,13 +230,18 @@
       "order": 1
     },
     {
-      "id": "st_year4_history_005",
+      "id": "st_year4_history_006",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
       "image": "koleksigambar/basic_year4_history_greedy.webp",
       "sourceSentenceId": "s002",
       "original": "She refuses to share her gold with her friend.",
+      "translation": {
+        "ms": "Dia enggan berkongsi emasnya dengan kawannya.",
+        "zh": "她拒绝和朋友分享她的金子。",
+        "iba": "Iya nulak beguna sama emas iya enggau kawan iya."
+      },
       "kernel": "She refuses to share with her friend.",
       "parts": [
         {
@@ -252,6 +274,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "because she wants everything",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -290,13 +324,18 @@
       "order": 2
     },
     {
-      "id": "st_year4_history_010",
+      "id": "st_year4_history_012",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
       "image": "koleksigambar/basic_year4_history_poor.webp",
       "sourceSentenceId": "s004",
       "original": "The hut has a straw roof and a wooden door.",
+      "translation": {
+        "ms": "Pondok itu mempunyai bumbung jerami dan pintu kayu.",
+        "zh": "这间小屋有一个稻草屋顶和一扇木门。",
+        "iba": "Langkau nya bisi atap jerami sereta pintu kayu."
+      },
       "kernel": "The hut has.",
       "parts": [
         {
@@ -329,6 +368,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "outside his small hut",
+              "reason": "question"
+            },
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -367,13 +417,18 @@
       "order": 3
     },
     {
-      "id": "st_year4_history_006",
+      "id": "st_year4_history_007",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
       "image": "koleksigambar/basic_year4_history_greedy.webp",
       "sourceSentenceId": "s004",
       "original": "Greedy people do not like to share.",
+      "translation": {
+        "ms": "Orang yang tamak tidak suka berkongsi.",
+        "zh": "贪婪的人不喜欢分享。",
+        "iba": "Orang ti gaduh enda rindu beguna sama."
+      },
       "kernel": "People do not like to share.",
       "parts": [
         {
@@ -402,6 +457,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after the game",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -437,6 +504,11 @@
       "image": "koleksigambar/basic_year4_history_alive.webp",
       "sourceSentenceId": "s004",
       "original": "New life begins when a chick comes alive.",
+      "translation": {
+        "ms": "Kehidupan baharu bermula apabila anak ayam menjadi hidup.",
+        "zh": "当小鸡活过来时，新生命就开始了。",
+        "iba": "Idup baru berumban lebuh anak manuk nyadi idup."
+      },
       "kernel": "Life begins when a chick comes alive.",
       "parts": [
         {
@@ -465,6 +537,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it has just hatched",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "in the morning",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -500,6 +584,11 @@
       "image": "koleksigambar/basic_year4_history_alive.webp",
       "sourceSentenceId": "s001",
       "original": "The little chick is alive and full of energy.",
+      "translation": {
+        "ms": "Anak ayam kecil itu hidup dan penuh tenaga.",
+        "zh": "这只小鸡活着，充满了活力。",
+        "iba": "Anak manuk mit nya idup sereta penuh kering."
+      },
       "kernel": "The chick is alive and full of energy.",
       "parts": [
         {
@@ -539,6 +628,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because it has just hatched",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         }
       ],
@@ -568,13 +669,18 @@
       "order": 6
     },
     {
-      "id": "st_year4_history_013",
+      "id": "st_year4_history_016",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
       "image": "koleksigambar/basic_year4_history_pyramid.webp",
       "sourceSentenceId": "s003",
       "original": "Palm trees grow near the sandy base of the pyramid.",
+      "translation": {
+        "ms": "Pokok-pokok kelapa tumbuh berhampiran tapak berpasir piramid itu.",
+        "zh": "棕榈树生长在金字塔沙质的地基附近。",
+        "iba": "Pun kelapa tumbuh semak pengkalan piramid ti bepasir nya."
+      },
       "kernel": "Palm trees grow.",
       "parts": [
         {
@@ -614,6 +720,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "on sunny days",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "a tall camel",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         }
       ],
@@ -648,13 +766,18 @@
       "order": 7
     },
     {
-      "id": "st_year4_history_020",
+      "id": "st_year4_history_024",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
       "image": "koleksigambar/basic_year4_history_wrap.webp",
       "sourceSentenceId": "s003",
       "original": "This ancient ritual took many days to complete.",
+      "translation": {
+        "ms": "Ritual purba ini mengambil masa berhari-hari untuk disempurnakan.",
+        "zh": "这个古老的仪式需要好几天才能完成。",
+        "iba": "Adat lama tu makai mayuh hari kena disempurnaka."
+      },
       "kernel": "This ritual took to complete.",
       "parts": [
         {
@@ -696,6 +819,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because the pharaoh needs protection",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "during the ritual",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -714,6 +849,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "on the stone bench",
+              "reason": "question"
             }
           ]
         }
@@ -746,13 +892,18 @@
       "order": 8
     },
     {
-      "id": "st_year4_history_012",
+      "id": "st_year4_history_015",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
       "image": "koleksigambar/basic_year4_history_pyramid.webp",
       "sourceSentenceId": "s002",
       "original": "Ancient workers constructed the pyramid using huge stone blocks.",
+      "translation": {
+        "ms": "Pekerja purba membina piramid itu menggunakan blok batu yang besar.",
+        "zh": "古代工人用巨大的石块建造了金字塔。",
+        "iba": "Sida gawai lama ngaga piramid nya ngena blok batu ti besai."
+      },
       "kernel": "Workers constructed.",
       "parts": [
         {
@@ -790,6 +941,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "on sunny days",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "because the hot sand tires everyone",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -808,6 +971,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "near the sandy base of the pyramid",
+              "reason": "question"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -840,13 +1014,18 @@
       "order": 9
     },
     {
-      "id": "st_year4_history_017",
+      "id": "st_year4_history_020",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
       "image": "koleksigambar/basic_year4_history_rich.webp",
       "sourceSentenceId": "s004",
       "original": "Rich people often have many valuable things.",
+      "translation": {
+        "ms": "Orang kaya selalunya mempunyai banyak barang berharga.",
+        "zh": "富人常常拥有许多贵重的东西。",
+        "iba": "Orang kaya suah mai mayuh utai ti berega."
+      },
       "kernel": "People have.",
       "parts": [
         {
@@ -892,6 +1071,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "beside his treasure chest",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -911,6 +1101,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "many valuable things",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -929,6 +1131,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -962,13 +1176,18 @@
       "order": 10
     },
     {
-      "id": "st_year4_history_008",
+      "id": "st_year4_history_010",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
       "image": "koleksigambar/basic_year4_history_poor.webp",
       "sourceSentenceId": "s001",
       "original": "The poor man stands outside his small hut.",
+      "translation": {
+        "ms": "Lelaki miskin itu berdiri di luar pondok kecilnya.",
+        "zh": "这个贫穷的男人站在他的小屋外面。",
+        "iba": "Lelaki seranta nya bediri ari luar langkau mit iya."
+      },
       "kernel": "The man stands.",
       "parts": [
         {
@@ -1010,6 +1229,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "outside his small hut",
+              "reason": "question"
+            },
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1028,6 +1258,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "poor",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "thin",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1057,13 +1299,18 @@
       "order": 11
     },
     {
-      "id": "st_year4_history_015",
+      "id": "st_year4_history_018",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
       "image": "koleksigambar/basic_year4_history_rich.webp",
       "sourceSentenceId": "s001",
       "original": "The rich man smiles beside his treasure chest.",
+      "translation": {
+        "ms": "Lelaki kaya itu tersenyum di sisi peti harta karunnya.",
+        "zh": "这位富有的男人在他的宝箱旁微笑。",
+        "iba": "Lelaki kaya nya tesenyum semak peti reta karun iya."
+      },
       "kernel": "The man smiles.",
       "parts": [
         {
@@ -1105,6 +1352,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "beside his treasure chest",
+              "reason": "question"
+            },
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -1123,6 +1381,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "rich",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "his open chest",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1152,13 +1422,18 @@
       "order": 12
     },
     {
-      "id": "st_year4_history_004",
+      "id": "st_year4_history_005",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
       "image": "koleksigambar/basic_year4_history_greedy.webp",
       "sourceSentenceId": "s001",
       "original": "The greedy girl hugs the pile of coins tightly.",
+      "translation": {
+        "ms": "Budak perempuan yang tamak itu mendakap timbunan syiling itu erat-erat.",
+        "zh": "贪婪的女孩紧紧抱住那堆硬币。",
+        "iba": "Anak indu ti gaduh nya ngempok timbunan duit besi nya rapat."
+      },
       "kernel": "The girl hugs.",
       "parts": [
         {
@@ -1204,6 +1479,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "after the game",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -1223,6 +1510,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "after the game",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -1241,6 +1540,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the pile of coins",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because she wants everything",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1281,6 +1592,11 @@
       "image": "koleksigambar/basic_year4_history_alive.webp",
       "sourceSentenceId": "s003",
       "original": "The chick stretches its wings in the sunlight.",
+      "translation": {
+        "ms": "Anak ayam itu meregangkan sayapnya di bawah cahaya matahari.",
+        "zh": "小鸡在阳光下伸展它的翅膀。",
+        "iba": "Anak manuk nya ngangkatka kepak iya ba penampak mata hari."
+      },
       "kernel": "The chick stretches.",
       "parts": [
         {
@@ -1318,6 +1634,17 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "in the sunlight",
+              "reason": "question"
+            },
+            {
+              "text": "because it has just hatched",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -1336,6 +1663,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "its wings",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "in the morning",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -1375,13 +1714,18 @@
       "order": 14
     },
     {
-      "id": "st_year4_history_011",
+      "id": "st_year4_history_014",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
       "image": "koleksigambar/basic_year4_history_pyramid.webp",
       "sourceSentenceId": "s001",
       "original": "The massive pyramid stands in the middle of the desert.",
+      "translation": {
+        "ms": "Piramid yang besar itu berdiri di tengah-tengah gurun.",
+        "zh": "巨大的金字塔矗立在沙漠中央。",
+        "iba": "Piramid ti besai amat nya bediri di tengah gurun."
+      },
       "kernel": "The pyramid stands.",
       "parts": [
         {
@@ -1429,6 +1773,17 @@
               "source": "authored",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "in the middle of the desert",
+              "reason": "question"
+            },
+            {
+              "text": "because the hot sand tires everyone",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -1447,6 +1802,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "massive",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "a tall camel",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1476,13 +1843,18 @@
       "order": 15
     },
     {
-      "id": "st_year4_history_016",
+      "id": "st_year4_history_019",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
       "image": "koleksigambar/basic_year4_history_rich.webp",
       "sourceSentenceId": "s003",
       "original": "He wears fine purple robes with golden trim.",
+      "translation": {
+        "ms": "Dia memakai jubah ungu yang indah bertepi emas.",
+        "zh": "他穿着饰有金边的华丽紫色长袍。",
+        "iba": "Iya makai jubah ungu ti manah bekaki emas."
+      },
       "kernel": "He wears.",
       "parts": [
         {
@@ -1520,6 +1892,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "with golden trim",
+              "reason": "question"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1538,6 +1921,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "many valuable things",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1577,13 +1972,18 @@
       "order": 16
     },
     {
-      "id": "st_year4_history_019",
+      "id": "st_year4_history_023",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
       "image": "koleksigambar/basic_year4_history_wrap.webp",
       "sourceSentenceId": "s002",
       "original": "He gently wraps each bandage in careful order.",
+      "translation": {
+        "ms": "Dia dengan lembut membalut setiap perban mengikut susunan yang teliti.",
+        "zh": "他按顺序轻柔地缠好每一条绷带。",
+        "iba": "Iya nyalut genap perban enggau lembut nitih atur."
+      },
       "kernel": "He wraps.",
       "parts": [
         {
@@ -1641,6 +2041,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "each bandage",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "many days",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1660,6 +2072,17 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "in careful order",
+              "reason": "question"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1678,6 +2101,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "during the ritual",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -1718,13 +2153,18 @@
       "order": 17
     },
     {
-      "id": "st_year4_history_018",
+      "id": "st_year4_history_022",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
       "image": "koleksigambar/basic_year4_history_wrap.webp",
       "sourceSentenceId": "s001",
       "original": "The servant carefully wraps the body on the stone bench.",
+      "translation": {
+        "ms": "Hamba itu dengan berhati-hati membalut jasad itu di atas bangku batu.",
+        "zh": "仆人小心翼翼地在石凳上包裹身体。",
+        "iba": "Ulun nya nyalut tubuh nya atas bangku batu enggau bejaga-jaga."
+      },
       "kernel": "The servant wraps.",
       "parts": [
         {
@@ -1782,6 +2222,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "the body",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a long bandage",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1801,6 +2253,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "on the stone bench",
+              "reason": "question"
+            },
+            {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1819,6 +2282,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the body",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "ancient",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1859,13 +2334,18 @@
       "order": 18
     },
     {
-      "id": "st_year4_history_021",
+      "id": "st_year4_history_025",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
       "image": "koleksigambar/basic_year4_history_wrap.webp",
       "sourceSentenceId": "s004",
       "original": "Jars and bowls stand beside the bench during the ritual.",
+      "translation": {
+        "ms": "Balang dan mangkuk diletakkan di sisi bangku itu semasa ritual itu.",
+        "zh": "仪式期间，罐子和碗放在长凳旁边。",
+        "iba": "Balang enggau mangkuk diengkah semak bangku nya maya adat nya."
+      },
       "kernel": "Jars and bowls stand.",
       "parts": [
         {
@@ -1903,6 +2383,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "during the ritual",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1921,6 +2413,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because the pharaoh needs protection",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "many days",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1957,13 +2461,18 @@
       "order": 19
     },
     {
-      "id": "st_year4_history_007",
+      "id": "st_year4_history_009",
       "level": "year4",
       "topic": "history",
       "imageId": "img711",
       "image": "koleksigambar/basic_year4_history_mummy.webp",
       "sourceSentenceId": "s005",
       "original": "In the stone tomb, the small royal mummy stands quietly beside a golden coffin.",
+      "translation": {
+        "ms": "Di dalam makam batu itu, mumia diraja yang kecil itu berdiri dengan senyap di sebelah sebuah keranda keemasan.",
+        "zh": "在石砌的墓室里，那具小小的王室木乃伊静静地立在金色的棺椁旁边。",
+        "iba": "Ba dalam kubur batu nya, mumi raja ti mit nya bediri enggau senyap ba sebelah peti mati ti kuning emas."
+      },
       "kernel": "The mummy stands.",
       "parts": [
         {
@@ -2017,6 +2526,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "royal",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
           ]
         },
         {
@@ -2036,6 +2557,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "in the stone tomb",
+              "reason": "question"
+            },
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -2054,6 +2586,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "beside a golden coffin",
+              "reason": "question"
+            },
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2093,6 +2636,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "royal",
+              "reason": "question",
+              "answers": "whatkind"
+            }
           ]
         }
       ],
@@ -2124,13 +2679,564 @@
       "order": 20
     },
     {
-      "id": "st_year4_history_014",
+      "id": "st_year4_history_021",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img714",
+      "image": "koleksigambar/basic_year4_history_rich.webp",
+      "sourceSentenceId": "s005",
+      "original": "Every day, the rich proud man happily shows his open chest because he loves his treasure.",
+      "translation": {
+        "ms": "Setiap hari, lelaki kaya yang bangga itu dengan gembira menunjukkan petinya yang terbuka kerana dia sayang akan harta karunnya.",
+        "zh": "每天，那个骄傲的富人都开心地展示他打开的箱子，因为他很爱他的财宝。",
+        "iba": "Tiap hari, lelaki kaya ti bangga nya enggau gaga mandangka peti iya ti terbuka laban iya sayauka reta iya."
+      },
+      "kernel": "The man shows.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "man"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "shows"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howoften",
+          "shape": "phrase",
+          "stage": 3,
+          "question": {
+            "en": "How often?",
+            "ms": "Berapa kerap?",
+            "zh": "多久一次？",
+            "iba": "Berapa kali?"
+          },
+          "options": [
+            {
+              "text": "every day",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "many valuable things",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "rich",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "beside his treasure chest",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "proud",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "with golden trim",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "happily",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "many valuable things",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "his open chest",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "beside his treasure chest",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because he loves his treasure",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "rich",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "many valuable things",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "chest"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "howoften",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 19.8,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 11.3,
+        "shapes": 4.0,
+        "length": 3.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 21
+    },
+    {
+      "id": "st_year4_history_013",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img712",
+      "image": "koleksigambar/basic_year4_history_poor.webp",
+      "sourceSentenceId": "s005",
+      "original": "Every evening, the poor thin man quietly watches his empty basket because he has no food.",
+      "translation": {
+        "ms": "Setiap petang, lelaki miskin yang kurus itu dengan senyap memerhati bakulnya yang kosong kerana dia tiada makanan.",
+        "zh": "每天傍晚，那个瘦弱的穷人都静静地看着他空空的篮子，因为他没有食物。",
+        "iba": "Tiap lemai, lelaki ti seranta lalu kurus nya enggau senyap merati bakul iya ti puang laban iya nadai pemakai."
+      },
+      "kernel": "The man watches.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "man"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "watches"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howoften",
+          "shape": "phrase",
+          "stage": 3,
+          "question": {
+            "en": "How often?",
+            "ms": "Berapa kerap?",
+            "zh": "多久一次？",
+            "iba": "Berapa kali?"
+          },
+          "options": [
+            {
+              "text": "every evening",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he has no food",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "his empty basket",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "poor",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he has no food",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "outside his small hut",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "thin",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "outside his small hut",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "quietly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he has no food",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "his empty basket",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "his empty basket",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because he has no food",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "outside his small hut",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because he has no food",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "thin",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "his empty basket",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "basket"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "howoften",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 19.8,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 11.3,
+        "shapes": 4.0,
+        "length": 3.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 22
+    },
+    {
+      "id": "st_year4_history_017",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
       "image": "koleksigambar/basic_year4_history_pyramid.webp",
       "sourceSentenceId": "s005",
       "original": "On sunny days, the friendly guide leads a tall camel slowly because the hot sand tires everyone.",
+      "translation": {
+        "ms": "Pada hari yang cerah, pemandu pelancong yang mesra itu memimpin seekor unta yang tinggi dengan perlahan kerana pasir yang panas melelahkan semua orang.",
+        "zh": "在晴朗的日子里，友善的向导缓缓地牵着一头高大的骆驼，因为炙热的沙子让每个人都很疲惫。",
+        "iba": "Ba hari ti panas, tuai penunjuk jalai ti manah nya mai unta ti tinggi enggau lubah laban pasir ti angat ngasuh semua orang lelak."
+      },
       "kernel": "The guide leads.",
       "parts": [
         {
@@ -2184,6 +3290,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "a tall camel",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because the hot sand tires everyone",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -2203,6 +3321,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "on sunny days",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "in the middle of the desert",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -2221,6 +3350,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because the hot sand tires everyone",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "in the middle of the desert",
+              "reason": "question"
             }
           ]
         },
@@ -2253,6 +3393,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because the hot sand tires everyone",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "a tall camel",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -2271,6 +3423,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "ancient",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -2305,7 +3469,830 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 21
+      "order": 23
+    },
+    {
+      "id": "st_year4_history_026",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img715",
+      "image": "koleksigambar/basic_year4_history_wrap.webp",
+      "sourceSentenceId": "s005",
+      "original": "During the ritual, the careful young servant slowly wraps a long bandage because the pharaoh needs protection.",
+      "translation": {
+        "ms": "Semasa upacara itu, hamba muda yang berhati-hati itu perlahan-lahan membalut kain pembalut yang panjang kerana firaun itu memerlukan perlindungan.",
+        "zh": "在仪式中，那个细心的年轻仆人慢慢地缠绕一条长长的绷带，因为法老需要保护。",
+        "iba": "Maya gawai nya, jaga biak ti ati-ati nya lembau mungkus kain pembalut ti panjai laban firaun nya ngeredaka perlindungan."
+      },
+      "kernel": "The servant wraps.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "servant"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "wraps"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "during the ritual",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a long bandage",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the body",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "careful",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "during the ritual",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "young",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because the pharaoh needs protection",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "in careful order",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "slowly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a long bandage",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "each bandage",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a long bandage",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "during the ritual",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "on the stone bench",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because the pharaoh needs protection",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "careful",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "many days",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "bandage"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 20.9,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 4.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 24
+    },
+    {
+      "id": "st_year4_history_004",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img709",
+      "image": "koleksigambar/basic_year4_history_alive.webp",
+      "sourceSentenceId": "s005",
+      "original": "In the morning, the fluffy yellow chick happily stretches its small wings because it has just hatched.",
+      "translation": {
+        "ms": "Pada waktu pagi, anak ayam kuning yang gebu itu meregangkan sayapnya yang kecil dengan gembira kerana ia baru sahaja menetas.",
+        "zh": "早上，那只毛茸茸的小黄鸡开心地伸展它小小的翅膀，因为它刚刚孵出来。",
+        "iba": "Lebuh pagi, anak manuk kuning ti bebulu lembut nya enggau gaga manjaika sayap iya ti mit laban iya baru netas."
+      },
+      "kernel": "The chick stretches.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "chick"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "stretches"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "in the morning",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it has just hatched",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "its wings",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "fluffy",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the morning",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "in the sunlight",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "yellow",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the morning",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "in the sunlight",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "happily",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it has just hatched",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "its wings",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "its small wings",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "in the sunlight",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because it has just hatched",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "its wings",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "wing"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 20.9,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 4.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 25
+    },
+    {
+      "id": "st_year4_history_008",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img710",
+      "image": "koleksigambar/basic_year4_history_greedy.webp",
+      "sourceSentenceId": "s005",
+      "original": "After the game, the greedy young girl tightly hugs the big pile of coins because she wants everything.",
+      "translation": {
+        "ms": "Selepas permainan, budak perempuan muda yang tamak itu memeluk longgokan syiling yang besar dengan erat kerana dia mahukan semuanya.",
+        "zh": "游戏结束后，那个贪心的小女孩紧紧地抱着一大堆金币，因为她什么都想要。",
+        "iba": "Udah main, anak indu biak ti tamak nya enggau kering megai sepun duit ti besai laban iya deka semua."
+      },
+      "kernel": "The girl hugs.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "girl"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "hugs"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after the game",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because she wants everything",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the pile of coins",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "greedy",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after the game",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "young",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "after the game",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "tightly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because she wants everything",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "her gold",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the big pile of coins",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "after the game",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because she wants everything",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "the pile of coins",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "pile"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 21.2,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 4.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 26
     }
   ]
 }

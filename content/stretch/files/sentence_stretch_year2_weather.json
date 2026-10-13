@@ -3,6 +3,7 @@
   "level": "year2",
   "topic": "weather",
   "decoys": "none",
+  "wrongChoices": "question",
   "note": "PROTOTYPE - not merged into database.json. Human review required.",
   "orderedBy": "stage ascending, then fine difficulty (easiest first)",
   "stageLegend": {
@@ -143,6 +144,11 @@
       "image": "koleksigambar/basic_year2_weather_cloudy.webp",
       "sourceSentenceId": "s004",
       "original": "It is a cloudy day.",
+      "translation": {
+        "ms": "Hari ini adalah hari yang berawan.",
+        "zh": "今天是多云的一天。",
+        "iba": "Hari tu hari ti penuh remang."
+      },
       "kernel": "It is a day.",
       "parts": [
         {
@@ -218,6 +224,11 @@
       "image": "koleksigambar/basic_year2_weather_snow.webp",
       "sourceSentenceId": "s004",
       "original": "It is very cold today.",
+      "translation": {
+        "ms": "Hari ini sangat sejuk.",
+        "zh": "今天非常冷。",
+        "iba": "Hari tu chelap amat."
+      },
       "kernel": "It is very cold.",
       "parts": [
         {
@@ -294,6 +305,11 @@
       "image": "koleksigambar/basic_year2_weather_snow.webp",
       "sourceSentenceId": "s003",
       "original": "The trees look bare in winter.",
+      "translation": {
+        "ms": "Pokok kelihatan gondol pada musim sejuk.",
+        "zh": "冬天的树看起来光秃秃的。",
+        "iba": "Pun kayu nampak kudong maya musim chelap."
+      },
       "kernel": "The trees look bare.",
       "parts": [
         {
@@ -368,6 +384,11 @@
       "image": "koleksigambar/basic_year2_weather_snow.webp",
       "sourceSentenceId": "s005",
       "original": "Over the white ground, the soft cold snow falls quietly between two bare trees.",
+      "translation": {
+        "ms": "Di atas tanah putih itu, salji sejuk yang lembut itu turun dengan senyap di antara dua batang pokok yang gondol.",
+        "zh": "在白色的地面上，柔软冰冷的雪在两棵光秃秃的树之间静静地飘落。",
+        "iba": "Ba atas tanah burak nya, salju chelap ti lemi nya labuh enggau senyap ba entara dua batang kayu ti lucas."
+      },
       "kernel": "The snow falls.",
       "parts": [
         {
@@ -421,6 +442,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "cold",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "in winter",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -440,6 +473,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "over the white ground",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "in winter",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -458,6 +503,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "between two bare trees",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "in winter",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -496,6 +553,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "soft",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "in winter",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }

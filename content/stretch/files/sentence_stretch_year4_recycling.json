@@ -3,6 +3,7 @@
   "level": "year4",
   "topic": "recycling",
   "decoys": "none",
+  "wrongChoices": "question",
   "note": "PROTOTYPE - not merged into database.json. Human review required.",
   "orderedBy": "stage ascending, then fine difficulty (easiest first)",
   "stageLegend": {
@@ -136,13 +137,18 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_recycling.json",
   "tasks": [
     {
-      "id": "st_year4_recycling_006",
+      "id": "st_year4_recycling_008",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img744",
       "image": "koleksigambar/basic_year4_recycling_recycle_bottles_and_cans.webp",
       "sourceSentenceId": "s003",
       "original": "Recycling bottles and cans reduces waste.",
+      "translation": {
+        "ms": "Mengitar semula botol dan tin mengurangkan sisa.",
+        "zh": "回收瓶子和罐头能减少废物。",
+        "iba": "Nitah baru botol enggau tin ngurangka utai enda beguna."
+      },
       "kernel": "Recycling bottles and cans reduces.",
       "parts": [
         {
@@ -175,6 +181,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "from metal cans",
+              "reason": "question"
+            },
+            {
+              "text": "neatly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -215,13 +232,18 @@
       "order": 1
     },
     {
-      "id": "st_year4_recycling_010",
+      "id": "st_year4_recycling_012",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img745",
       "image": "koleksigambar/basic_year4_recycling_wash_and_reuse_a_jar.webp",
       "sourceSentenceId": "s003",
       "original": "Washing and reusing a jar reduces waste.",
+      "translation": {
+        "ms": "Membasuh dan menggunakan semula balang mengurangkan sisa.",
+        "zh": "清洗并重复使用罐子能减少废物。",
+        "iba": "Manu enggau ngena baru balang ngurangka utai enda beguna."
+      },
       "kernel": "Washing and reusing a jar reduces.",
       "parts": [
         {
@@ -254,6 +276,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
             }
           ]
         }
@@ -292,13 +325,18 @@
       "order": 2
     },
     {
-      "id": "st_year4_recycling_003",
+      "id": "st_year4_recycling_004",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img743",
       "image": "koleksigambar/basic_year4_recycling_metal.webp",
       "sourceSentenceId": "s004",
       "original": "Recycling metal helps protect the environment.",
+      "translation": {
+        "ms": "Mengitar semula logam membantu melindungi alam sekitar.",
+        "zh": "回收金属有助于保护环境。",
+        "iba": "Nitah baru besi nulung nyaga dunya."
+      },
       "kernel": "Recycling metal helps protect.",
       "parts": [
         {
@@ -331,6 +369,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after lunch",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "because the black bin collects them",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -371,13 +421,18 @@
       "order": 3
     },
     {
-      "id": "st_year4_recycling_002",
+      "id": "st_year4_recycling_003",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img743",
       "image": "koleksigambar/basic_year4_recycling_metal.webp",
       "sourceSentenceId": "s002",
       "original": "Someone crushes the cans to make them flat.",
+      "translation": {
+        "ms": "Seseorang memicit tin itu untuk menjadikannya leper.",
+        "zh": "有人把罐子压扁。",
+        "iba": "Orang picit tin nya ka nyadika iya leper."
+      },
       "kernel": "Someone crushes to make them flat.",
       "parts": [
         {
@@ -410,6 +465,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because the black bin collects them",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "after lunch",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -448,13 +515,18 @@
       "order": 4
     },
     {
-      "id": "st_year4_recycling_007",
+      "id": "st_year4_recycling_009",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img744",
       "image": "koleksigambar/basic_year4_recycling_recycle_bottles_and_cans.webp",
       "sourceSentenceId": "s004",
       "original": "Being responsible with waste helps protect the environment.",
+      "translation": {
+        "ms": "Bertanggungjawab terhadap sisa membantu melindungi alam sekitar.",
+        "zh": "对废物负责有助于保护环境。",
+        "iba": "Betanggung jawab ke utai enda beguna nulung nyaga dunya."
+      },
       "kernel": "Being responsible with waste helps protect.",
       "parts": [
         {
@@ -488,6 +560,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because old plastic becomes something new",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "neatly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         }
       ],
@@ -518,13 +602,18 @@
       "order": 5
     },
     {
-      "id": "st_year4_recycling_011",
+      "id": "st_year4_recycling_013",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img745",
       "image": "koleksigambar/basic_year4_recycling_wash_and_reuse_a_jar.webp",
       "sourceSentenceId": "s004",
       "original": "Reusing jars is a simple way to help the environment.",
+      "translation": {
+        "ms": "Menggunakan semula balang adalah cara mudah untuk membantu alam sekitar.",
+        "zh": "重复使用罐子是帮助环境的简单方法。",
+        "iba": "Ngena baru balang nya chara ti mudah ka nulung dunya."
+      },
       "kernel": "Reusing jars is a way to help the environment.",
       "parts": [
         {
@@ -557,6 +646,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -594,6 +694,11 @@
       "image": "koleksigambar/basic_year4_recycling_glass.webp",
       "sourceSentenceId": "s003",
       "original": "Recycling glass helps protect the environment.",
+      "translation": {
+        "ms": "Mengitar semula kaca membantu melindungi alam sekitar.",
+        "zh": "回收玻璃有助于保护环境。",
+        "iba": "Nitah baru kaca nulung nyaga dunya."
+      },
       "kernel": "Glass helps protect.",
       "parts": [
         {
@@ -631,6 +736,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because old glass becomes new bottles",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -649,6 +766,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because old glass becomes new bottles",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -681,13 +810,18 @@
       "order": 7
     },
     {
-      "id": "st_year4_recycling_005",
+      "id": "st_year4_recycling_007",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img744",
       "image": "koleksigambar/basic_year4_recycling_recycle_bottles_and_cans.webp",
       "sourceSentenceId": "s002",
       "original": "She separates plastic bottles from metal cans.",
+      "translation": {
+        "ms": "Dia mengasingkan botol plastik daripada tin logam.",
+        "zh": "她把塑料瓶和金属罐分开。",
+        "iba": "Iya milah botol plastik ari tin besi."
+      },
       "kernel": "She separates.",
       "parts": [
         {
@@ -725,6 +859,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "from metal cans",
+              "reason": "question"
+            },
+            {
+              "text": "because old plastic becomes something new",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -743,6 +888,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the empty bottles",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "neatly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -782,13 +939,18 @@
       "order": 8
     },
     {
-      "id": "st_year4_recycling_004",
+      "id": "st_year4_recycling_006",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img744",
       "image": "koleksigambar/basic_year4_recycling_recycle_bottles_and_cans.webp",
       "sourceSentenceId": "s001",
       "original": "The child sorts bottles and cans into a recycling bin.",
+      "translation": {
+        "ms": "Kanak-kanak itu mengasingkan botol dan tin ke dalam tong kitar semula.",
+        "zh": "孩子把瓶子和罐头分类放进回收箱。",
+        "iba": "Anak mit nya milah botol enggau tin ngagai tong nitah baru."
+      },
       "kernel": "The child sorts.",
       "parts": [
         {
@@ -825,6 +987,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "neatly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "after school",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -883,13 +1057,18 @@
       "order": 9
     },
     {
-      "id": "st_year4_recycling_009",
+      "id": "st_year4_recycling_011",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img745",
       "image": "koleksigambar/basic_year4_recycling_wash_and_reuse_a_jar.webp",
       "sourceSentenceId": "s001",
       "original": "The child washes an empty glass jar at a sink to reuse it.",
+      "translation": {
+        "ms": "Kanak-kanak itu membasuh balang kaca yang kosong di singki untuk menggunakannya semula.",
+        "zh": "孩子在水槽清洗空玻璃罐以便重复使用。",
+        "iba": "Anak mit nya manu balang kaca ti puang ba singki ka ngena baru iya."
+      },
       "kernel": "The child washes.",
       "parts": [
         {
@@ -927,6 +1106,17 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -945,6 +1135,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "an empty glass jar",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a glass jar",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -984,13 +1186,18 @@
       "order": 10
     },
     {
-      "id": "st_year4_recycling_012",
+      "id": "st_year4_recycling_014",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img745",
       "image": "koleksigambar/basic_year4_recycling_wash_and_reuse_a_jar.webp",
       "sourceSentenceId": "s005",
       "original": "At the kitchen sink, the careful young child washes a glass jar slowly.",
+      "translation": {
+        "ms": "Di singki dapur itu, kanak-kanak muda yang berhati-hati itu mencuci sebuah balang kaca dengan perlahan.",
+        "zh": "在厨房水槽边，那个细心的小孩慢慢地清洗着一个玻璃罐。",
+        "iba": "Ba singki dapur nya, anak mit ti berati nya masu siti tabung kaca enggau lubah."
+      },
       "kernel": "The child washes.",
       "parts": [
         {
@@ -1044,6 +1251,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "an empty glass jar",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1062,6 +1281,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
             }
           ]
         },
@@ -1082,6 +1312,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1100,6 +1341,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
             }
           ]
         },
@@ -1125,6 +1377,18 @@
               "fromOriginal": false,
               "source": "authored",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a glass jar",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "an empty glass jar",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1161,13 +1425,434 @@
       "order": 11
     },
     {
-      "id": "st_year4_recycling_008",
+      "id": "st_year4_recycling_002",
+      "level": "year4",
+      "topic": "recycling",
+      "imageId": "img742",
+      "image": "koleksigambar/basic_year4_recycling_glass.webp",
+      "sourceSentenceId": "s005",
+      "original": "After every party, we carefully drop empty glass bottles because old glass becomes new bottles.",
+      "translation": {
+        "ms": "Selepas setiap parti, kami memasukkan botol kaca kosong dengan berhati-hati kerana kaca lama menjadi botol baharu.",
+        "zh": "每次派对后，我们都小心地丢进空玻璃瓶，因为旧玻璃会变成新瓶子。",
+        "iba": "Udah tiap parti, kami enggau ati-ati mantaika botol kaca puang laban kaca lama nyadi botol baru."
+      },
+      "kernel": "We drop.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", we"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "drop"
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after every party",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because old glass becomes new bottles",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "carefully",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because old glass becomes new bottles",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "empty glass bottles",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because old glass becomes new bottles",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because old glass becomes new bottles",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "recycling",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 2,
+        "headLemma": "bottle"
+      },
+      "skills": [
+        "what",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 18.4,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 10.1,
+        "shapes": 4.0,
+        "length": 3.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "4 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 12
+    },
+    {
+      "id": "st_year4_recycling_005",
+      "level": "year4",
+      "topic": "recycling",
+      "imageId": "img743",
+      "image": "koleksigambar/basic_year4_recycling_metal.webp",
+      "sourceSentenceId": "s005",
+      "original": "After lunch, we carefully drop the flat metal cans because the black bin collects them.",
+      "translation": {
+        "ms": "Selepas makan tengah hari, kami memasukkan tin logam yang leper dengan berhati-hati kerana tong hitam itu mengumpulnya.",
+        "zh": "午饭后，我们小心地丢进压扁的金属罐，因为黑色的桶会收集它们。",
+        "iba": "Udah makai tengah hari, kami enggau ati-ati mantaika tin besi ti leper laban tung chelum nya ngumpul iya."
+      },
+      "kernel": "We drop.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", we"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "drop"
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after lunch",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because the black bin collects them",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "carefully",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because the black bin collects them",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the flat metal cans",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "because the black bin collects them",
+              "reason": "question",
+              "answers": "why"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because the black bin collects them",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the flat metal cans",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the cans",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 2,
+        "headLemma": "can"
+      },
+      "skills": [
+        "what",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 18.4,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 10.1,
+        "shapes": 4.0,
+        "length": 3.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "4 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 13
+    },
+    {
+      "id": "st_year4_recycling_010",
       "level": "year4",
       "topic": "recycling",
       "imageId": "img744",
       "image": "koleksigambar/basic_year4_recycling_recycle_bottles_and_cans.webp",
       "sourceSentenceId": "s005",
       "original": "After school, the cheerful young child sorts the empty bottles neatly because old plastic becomes something new.",
+      "translation": {
+        "ms": "Selepas sekolah, kanak-kanak muda yang ceria itu mengasingkan botol kosong dengan kemas kerana plastik lama menjadi sesuatu yang baharu.",
+        "zh": "放学后，开朗的小孩整齐地把空瓶子分类，因为旧塑料可以变成新的东西。",
+        "iba": "Udah sekula, anak mit ti gaga ati nya milih botol ti puang enggau kemas laban plastik lama nyadi utai ti baru."
+      },
       "kernel": "The child sorts.",
       "parts": [
         {
@@ -1225,6 +1910,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because old plastic becomes something new",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1243,6 +1940,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "neatly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "into a recycling bin",
+              "reason": "question"
             }
           ]
         },
@@ -1263,6 +1971,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because old plastic becomes something new",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "into a recycling bin",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -1281,6 +2000,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because old plastic becomes something new",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "from metal cans",
+              "reason": "question"
             }
           ]
         },
@@ -1307,6 +2037,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because old plastic becomes something new",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1325,6 +2067,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "the environment",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1359,7 +2113,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 12
+      "order": 14
     }
   ]
 }

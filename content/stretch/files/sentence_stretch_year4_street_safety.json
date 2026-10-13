@@ -3,6 +3,7 @@
   "level": "year4",
   "topic": "street_safety",
   "decoys": "none",
+  "wrongChoices": "question",
   "note": "PROTOTYPE - not merged into database.json. Human review required.",
   "orderedBy": "stage ascending, then fine difficulty (easiest first)",
   "stageLegend": {
@@ -136,13 +137,18 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_street_safety.json",
   "tasks": [
     {
-      "id": "st_year4_street_safety_009",
+      "id": "st_year4_street_safety_010",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img770",
       "image": "koleksigambar/basic_year4_street_safety_keep_both_hands_on_the_handlebars.webp",
       "sourceSentenceId": "s002",
       "original": "Holding the handlebars firmly helps control the bike.",
+      "translation": {
+        "ms": "Memegang pemegang stereng dengan kukuh membantu mengawal basikal.",
+        "zh": "牢牢握住车把有助于控制自行车。",
+        "iba": "Megai pemai stereng enggau kering nulung ngawal basikal."
+      },
       "kernel": "Holding the handlebars firmly helps control.",
       "parts": [
         {
@@ -175,6 +181,17 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the handlebars",
+              "reason": "question"
+            },
+            {
+              "text": "on the sandy path",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -213,6 +230,11 @@
       "image": "koleksigambar/basic_year4_street_safety_fasten_your_seat_belt.webp",
       "sourceSentenceId": "s002",
       "original": "He hears a click when the belt is secure.",
+      "translation": {
+        "ms": "Dia mendengar bunyi klik apabila tali pinggang itu selamat terikat.",
+        "zh": "安全带系紧时他听到了咔哒一声。",
+        "iba": "Iya ninga klik maya tali nya udah ngikat."
+      },
       "kernel": "He hears.",
       "parts": [
         {
@@ -245,6 +267,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "before the car moves",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -283,13 +317,18 @@
       "order": 2
     },
     {
-      "id": "st_year4_street_safety_010",
+      "id": "st_year4_street_safety_011",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img770",
       "image": "koleksigambar/basic_year4_street_safety_keep_both_hands_on_the_handlebars.webp",
       "sourceSentenceId": "s003",
       "original": "This is an important rule for cycling safely.",
+      "translation": {
+        "ms": "Ini adalah peraturan penting untuk menunggang basikal dengan selamat.",
+        "zh": "这是安全骑车的重要规则。",
+        "iba": "Tu nya atur ti beguna ka nunggang basikal enggau aman."
+      },
       "kernel": "This is a rule for cycling safely.",
       "parts": [
         {
@@ -323,6 +362,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "firmly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
+            }
           ]
         }
       ],
@@ -352,13 +403,18 @@
       "order": 3
     },
     {
-      "id": "st_year4_street_safety_014",
+      "id": "st_year4_street_safety_015",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img771",
       "image": "koleksigambar/basic_year4_street_safety_wear_a_helmet.webp",
       "sourceSentenceId": "s003",
       "original": "This is an important safety habit for cyclists.",
+      "translation": {
+        "ms": "Ini adalah tabiat keselamatan yang penting bagi penunggang basikal.",
+        "zh": "这是骑自行车者重要的安全习惯。",
+        "iba": "Tu nya adat aman ti beguna ke orang nunggang basikal."
+      },
       "kernel": "This is a safety habit for cyclists.",
       "parts": [
         {
@@ -392,6 +448,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "because it protects his head",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         }
       ],
@@ -421,13 +489,18 @@
       "order": 4
     },
     {
-      "id": "st_year4_street_safety_017",
+      "id": "st_year4_street_safety_019",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img772",
       "image": "koleksigambar/basic_year4_street_safety_wrong.webp",
       "sourceSentenceId": "s004",
       "original": "A red cross warns him not to cross here.",
+      "translation": {
+        "ms": "Tanda silang merah mengingatkannya supaya tidak melintas di sini.",
+        "zh": "一个红色的叉号警告他不要在这里过马路。",
+        "iba": "Silang mansau nya ngingatka iya enda nyeberang ditu."
+      },
       "kernel": "A cross warns him not to cross here.",
       "parts": [
         {
@@ -460,6 +533,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "nervously",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "because this place is not safe",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -495,6 +580,11 @@
       "image": "koleksigambar/basic_year4_street_safety_fasten_your_seat_belt.webp",
       "sourceSentenceId": "s003",
       "original": "Fastening a seat belt is an important safety rule.",
+      "translation": {
+        "ms": "Mengikat tali pinggang keledar adalah peraturan keselamatan yang penting.",
+        "zh": "系好安全带是重要的安全规则。",
+        "iba": "Ngikat tali keledar nya atur aman ti beguna."
+      },
       "kernel": "Fastening a seat belt is a safety rule.",
       "parts": [
         {
@@ -528,6 +618,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "before the car moves",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "because it keeps him safe",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         }
       ],
@@ -557,13 +659,18 @@
       "order": 6
     },
     {
-      "id": "st_year4_street_safety_018",
+      "id": "st_year4_street_safety_021",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img773",
       "image": "koleksigambar/basic_year4_street_safety_zebra_crossing.webp",
       "sourceSentenceId": "s002",
       "original": "He walks across the black-and-white striped road.",
+      "translation": {
+        "ms": "Dia berjalan merentasi jalan berjalur hitam dan putih.",
+        "zh": "他走过黑白条纹的马路。",
+        "iba": "Iya bejalai nengah jalai bercorak chelum enggau puti."
+      },
       "kernel": "He walks.",
       "parts": [
         {
@@ -596,6 +703,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because cars must stop there",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "calmly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -638,6 +757,11 @@
       "image": "koleksigambar/basic_year4_street_safety_cross_at_the_zebra_crossing.webp",
       "sourceSentenceId": "s002",
       "original": "She crosses safely once the road is clear.",
+      "translation": {
+        "ms": "Dia melintasi dengan selamat sebaik sahaja jalan itu selamat.",
+        "zh": "路上安全后她安全地过了马路。",
+        "iba": "Iya nyeberang enggau aman sekali jalai nya aman."
+      },
       "kernel": "She crosses.",
       "parts": [
         {
@@ -670,6 +794,13 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the striped road",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -712,6 +843,11 @@
       "image": "koleksigambar/basic_year4_street_safety_cross_at_the_zebra_crossing.webp",
       "sourceSentenceId": "s001",
       "original": "The child looks both ways while crossing at a zebra crossing.",
+      "translation": {
+        "ms": "Kanak-kanak itu melihat kiri dan kanan semasa melintasi di lintasan zebra.",
+        "zh": "孩子在斑马线过马路时左右看。",
+        "iba": "Anak mit nya meda kiba enggau kanan maya nyeberang ba lintasan zebra."
+      },
       "kernel": "The child looks both ways.",
       "parts": [
         {
@@ -744,6 +880,13 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the striped road",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -779,13 +922,18 @@
       "order": 9
     },
     {
-      "id": "st_year4_street_safety_015",
+      "id": "st_year4_street_safety_016",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img771",
       "image": "koleksigambar/basic_year4_street_safety_wear_a_helmet.webp",
       "sourceSentenceId": "s004",
       "original": "Parents remind children to wear helmets every time.",
+      "translation": {
+        "ms": "Ibu bapa mengingatkan kanak-kanak memakai topi keledar setiap kali.",
+        "zh": "父母每次都提醒孩子戴头盔。",
+        "iba": "Apai indai ngingatka anak mit make topi keledar tiap kali."
+      },
       "kernel": "Parents remind to wear every time.",
       "parts": [
         {
@@ -827,6 +975,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because it protects his head",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "before every ride",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -845,6 +1005,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "because it protects his head",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -891,6 +1063,11 @@
       "image": "koleksigambar/basic_year4_street_safety_fasten_your_seat_belt.webp",
       "sourceSentenceId": "s004",
       "original": "Seat belts protect passengers during car journeys.",
+      "translation": {
+        "ms": "Tali pinggang keledar melindungi penumpang semasa perjalanan kereta.",
+        "zh": "安全带在车程中保护乘客。",
+        "iba": "Tali keledar nyaga penumpang maya pejalai kerita."
+      },
       "kernel": "Seat belts protect.",
       "parts": [
         {
@@ -928,6 +1105,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "during car journeys",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "because it keeps him safe",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -946,6 +1135,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it keeps him safe",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "a seat belt",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -985,13 +1186,18 @@
       "order": 11
     },
     {
-      "id": "st_year4_street_safety_016",
+      "id": "st_year4_street_safety_018",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img772",
       "image": "koleksigambar/basic_year4_street_safety_wrong.webp",
       "sourceSentenceId": "s003",
       "original": "The girl crosses the road at the right place.",
+      "translation": {
+        "ms": "Budak perempuan itu melintas jalan di tempat yang betul.",
+        "zh": "女孩在正确的地方过马路。",
+        "iba": "Anak indu nya nyeberang jalai ba endur ti betul."
+      },
       "kernel": "The girl crosses.",
       "parts": [
         {
@@ -1029,6 +1235,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "at the right place",
+              "reason": "question"
+            },
+            {
+              "text": "because this place is not safe",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -1047,6 +1264,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the road",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "nervously",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1086,13 +1315,18 @@
       "order": 12
     },
     {
-      "id": "st_year4_street_safety_013",
+      "id": "st_year4_street_safety_014",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img771",
       "image": "koleksigambar/basic_year4_street_safety_wear_a_helmet.webp",
       "sourceSentenceId": "s001",
       "original": "The child puts on a bicycle helmet before riding.",
+      "translation": {
+        "ms": "Kanak-kanak itu memakai topi keledar basikal sebelum menunggang.",
+        "zh": "孩子骑车前戴上自行车头盔。",
+        "iba": "Anak mit nya make topi keledar basikal sebedau nunggang."
+      },
       "kernel": "The child puts on.",
       "parts": [
         {
@@ -1130,6 +1364,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "before every ride",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "because it protects his head",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -1148,6 +1394,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a bicycle helmet",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a colourful helmet",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1194,6 +1452,11 @@
       "image": "koleksigambar/basic_year4_street_safety_fasten_your_seat_belt.webp",
       "sourceSentenceId": "s001",
       "original": "The child fastens a seat belt while sitting in a car.",
+      "translation": {
+        "ms": "Kanak-kanak itu mengikat tali pinggang keledar semasa duduk di dalam kereta.",
+        "zh": "孩子坐在车里时系好安全带。",
+        "iba": "Anak mit nya ngikat tali keledar maya duduk dalam kerita."
+      },
       "kernel": "The child fastens.",
       "parts": [
         {
@@ -1231,6 +1494,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "during car journeys",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "before the car moves",
+              "reason": "question",
+              "answers": "when"
+            }
           ]
         },
         {
@@ -1249,6 +1524,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a seat belt",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "his black seat belt",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1288,13 +1575,18 @@
       "order": 14
     },
     {
-      "id": "st_year4_street_safety_011",
+      "id": "st_year4_street_safety_012",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img770",
       "image": "koleksigambar/basic_year4_street_safety_keep_both_hands_on_the_handlebars.webp",
       "sourceSentenceId": "s004",
       "original": "Riders should always keep a steady grip on the handlebars.",
+      "translation": {
+        "ms": "Penunggang harus sentiasa memegang pemegang stereng dengan stabil.",
+        "zh": "骑车人应该始终稳稳地握住车把。",
+        "iba": "Orang nunggang patut seruran megai pemai stereng enggau tetap."
+      },
       "kernel": "Riders should keep.",
       "parts": [
         {
@@ -1340,6 +1632,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "a steady grip",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a bike",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1359,6 +1663,17 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "on the handlebars",
+              "reason": "question"
+            },
+            {
+              "text": "firmly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1377,6 +1692,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a steady grip",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "careful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1417,13 +1744,18 @@
       "order": 15
     },
     {
-      "id": "st_year4_street_safety_012",
+      "id": "st_year4_street_safety_013",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img770",
       "image": "koleksigambar/basic_year4_street_safety_keep_both_hands_on_the_handlebars.webp",
       "sourceSentenceId": "s005",
       "original": "On the sandy path, the careful young rider holds a red bicycle firmly.",
+      "translation": {
+        "ms": "Di atas denai berpasir itu, penunggang muda yang berhati-hati itu memegang sebuah basikal merah dengan kukuh.",
+        "zh": "在沙土小路上，那位细心的小骑士稳稳地握着一辆红色的自行车。",
+        "iba": "Ba jalai pasir nya, penunggang ti biak sereta berati nya megai siti basikal mirah enggau kering."
+      },
       "kernel": "The rider holds.",
       "parts": [
         {
@@ -1477,6 +1809,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "important",
+              "reason": "question",
+              "answers": "whatkind"
+            }
           ]
         },
         {
@@ -1495,6 +1839,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sandy path",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
             }
           ]
         },
@@ -1515,6 +1871,17 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "firmly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "on the handlebars",
+              "reason": "question"
+            }
           ]
         },
         {
@@ -1533,6 +1900,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sandy path",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
             }
           ]
         },
@@ -1558,6 +1937,18 @@
               "fromOriginal": false,
               "source": "authored",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a red bicycle",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the bike",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1594,13 +1985,18 @@
       "order": 16
     },
     {
-      "id": "st_year4_street_safety_008",
+      "id": "st_year4_street_safety_009",
       "level": "year4",
       "topic": "street_safety",
       "imageId": "img770",
       "image": "koleksigambar/basic_year4_street_safety_keep_both_hands_on_the_handlebars.webp",
       "sourceSentenceId": "s001",
       "original": "The child rides a bike with both hands firmly on the handlebars.",
+      "translation": {
+        "ms": "Kanak-kanak itu menunggang basikal dengan kedua-dua tangan yang kukuh pada pemegang stereng.",
+        "zh": "孩子骑自行车时双手牢牢握住车把。",
+        "iba": "Anak mit nya nunggang basikal enggau dua jari ti kering ba pemai stereng."
+      },
       "kernel": "The child rides firmly.",
       "parts": [
         {
@@ -1646,6 +2042,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
+            },
+            {
+              "text": "on the sandy path",
+              "reason": "question",
+              "answers": "where"
+            }
           ]
         },
         {
@@ -1665,6 +2073,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "a bike",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a steady grip",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1683,6 +2103,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a bike",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a steady grip",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1723,6 +2155,831 @@
       "order": 17
     },
     {
+      "id": "st_year4_street_safety_022",
+      "level": "year4",
+      "topic": "street_safety",
+      "imageId": "img773",
+      "image": "koleksigambar/basic_year4_street_safety_zebra_crossing.webp",
+      "sourceSentenceId": "s005",
+      "original": "After school, the careful young boy calmly crosses the zebra crossing because cars must stop there.",
+      "translation": {
+        "ms": "Selepas sekolah, budak lelaki muda yang berhati-hati itu dengan tenang melintasi lintasan zebra kerana kereta mesti berhenti di situ.",
+        "zh": "放学后，那个细心的小男孩冷静地走过斑马线，因为汽车必须在那里停下。",
+        "iba": "Udah sekula, anak lelaki biak ti ati-ati nya enggau tenang nyeberai lintasan zebra laban kereta mesti ngetu dia."
+      },
+      "kernel": "The boy crosses.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "boy"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "crosses"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after school",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the zebra crossing",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because cars must stop there",
+              "reason": "question",
+              "answers": "why"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "careful",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after school",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "across the black-and-white striped road",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "young",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "after school",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "across the black-and-white striped road",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "calmly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because cars must stop there",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the zebra crossing",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the zebra crossing",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "calmly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "across the black-and-white striped road",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because cars must stop there",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "careful",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "the zebra crossing",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "crossing"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 20.6,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 3.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 18
+    },
+    {
+      "id": "st_year4_street_safety_017",
+      "level": "year4",
+      "topic": "street_safety",
+      "imageId": "img771",
+      "image": "koleksigambar/basic_year4_street_safety_wear_a_helmet.webp",
+      "sourceSentenceId": "s005",
+      "original": "Before every ride, the cheerful young boy carefully fastens a colourful helmet because it protects his head.",
+      "translation": {
+        "ms": "Sebelum setiap kali menunggang, budak lelaki muda yang ceria itu dengan berhati-hati memakai topi keledar yang berwarna-warni kerana ia melindungi kepalanya.",
+        "zh": "每次骑车前，那个开朗的小男孩都小心地戴好一顶彩色的头盔，因为它能保护他的头。",
+        "iba": "Sebedau tiap kali nunggang, anak lelaki biak ti gaga ati nya enggau ati-ati ngena topi keledar ti bewarna-warni laban iya ngintu pala iya."
+      },
+      "kernel": "The boy fastens.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "boy"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "fastens"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "before every ride",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a colourful helmet",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a bicycle helmet",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "cheerful",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it protects his head",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "before every ride",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "young",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "before every ride",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "carefully",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a colourful helmet",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a bicycle helmet",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a colourful helmet",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it protects his head",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because it protects his head",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a colourful helmet",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "important",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "helmet"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 20.9,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 4.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 19
+    },
+    {
+      "id": "st_year4_street_safety_020",
+      "level": "year4",
+      "topic": "street_safety",
+      "imageId": "img772",
+      "image": "koleksigambar/basic_year4_street_safety_wrong.webp",
+      "sourceSentenceId": "s005",
+      "original": "After school, the worried young boy nervously watches the busy road because this place is not safe.",
+      "translation": {
+        "ms": "Selepas sekolah, budak lelaki muda yang risau itu memerhati jalan yang sibuk dengan gementar kerana tempat ini tidak selamat.",
+        "zh": "放学后，那个担心的小男孩紧张地看着繁忙的马路，因为这个地方不安全。",
+        "iba": "Udah sekula, anak lelaki biak ti irau nya enggau takut merati jalai ti rami laban endur tu enda selamat."
+      },
+      "kernel": "The boy watches.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "boy"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "watches"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after school",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the busy road",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the road",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "worried",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "nervously",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "at the right place",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "young",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because this place is not safe",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "at the right place",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "nervously",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the busy road",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the road",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the busy road",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because this place is not safe",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "at the right place",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because this place is not safe",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the busy road",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the road",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "road"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 20.9,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 4.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 20
+    },
+    {
       "id": "st_year4_street_safety_003",
       "level": "year4",
       "topic": "street_safety",
@@ -1730,6 +2987,11 @@
       "image": "koleksigambar/basic_year4_street_safety_cross_at_the_zebra_crossing.webp",
       "sourceSentenceId": "s005",
       "original": "On school mornings, the careful young child crosses the striped road slowly because fast cars can appear suddenly.",
+      "translation": {
+        "ms": "Pada waktu pagi persekolahan, kanak-kanak muda yang berhati-hati itu melintasi jalan berjalur itu dengan perlahan kerana kereta yang laju boleh muncul secara tiba-tiba.",
+        "zh": "上学的早晨，小心的孩子慢慢地走过带条纹的马路，因为快速的汽车可能突然出现。",
+        "iba": "Ba pagi maya sekula, anak mit ti berati nya nyeberai jalai ti bejalur enggau lubah laban kereta ti laju tau pegai datai."
+      },
       "kernel": "The child crosses.",
       "parts": [
         {
@@ -1787,6 +3049,18 @@
               "source": "original",
               "article": "an"
             }
+          ],
+          "wrong": [
+            {
+              "text": "the striped road",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because fast cars can appear suddenly",
+              "reason": "question",
+              "answers": "why"
+            }
           ]
         },
         {
@@ -1805,6 +3079,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "on school mornings",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -1825,6 +3111,18 @@
               "source": "original",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because fast cars can appear suddenly",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
           ]
         },
         {
@@ -1843,6 +3141,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because fast cars can appear suddenly",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -1869,6 +3179,18 @@
               "source": "authored",
               "article": "a"
             }
+          ],
+          "wrong": [
+            {
+              "text": "because fast cars can appear suddenly",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "the striped road",
+              "reason": "question",
+              "answers": "what"
+            }
           ]
         },
         {
@@ -1887,6 +3209,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "careful",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1921,7 +3255,283 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 18
+      "order": 21
+    },
+    {
+      "id": "st_year4_street_safety_008",
+      "level": "year4",
+      "topic": "street_safety",
+      "imageId": "img769",
+      "image": "koleksigambar/basic_year4_street_safety_fasten_your_seat_belt.webp",
+      "sourceSentenceId": "s005",
+      "original": "Before the car moves, the careful young boy tightly fastens his black seat belt because it keeps him safe.",
+      "translation": {
+        "ms": "Sebelum kereta bergerak, budak lelaki muda yang berhati-hati itu memasang tali pinggang keledar hitamnya dengan ketat kerana ia memastikan dia selamat.",
+        "zh": "汽车开动前，那个细心的小男孩紧紧地系好他的黑色安全带，因为它能保护他的安全。",
+        "iba": "Sebedau kereta begerak, anak lelaki biak ti ati-ati nya enggau kering ngikat tali pinggang keledar chelum iya laban iya ngasuh iya selamat."
+      },
+      "kernel": "The boy fastens.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": ", the"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "boy"
+        },
+        {
+          "type": "slot",
+          "slot": 3
+        },
+        {
+          "type": "text",
+          "text": "fastens"
+        },
+        {
+          "type": "slot",
+          "slot": 4
+        },
+        {
+          "type": "slot",
+          "slot": 5
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "before the car moves",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "his black seat belt",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a seat belt",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "careful",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "before the car moves",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "during car journeys",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "young",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "before the car moves",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "during car journeys",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "tightly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "his black seat belt",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a seat belt",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "his black seat belt",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "because it keeps him safe",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
+              "text": "during car journeys",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because it keeps him safe",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "a seat belt",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 4,
+        "headLemma": "belt"
+      },
+      "skills": [
+        "what",
+        "whatkind",
+        "how",
+        "when",
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 21.5,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 12.1,
+        "shapes": 4.0,
+        "length": 4.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "6 slots - more than year4 would normally show at once (3)"
+      ],
+      "order": 22
     }
   ]
 }
