@@ -137,7 +137,96 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year2_clothes.json",
   "tasks": [
     {
-      "id": "st_year2_clothes_019",
+      "id": "st_year2_clothes_009",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1048",
+      "image": "koleksigambar/basic_year2_clothes_sandals.png",
+      "sourceSentenceId": "s002",
+      "original": "The sandals have straps.",
+      "translation": {
+        "ms": "Sandal itu ada tali.",
+        "zh": "凉鞋有带子。",
+        "iba": "Sandal nya bisi tali."
+      },
+      "kernel": "The sandals have.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The sandals have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "straps",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the beach",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the sandals",
+        "determiner": "the",
+        "rest": "sandals",
+        "headLemma": "sandal",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "strap"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 1.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year2_clothes_031",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img443",
@@ -222,10 +311,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 2
     },
     {
-      "id": "st_year2_clothes_031",
+      "id": "st_year2_clothes_043",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img448",
@@ -310,10 +399,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
-      "id": "st_year2_clothes_045",
+      "id": "st_year2_clothes_057",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img452",
@@ -392,10 +481,187 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year2_clothes_039",
+      "id": "st_year2_clothes_004",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1046",
+      "image": "koleksigambar/basic_year2_clothes_pyjamas.png",
+      "sourceSentenceId": "s002",
+      "original": "The pyjamas have white stars.",
+      "translation": {
+        "ms": "Baju tidur itu ada bintang putih.",
+        "zh": "睡衣上有白色的星星。",
+        "iba": "Baju tinduk nya bisi bintang putih."
+      },
+      "kernel": "The pyjamas have.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The pyjamas have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "white stars",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the pyjamas",
+        "determiner": "the",
+        "rest": "pyjamas",
+        "headLemma": "pyjama",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "star"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year2_clothes_008",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1047",
+      "image": "koleksigambar/basic_year2_clothes_raincoat.png",
+      "sourceSentenceId": "s003",
+      "original": "The raincoat has a hood.",
+      "translation": {
+        "ms": "Baju hujan itu ada hud.",
+        "zh": "雨衣有兜帽。",
+        "iba": "Baju ujan nya bisi hud."
+      },
+      "kernel": "The raincoat has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The raincoat has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a hood",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rain",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the raincoat",
+        "determiner": "the",
+        "rest": "raincoat",
+        "headLemma": "raincoat",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hood"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 6
+    },
+    {
+      "id": "st_year2_clothes_051",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img450",
@@ -481,10 +747,187 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 7
     },
     {
-      "id": "st_year2_clothes_027",
+      "id": "st_year2_clothes_002",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1045",
+      "image": "koleksigambar/basic_year2_clothes_hat.png",
+      "sourceSentenceId": "s002",
+      "original": "The hat has a red ribbon.",
+      "translation": {
+        "ms": "Topi itu ada reben merah.",
+        "zh": "帽子上有红色的丝带。",
+        "iba": "Topi nya bisi reben mirah."
+      },
+      "kernel": "The hat has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The hat has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a red ribbon",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the hat",
+        "determiner": "the",
+        "rest": "hat",
+        "headLemma": "hat",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "ribbon"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 8
+    },
+    {
+      "id": "st_year2_clothes_006",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1047",
+      "image": "koleksigambar/basic_year2_clothes_raincoat.png",
+      "sourceSentenceId": "s001",
+      "original": "The child wears a yellow raincoat.",
+      "translation": {
+        "ms": "Kanak-kanak itu memakai baju hujan kuning.",
+        "zh": "那个小孩穿着黄色的雨衣。",
+        "iba": "Anak mit nya ngena baju ujan kuning."
+      },
+      "kernel": "The child wears.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child wears"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a yellow raincoat",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rain",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "raincoat"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 9
+    },
+    {
+      "id": "st_year2_clothes_039",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img447",
@@ -570,10 +1013,99 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 10
     },
     {
-      "id": "st_year2_clothes_025",
+      "id": "st_year2_clothes_011",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1049",
+      "image": "koleksigambar/basic_year2_clothes_scarf.png",
+      "sourceSentenceId": "s002",
+      "original": "It has red and white stripes.",
+      "translation": {
+        "ms": "Skarf itu ada jalur merah dan putih.",
+        "zh": "它有红白条纹。",
+        "iba": "Iya bisi jalur mirah enggau putih."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "red and white stripes",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a cold day",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "stripe"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.1,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year2_clothes_037",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img446",
@@ -652,10 +1184,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 12
     },
     {
-      "id": "st_year2_clothes_032",
+      "id": "st_year2_clothes_044",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img448",
@@ -740,10 +1272,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 13
     },
     {
-      "id": "st_year2_clothes_036",
+      "id": "st_year2_clothes_048",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img449",
@@ -822,10 +1354,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 14
     },
     {
-      "id": "st_year2_clothes_023",
+      "id": "st_year2_clothes_035",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img445",
@@ -904,10 +1436,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 15
     },
     {
-      "id": "st_year2_clothes_014",
+      "id": "st_year2_clothes_026",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img442",
@@ -955,11 +1487,11 @@
           ],
           "wrong": [
             {
-              "text": "on a hanger",
+              "text": "on my jacket",
               "reason": "question"
             },
             {
-              "text": "on my jacket",
+              "text": "on a hanger",
               "reason": "question"
             }
           ]
@@ -996,10 +1528,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 16
     },
     {
-      "id": "st_year2_clothes_042",
+      "id": "st_year2_clothes_054",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img451",
@@ -1078,10 +1610,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 17
     },
     {
-      "id": "st_year2_clothes_006",
+      "id": "st_year2_clothes_018",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img440",
@@ -1129,14 +1661,13 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "at a birthday party table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a party",
+              "reason": "question"
             }
           ]
         }
@@ -1172,10 +1703,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 18
     },
     {
-      "id": "st_year2_clothes_035",
+      "id": "st_year2_clothes_047",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img449",
@@ -1254,10 +1785,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 19
     },
     {
-      "id": "st_year2_clothes_001",
+      "id": "st_year2_clothes_013",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img439",
@@ -1311,13 +1842,13 @@
           ],
           "wrong": [
             {
+              "text": "on my head",
+              "reason": "question"
+            },
+            {
               "text": "on sunny days",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "on my head",
-              "reason": "question"
             }
           ]
         }
@@ -1345,10 +1876,10 @@
       "warnings": [
         "copula source: 'cap' pinned as the complement"
       ],
-      "order": 14
+      "order": 20
     },
     {
-      "id": "st_year2_clothes_030",
+      "id": "st_year2_clothes_042",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img448",
@@ -1437,10 +1968,10 @@
       "warnings": [
         "copula source: 'skirt' pinned as the complement"
       ],
-      "order": 15
+      "order": 21
     },
     {
-      "id": "st_year2_clothes_012",
+      "id": "st_year2_clothes_024",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img442",
@@ -1494,11 +2025,11 @@
           ],
           "wrong": [
             {
-              "text": "on a hanger",
+              "text": "on my jacket",
               "reason": "question"
             },
             {
-              "text": "on my jacket",
+              "text": "on a hanger",
               "reason": "question"
             }
           ]
@@ -1527,10 +2058,10 @@
       "warnings": [
         "copula source: 'jacket' pinned as the complement"
       ],
-      "order": 16
+      "order": 22
     },
     {
-      "id": "st_year2_clothes_038",
+      "id": "st_year2_clothes_050",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img450",
@@ -1614,10 +2145,10 @@
       "warnings": [
         "copula source: 'sweater' pinned as the complement"
       ],
-      "order": 17
+      "order": 23
     },
     {
-      "id": "st_year2_clothes_044",
+      "id": "st_year2_clothes_056",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img452",
@@ -1694,10 +2225,10 @@
       "warnings": [
         "copula source: 'shirt' pinned as the complement"
       ],
-      "order": 18
+      "order": 24
     },
     {
-      "id": "st_year2_clothes_004",
+      "id": "st_year2_clothes_016",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img439",
@@ -1785,10 +2316,10 @@
       "warnings": [
         "copula source: 'favourite' pinned as the complement"
       ],
-      "order": 19
+      "order": 25
     },
     {
-      "id": "st_year2_clothes_029",
+      "id": "st_year2_clothes_041",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img447",
@@ -1868,10 +2399,10 @@
       "warnings": [
         "copula source: 'comfortable' pinned as the complement"
       ],
-      "order": 20
+      "order": 26
     },
     {
-      "id": "st_year2_clothes_043",
+      "id": "st_year2_clothes_055",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img451",
@@ -1944,10 +2475,10 @@
       "warnings": [
         "copula source: 'comfortable' pinned as the complement"
       ],
-      "order": 21
+      "order": 27
     },
     {
-      "id": "st_year2_clothes_037",
+      "id": "st_year2_clothes_049",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img449",
@@ -2026,10 +2557,10 @@
       "warnings": [
         "copula source: 'soft' pinned as the complement"
       ],
-      "order": 22
+      "order": 28
     },
     {
-      "id": "st_year2_clothes_007",
+      "id": "st_year2_clothes_019",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img440",
@@ -2077,13 +2608,13 @@
           ],
           "wrong": [
             {
+              "text": "at a party",
+              "reason": "question"
+            },
+            {
               "text": "at a birthday party table",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "at a party",
-              "reason": "question"
             }
           ]
         }
@@ -2111,10 +2642,10 @@
       "warnings": [
         "copula source: 'food' pinned as the complement"
       ],
-      "order": 23
+      "order": 29
     },
     {
-      "id": "st_year2_clothes_021",
+      "id": "st_year2_clothes_033",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img444",
@@ -2198,10 +2729,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 24
+      "order": 30
     },
     {
-      "id": "st_year2_clothes_017",
+      "id": "st_year2_clothes_029",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img443",
@@ -2284,10 +2815,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 25
+      "order": 31
     },
     {
-      "id": "st_year2_clothes_033",
+      "id": "st_year2_clothes_045",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img448",
@@ -2335,14 +2866,14 @@
           ],
           "wrong": [
             {
-              "text": "a pretty blue bow",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "blue",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "a pretty blue bow",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -2375,10 +2906,101 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 26
+      "order": 32
     },
     {
-      "id": "st_year2_clothes_013",
+      "id": "st_year2_clothes_007",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1047",
+      "image": "koleksigambar/basic_year2_clothes_raincoat.png",
+      "sourceSentenceId": "s002",
+      "original": "The child stands in the rain.",
+      "translation": {
+        "ms": "Kanak-kanak itu berdiri dalam hujan.",
+        "zh": "那个小孩站在雨中。",
+        "iba": "Anak mit nya bediri dalam ujan."
+      },
+      "kernel": "The child stands.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child stands"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the rain",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a yellow raincoat",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a hood",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.1,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 33
+    },
+    {
+      "id": "st_year2_clothes_025",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img442",
@@ -2461,10 +3083,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 27
+      "order": 34
     },
     {
-      "id": "st_year2_clothes_015",
+      "id": "st_year2_clothes_027",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img442",
@@ -2547,10 +3169,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 28
+      "order": 35
     },
     {
-      "id": "st_year2_clothes_016",
+      "id": "st_year2_clothes_028",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img443",
@@ -2663,10 +3285,10 @@
       "warnings": [
         "copula source: 'jeans' pinned as the complement"
       ],
-      "order": 29
+      "order": 36
     },
     {
-      "id": "st_year2_clothes_024",
+      "id": "st_year2_clothes_036",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img446",
@@ -2773,10 +3395,10 @@
       "warnings": [
         "copula source: 'shoes' pinned as the complement"
       ],
-      "order": 30
+      "order": 37
     },
     {
-      "id": "st_year2_clothes_034",
+      "id": "st_year2_clothes_046",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img449",
@@ -2883,10 +3505,10 @@
       "warnings": [
         "copula source: 'socks' pinned as the complement"
       ],
-      "order": 31
+      "order": 38
     },
     {
-      "id": "st_year2_clothes_026",
+      "id": "st_year2_clothes_038",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img447",
@@ -3001,10 +3623,10 @@
       "warnings": [
         "copula source: 'shorts' pinned as the complement"
       ],
-      "order": 32
+      "order": 39
     },
     {
-      "id": "st_year2_clothes_041",
+      "id": "st_year2_clothes_053",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img451",
@@ -3111,10 +3733,10 @@
       "warnings": [
         "copula source: 'trousers' pinned as the complement"
       ],
-      "order": 33
+      "order": 40
     },
     {
-      "id": "st_year2_clothes_018",
+      "id": "st_year2_clothes_030",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img443",
@@ -3222,10 +3844,348 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 41
     },
     {
-      "id": "st_year2_clothes_028",
+      "id": "st_year2_clothes_010",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1048",
+      "image": "koleksigambar/basic_year2_clothes_sandals.png",
+      "sourceSentenceId": "s003",
+      "original": "I wear sandals at the beach.",
+      "translation": {
+        "ms": "Saya memakai sandal di pantai.",
+        "zh": "我在海滩穿凉鞋。",
+        "iba": "Aku ngena sandal ba pasir."
+      },
+      "kernel": "I wear.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wear"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "sandals",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the beach",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the beach",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "sandal"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 5.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 42
+    },
+    {
+      "id": "st_year2_clothes_001",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1044",
+      "image": "koleksigambar/basic_year2_clothes_boots.png",
+      "sourceSentenceId": "s003",
+      "original": "We wear boots in the rain.",
+      "translation": {
+        "ms": "Kami memakai kasut but semasa hujan.",
+        "zh": "下雨时我们穿靴子。",
+        "iba": "Kami ngena kasut but lebuh hari ujan."
+      },
+      "kernel": "We wear.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We wear"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "boots",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rain",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the rain",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "boot"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 5.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 43
+    },
+    {
+      "id": "st_year2_clothes_005",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1046",
+      "image": "koleksigambar/basic_year2_clothes_pyjamas.png",
+      "sourceSentenceId": "s003",
+      "original": "I wear pyjamas at night.",
+      "translation": {
+        "ms": "Saya memakai baju tidur pada waktu malam.",
+        "zh": "我晚上穿睡衣。",
+        "iba": "Aku ngena baju tinduk lebuh malam."
+      },
+      "kernel": "I wear.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wear"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "pyjamas",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "at night",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "pyjama"
+      },
+      "skills": [
+        "what",
+        "when"
+      ],
+      "stage": 7,
+      "difficulty": 5.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 44
+    },
+    {
+      "id": "st_year2_clothes_040",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img447",
@@ -3342,10 +4302,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 45
     },
     {
-      "id": "st_year2_clothes_046",
+      "id": "st_year2_clothes_058",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img452",
@@ -3455,10 +4415,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 46
     },
     {
-      "id": "st_year2_clothes_020",
+      "id": "st_year2_clothes_032",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img444",
@@ -3591,10 +4551,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 37
+      "order": 47
     },
     {
-      "id": "st_year2_clothes_002",
+      "id": "st_year2_clothes_014",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img439",
@@ -3681,7 +4641,7 @@
               "answers": "what"
             },
             {
-              "text": "new",
+              "text": "blue",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -3720,10 +4680,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 48
     },
     {
-      "id": "st_year2_clothes_040",
+      "id": "st_year2_clothes_052",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img450",
@@ -3845,10 +4805,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 49
     },
     {
-      "id": "st_year2_clothes_010",
+      "id": "st_year2_clothes_022",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img441",
@@ -3974,10 +4934,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 50
     },
     {
-      "id": "st_year2_clothes_008",
+      "id": "st_year2_clothes_020",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img440",
@@ -4033,7 +4993,7 @@
               "reason": "question"
             },
             {
-              "text": "slowly",
+              "text": "happily",
               "reason": "question",
               "answers": "how"
             }
@@ -4059,14 +5019,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "a big sandwich",
               "reason": "question",
               "answers": "what"
-            },
-            {
-              "text": "happy",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         }
@@ -4096,10 +5056,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 51
     },
     {
-      "id": "st_year2_clothes_003",
+      "id": "st_year2_clothes_015",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img439",
@@ -4222,10 +5182,255 @@
       "warnings": [
         "option 'on sunny days' repeats the word before it ('on') when the earlier chips are empty"
       ],
-      "order": 42
+      "order": 52
     },
     {
-      "id": "st_year2_clothes_022",
+      "id": "st_year2_clothes_003",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1045",
+      "image": "koleksigambar/basic_year2_clothes_hat.png",
+      "sourceSentenceId": "s003",
+      "original": "I wear a hat on a sunny day.",
+      "translation": {
+        "ms": "Saya memakai topi pada hari yang cerah.",
+        "zh": "晴天时我戴帽子。",
+        "iba": "Aku ngena topi ba hari panas."
+      },
+      "kernel": "I wear.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wear"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a hat",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "on a sunny day",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a hat",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a red ribbon",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hat"
+      },
+      "skills": [
+        "what",
+        "when"
+      ],
+      "stage": 7,
+      "difficulty": 7.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.5,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 53
+    },
+    {
+      "id": "st_year2_clothes_012",
+      "level": "year2",
+      "topic": "clothes",
+      "imageId": "img1049",
+      "image": "koleksigambar/basic_year2_clothes_scarf.png",
+      "sourceSentenceId": "s003",
+      "original": "I wear a scarf on a cold day.",
+      "translation": {
+        "ms": "Saya memakai skarf pada hari yang sejuk.",
+        "zh": "天冷时我戴围巾。",
+        "iba": "Aku ngena skarf ba hari ti chelap."
+      },
+      "kernel": "I wear.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wear"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a scarf",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a cold day",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "on a cold day",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a scarf",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "scarf"
+      },
+      "skills": [
+        "what",
+        "when"
+      ],
+      "stage": 7,
+      "difficulty": 7.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.5,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 54
+    },
+    {
+      "id": "st_year2_clothes_034",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img444",
@@ -4377,10 +5582,10 @@
         "participial describer 'wrapped' - check it is not half of a compound noun (wrapped present)",
         "3 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 43
+      "order": 55
     },
     {
-      "id": "st_year2_clothes_011",
+      "id": "st_year2_clothes_023",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img441",
@@ -4494,10 +5699,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 44
+      "order": 56
     },
     {
-      "id": "st_year2_clothes_005",
+      "id": "st_year2_clothes_017",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img440",
@@ -4599,8 +5804,9 @@
               "answers": "where"
             },
             {
-              "text": "at a party",
-              "reason": "question"
+              "text": "at the party table",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4624,14 +5830,14 @@
           ],
           "wrong": [
             {
-              "text": "a sandwich",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "young",
+              "text": "a big sandwich",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -4671,10 +5877,10 @@
       "warnings": [
         "3 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 45
+      "order": 57
     },
     {
-      "id": "st_year2_clothes_009",
+      "id": "st_year2_clothes_021",
       "level": "year2",
       "topic": "clothes",
       "imageId": "img440",
@@ -4747,9 +5953,9 @@
               "answers": "what"
             },
             {
-              "text": "common",
+              "text": "a sandwich",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         },
@@ -4773,13 +5979,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "at the party table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
-              "text": "at a party",
-              "reason": "question"
+              "text": "at a birthday party table",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4803,13 +6010,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "at the party table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
-              "text": "at a party",
-              "reason": "question"
+              "text": "at a birthday party table",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4838,9 +6046,8 @@
               "answers": "how"
             },
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a party",
+              "reason": "question"
             }
           ]
         },
@@ -4911,7 +6118,7 @@
       "warnings": [
         "5 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 46
+      "order": 58
     }
   ]
 }

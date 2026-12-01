@@ -137,7 +137,89 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year1_food.json",
   "tasks": [
     {
-      "id": "st_year1_food_007",
+      "id": "st_year1_food_009",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1026",
+      "image": "koleksigambar/basic_year1_food_noodles.png",
+      "sourceSentenceId": "s003",
+      "original": "I like noodles.",
+      "translation": {
+        "ms": "Saya suka mi.",
+        "zh": "我喜欢面条。",
+        "iba": "Aku rindu ka mi."
+      },
+      "kernel": "I like.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I like"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "noodles",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "noodle"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 1.2,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year1_food_019",
       "level": "year1",
       "topic": "food",
       "imageId": "img323",
@@ -222,10 +304,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 2
     },
     {
-      "id": "st_year1_food_013",
+      "id": "st_year1_food_025",
       "level": "year1",
       "topic": "food",
       "imageId": "img327",
@@ -304,10 +386,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
-      "id": "st_year1_food_002",
+      "id": "st_year1_food_014",
       "level": "year1",
       "topic": "food",
       "imageId": "img320",
@@ -386,10 +468,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year1_food_009",
+      "id": "st_year1_food_021",
       "level": "year1",
       "topic": "food",
       "imageId": "img324",
@@ -468,10 +550,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year1_food_012",
+      "id": "st_year1_food_024",
       "level": "year1",
       "topic": "food",
       "imageId": "img326",
@@ -550,10 +632,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year1_food_035",
+      "id": "st_year1_food_047",
       "level": "year1",
       "topic": "food",
       "imageId": "img337",
@@ -632,10 +714,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year1_food_044",
+      "id": "st_year1_food_056",
       "level": "year1",
       "topic": "food",
       "imageId": "img342",
@@ -714,10 +796,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year1_food_022",
+      "id": "st_year1_food_034",
       "level": "year1",
       "topic": "food",
       "imageId": "img330",
@@ -798,10 +880,98 @@
       "warnings": [
         "object is a bare pronoun: 'you'"
       ],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year1_food_001",
+      "id": "st_year1_food_006",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1024",
+      "image": "koleksigambar/basic_year1_food_egg.png",
+      "sourceSentenceId": "s004",
+      "original": "I eat an egg.",
+      "translation": {
+        "ms": "Saya makan sebiji telur.",
+        "zh": "我吃一个鸡蛋。",
+        "iba": "Aku makai sigi telu."
+      },
+      "kernel": "I eat.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I eat"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "an egg",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in an egg cup",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "egg"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.5,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 10
+    },
+    {
+      "id": "st_year1_food_013",
       "level": "year1",
       "topic": "food",
       "imageId": "img320",
@@ -880,10 +1050,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year1_food_003",
+      "id": "st_year1_food_015",
       "level": "year1",
       "topic": "food",
       "imageId": "img321",
@@ -962,10 +1132,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year1_food_008",
+      "id": "st_year1_food_020",
       "level": "year1",
       "topic": "food",
       "imageId": "img324",
@@ -1044,10 +1214,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year1_food_011",
+      "id": "st_year1_food_023",
       "level": "year1",
       "topic": "food",
       "imageId": "img326",
@@ -1126,10 +1296,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year1_food_038",
+      "id": "st_year1_food_050",
       "level": "year1",
       "topic": "food",
       "imageId": "img339",
@@ -1208,10 +1378,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year1_food_043",
+      "id": "st_year1_food_055",
       "level": "year1",
       "topic": "food",
       "imageId": "img342",
@@ -1290,10 +1460,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year1_food_042",
+      "id": "st_year1_food_002",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1022",
+      "image": "koleksigambar/basic_year1_food_bread.png",
+      "sourceSentenceId": "s004",
+      "original": "We cut the bread.",
+      "translation": {
+        "ms": "Kami memotong roti itu.",
+        "zh": "我们切面包。",
+        "iba": "Kami motong roti nya."
+      },
+      "kernel": "We cut.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We cut"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the bread",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bread"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.5,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 17
+    },
+    {
+      "id": "st_year1_food_054",
       "level": "year1",
       "topic": "food",
       "imageId": "img341",
@@ -1372,10 +1624,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 15
+      "order": 18
     },
     {
-      "id": "st_year1_food_034",
+      "id": "st_year1_food_046",
       "level": "year1",
       "topic": "food",
       "imageId": "img336",
@@ -1454,10 +1706,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 16
+      "order": 19
     },
     {
-      "id": "st_year1_food_023",
+      "id": "st_year1_food_003",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1023",
+      "image": "koleksigambar/basic_year1_food_durian.png",
+      "sourceSentenceId": "s001",
+      "original": "The durian has sharp thorns.",
+      "translation": {
+        "ms": "Durian itu ada duri yang tajam.",
+        "zh": "榴莲有锋利的刺。",
+        "iba": "Durian nya bisi duri ti tajam."
+      },
+      "kernel": "The durian has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The durian has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "sharp thorns",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the durian",
+        "determiner": "the",
+        "rest": "durian",
+        "headLemma": "durian",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "thorn"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 20
+    },
+    {
+      "id": "st_year1_food_035",
       "level": "year1",
       "topic": "food",
       "imageId": "img331",
@@ -1536,10 +1870,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 17
+      "order": 21
     },
     {
-      "id": "st_year1_food_040",
+      "id": "st_year1_food_010",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1026",
+      "image": "koleksigambar/basic_year1_food_noodles.png",
+      "sourceSentenceId": "s004",
+      "original": "The noodles have green vegetables.",
+      "translation": {
+        "ms": "Mi itu ada sayur hijau.",
+        "zh": "面条里有绿色的蔬菜。",
+        "iba": "Mi nya bisi sayur gadong."
+      },
+      "kernel": "The noodles have.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The noodles have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "green vegetables",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the noodles",
+        "determiner": "the",
+        "rest": "noodles",
+        "headLemma": "noodle",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "vegetable"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 22
+    },
+    {
+      "id": "st_year1_food_052",
       "level": "year1",
       "topic": "food",
       "imageId": "img340",
@@ -1618,10 +2034,174 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 18
+      "order": 23
     },
     {
-      "id": "st_year1_food_045",
+      "id": "st_year1_food_008",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1025",
+      "image": "koleksigambar/basic_year1_food_mango.png",
+      "sourceSentenceId": "s004",
+      "original": "I eat a ripe mango.",
+      "translation": {
+        "ms": "Saya makan mangga yang masak.",
+        "zh": "我吃一个成熟的芒果。",
+        "iba": "Aku makai mangga ti masak."
+      },
+      "kernel": "I eat.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I eat"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a ripe mango",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "mango"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 24
+    },
+    {
+      "id": "st_year1_food_012",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1027",
+      "image": "koleksigambar/basic_year1_food_papaya.png",
+      "sourceSentenceId": "s004",
+      "original": "I eat the sweet papaya.",
+      "translation": {
+        "ms": "Saya makan betik yang manis itu.",
+        "zh": "我吃甜甜的木瓜。",
+        "iba": "Aku makai betik ti manis nya."
+      },
+      "kernel": "I eat.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I eat"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the sweet papaya",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "papaya"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 25
+    },
+    {
+      "id": "st_year1_food_057",
       "level": "year1",
       "topic": "food",
       "imageId": "img343",
@@ -1700,10 +2280,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 19
+      "order": 26
     },
     {
-      "id": "st_year1_food_015",
+      "id": "st_year1_food_004",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1023",
+      "image": "koleksigambar/basic_year1_food_durian.png",
+      "sourceSentenceId": "s003",
+      "original": "It has a strong smell.",
+      "translation": {
+        "ms": "Durian itu ada bau yang kuat.",
+        "zh": "它有浓烈的气味。",
+        "iba": "Iya bisi bau ti kuat."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a strong smell",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "smell"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 27
+    },
+    {
+      "id": "st_year1_food_027",
       "level": "year1",
       "topic": "food",
       "imageId": "img328",
@@ -1782,10 +2444,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 20
+      "order": 28
     },
     {
-      "id": "st_year1_food_031",
+      "id": "st_year1_food_043",
       "level": "year1",
       "topic": "food",
       "imageId": "img335",
@@ -1871,10 +2533,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 21
+      "order": 29
     },
     {
-      "id": "st_year1_food_033",
+      "id": "st_year1_food_045",
       "level": "year1",
       "topic": "food",
       "imageId": "img336",
@@ -1953,10 +2615,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 22
+      "order": 30
     },
     {
-      "id": "st_year1_food_036",
+      "id": "st_year1_food_048",
       "level": "year1",
       "topic": "food",
       "imageId": "img338",
@@ -2035,10 +2697,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 23
+      "order": 31
     },
     {
-      "id": "st_year1_food_041",
+      "id": "st_year1_food_053",
       "level": "year1",
       "topic": "food",
       "imageId": "img341",
@@ -2117,10 +2779,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 24
+      "order": 32
     },
     {
-      "id": "st_year1_food_046",
+      "id": "st_year1_food_058",
       "level": "year1",
       "topic": "food",
       "imageId": "img343",
@@ -2199,10 +2861,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 25
+      "order": 33
     },
     {
-      "id": "st_year1_food_014",
+      "id": "st_year1_food_026",
       "level": "year1",
       "topic": "food",
       "imageId": "img327",
@@ -2281,10 +2943,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 26
+      "order": 34
     },
     {
-      "id": "st_year1_food_037",
+      "id": "st_year1_food_049",
       "level": "year1",
       "topic": "food",
       "imageId": "img338",
@@ -2363,10 +3025,256 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 27
+      "order": 35
     },
     {
-      "id": "st_year1_food_010",
+      "id": "st_year1_food_007",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1025",
+      "image": "koleksigambar/basic_year1_food_mango.png",
+      "sourceSentenceId": "s002",
+      "original": "The mango has a green leaf.",
+      "translation": {
+        "ms": "Mangga itu ada sehelai daun hijau.",
+        "zh": "芒果有一片绿叶。",
+        "iba": "Mangga nya bisi siti daun gadong."
+      },
+      "kernel": "The mango has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The mango has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a green leaf",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the mango",
+        "determiner": "the",
+        "rest": "mango",
+        "headLemma": "mango",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "leaf"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 36
+    },
+    {
+      "id": "st_year1_food_011",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1027",
+      "image": "koleksigambar/basic_year1_food_papaya.png",
+      "sourceSentenceId": "s003",
+      "original": "The papaya has many small seeds.",
+      "translation": {
+        "ms": "Betik itu ada banyak biji kecil.",
+        "zh": "木瓜有很多小种子。",
+        "iba": "Betik nya bisi mayuh dedak ti mit."
+      },
+      "kernel": "The papaya has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The papaya has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "many small seeds",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the papaya",
+        "determiner": "the",
+        "rest": "papaya",
+        "headLemma": "papaya",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "seed"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 37
+    },
+    {
+      "id": "st_year1_food_001",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1022",
+      "image": "koleksigambar/basic_year1_food_bread.png",
+      "sourceSentenceId": "s003",
+      "original": "I eat a slice of bread.",
+      "translation": {
+        "ms": "Saya makan sehiris roti.",
+        "zh": "我吃一片面包。",
+        "iba": "Aku makai sehiris roti."
+      },
+      "kernel": "I eat.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I eat"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a slice of bread",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "slice"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.1,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 38
+    },
+    {
+      "id": "st_year1_food_022",
       "level": "year1",
       "topic": "food",
       "imageId": "img325",
@@ -2445,10 +3353,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 28
+      "order": 39
     },
     {
-      "id": "st_year1_food_039",
+      "id": "st_year1_food_051",
       "level": "year1",
       "topic": "food",
       "imageId": "img340",
@@ -2527,10 +3435,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 29
+      "order": 40
     },
     {
-      "id": "st_year1_food_021",
+      "id": "st_year1_food_033",
       "level": "year1",
       "topic": "food",
       "imageId": "img330",
@@ -2616,10 +3524,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 30
+      "order": 41
     },
     {
-      "id": "st_year1_food_024",
+      "id": "st_year1_food_036",
       "level": "year1",
       "topic": "food",
       "imageId": "img332",
@@ -2698,10 +3606,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 31
+      "order": 42
     },
     {
-      "id": "st_year1_food_018",
+      "id": "st_year1_food_030",
       "level": "year1",
       "topic": "food",
       "imageId": "img329",
@@ -2749,13 +3657,13 @@
           ],
           "wrong": [
             {
-              "text": "beside the yellow curtain",
-              "reason": "question"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "beside the yellow curtain",
+              "reason": "question"
             }
           ]
         }
@@ -2791,10 +3699,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 32
+      "order": 43
     },
     {
-      "id": "st_year1_food_004",
+      "id": "st_year1_food_016",
       "level": "year1",
       "topic": "food",
       "imageId": "img322",
@@ -2871,10 +3779,10 @@
       "warnings": [
         "copula source: 'vegetable' pinned as the complement"
       ],
-      "order": 33
+      "order": 44
     },
     {
-      "id": "st_year1_food_026",
+      "id": "st_year1_food_038",
       "level": "year1",
       "topic": "food",
       "imageId": "img332",
@@ -2939,10 +3847,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 34
+      "order": 45
     },
     {
-      "id": "st_year1_food_017",
+      "id": "st_year1_food_029",
       "level": "year1",
       "topic": "food",
       "imageId": "img329",
@@ -3030,10 +3938,10 @@
       "warnings": [
         "copula source: 'habit' pinned as the complement"
       ],
-      "order": 35
+      "order": 46
     },
     {
-      "id": "st_year1_food_027",
+      "id": "st_year1_food_039",
       "level": "year1",
       "topic": "food",
       "imageId": "img333",
@@ -3109,10 +4017,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 36
+      "order": 47
     },
     {
-      "id": "st_year1_food_029",
+      "id": "st_year1_food_041",
       "level": "year1",
       "topic": "food",
       "imageId": "img334",
@@ -3188,10 +4096,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 37
+      "order": 48
     },
     {
-      "id": "st_year1_food_032",
+      "id": "st_year1_food_044",
       "level": "year1",
       "topic": "food",
       "imageId": "img335",
@@ -3274,10 +4182,96 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 38
+      "order": 49
     },
     {
-      "id": "st_year1_food_025",
+      "id": "st_year1_food_005",
+      "level": "year1",
+      "topic": "food",
+      "imageId": "img1024",
+      "image": "koleksigambar/basic_year1_food_egg.png",
+      "sourceSentenceId": "s002",
+      "original": "The egg sits in an egg cup.",
+      "translation": {
+        "ms": "Telur itu terletak di dalam bekas telur.",
+        "zh": "鸡蛋放在蛋杯里。",
+        "iba": "Telu nya beletak dalam chawan telu."
+      },
+      "kernel": "The egg sits.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The egg sits"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in an egg cup",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "an egg",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the egg",
+        "determiner": "the",
+        "rest": "egg",
+        "headLemma": "egg",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 50
+    },
+    {
+      "id": "st_year1_food_037",
       "level": "year1",
       "topic": "food",
       "imageId": "img332",
@@ -3375,10 +4369,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 39
+      "order": 51
     },
     {
-      "id": "st_year1_food_005",
+      "id": "st_year1_food_017",
       "level": "year1",
       "topic": "food",
       "imageId": "img322",
@@ -3483,10 +4477,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 40
+      "order": 52
     },
     {
-      "id": "st_year1_food_028",
+      "id": "st_year1_food_040",
       "level": "year1",
       "topic": "food",
       "imageId": "img333",
@@ -3597,10 +4591,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 41
+      "order": 53
     },
     {
-      "id": "st_year1_food_030",
+      "id": "st_year1_food_042",
       "level": "year1",
       "topic": "food",
       "imageId": "img334",
@@ -3711,10 +4705,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 42
+      "order": 54
     },
     {
-      "id": "st_year1_food_020",
+      "id": "st_year1_food_032",
       "level": "year1",
       "topic": "food",
       "imageId": "img330",
@@ -3843,10 +4837,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 43
+      "order": 55
     },
     {
-      "id": "st_year1_food_016",
+      "id": "st_year1_food_028",
       "level": "year1",
       "topic": "food",
       "imageId": "img329",
@@ -3985,10 +4979,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 44
+      "order": 56
     },
     {
-      "id": "st_year1_food_006",
+      "id": "st_year1_food_018",
       "level": "year1",
       "topic": "food",
       "imageId": "img323",
@@ -4106,10 +5100,10 @@
       "warnings": [
         "2 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 45
+      "order": 57
     },
     {
-      "id": "st_year1_food_019",
+      "id": "st_year1_food_031",
       "level": "year1",
       "topic": "food",
       "imageId": "img329",
@@ -4177,9 +5171,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "healthy",
@@ -4238,9 +5232,8 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
+              "text": "beside the yellow curtain",
+              "reason": "question"
             },
             {
               "text": "happily",
@@ -4347,7 +5340,7 @@
       "warnings": [
         "5 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 46
+      "order": 58
     }
   ]
 }

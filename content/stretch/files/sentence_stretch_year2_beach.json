@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year2_beach.json",
   "tasks": [
     {
-      "id": "st_year2_beach_017",
+      "id": "st_year2_beach_023",
       "level": "year2",
       "topic": "beach",
       "imageId": "img415",
@@ -219,7 +219,7 @@
       "order": 1
     },
     {
-      "id": "st_year2_beach_026",
+      "id": "st_year2_beach_032",
       "level": "year2",
       "topic": "beach",
       "imageId": "img419",
@@ -307,7 +307,7 @@
       "order": 2
     },
     {
-      "id": "st_year2_beach_006",
+      "id": "st_year2_beach_012",
       "level": "year2",
       "topic": "beach",
       "imageId": "img411",
@@ -395,7 +395,7 @@
       "order": 3
     },
     {
-      "id": "st_year2_beach_020",
+      "id": "st_year2_beach_026",
       "level": "year2",
       "topic": "beach",
       "imageId": "img417",
@@ -477,7 +477,7 @@
       "order": 4
     },
     {
-      "id": "st_year2_beach_024",
+      "id": "st_year2_beach_030",
       "level": "year2",
       "topic": "beach",
       "imageId": "img419",
@@ -565,7 +565,7 @@
       "order": 5
     },
     {
-      "id": "st_year2_beach_039",
+      "id": "st_year2_beach_045",
       "level": "year2",
       "topic": "beach",
       "imageId": "img425",
@@ -647,7 +647,100 @@
       "order": 6
     },
     {
-      "id": "st_year2_beach_001",
+      "id": "st_year2_beach_002",
+      "level": "year2",
+      "topic": "beach",
+      "imageId": "img1040",
+      "image": "koleksigambar/basic_year2_beach_seagull.png",
+      "sourceSentenceId": "s001",
+      "original": "The seagull has grey wings.",
+      "translation": {
+        "ms": "Burung camar itu ada sayap kelabu.",
+        "zh": "海鸥有灰色的翅膀。",
+        "iba": "Burung camar nya bisi kepak kelabu."
+      },
+      "kernel": "The seagull has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The seagull has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "grey wings",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "near the sea",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the sand",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the seagull",
+        "determiner": "the",
+        "rest": "seagull",
+        "headLemma": "seagull",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "wing"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 7
+    },
+    {
+      "id": "st_year2_beach_007",
       "level": "year2",
       "topic": "beach",
       "imageId": "img409",
@@ -732,10 +825,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year2_beach_022",
+      "id": "st_year2_beach_028",
       "level": "year2",
       "topic": "beach",
       "imageId": "img418",
@@ -814,10 +907,98 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year2_beach_016",
+      "id": "st_year2_beach_005",
+      "level": "year2",
+      "topic": "beach",
+      "imageId": "img1041",
+      "image": "koleksigambar/basic_year2_beach_starfish.png",
+      "sourceSentenceId": "s002",
+      "original": "The starfish has five arms.",
+      "translation": {
+        "ms": "Tapak sulaiman itu ada lima lengan.",
+        "zh": "海星有五条腕。",
+        "iba": "Tapak sulaiman nya bisi lima lengan."
+      },
+      "kernel": "The starfish has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The starfish has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "five arms",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sand",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the starfish",
+        "determiner": "the",
+        "rest": "starfish",
+        "headLemma": "starfish",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "arm"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 10
+    },
+    {
+      "id": "st_year2_beach_022",
       "level": "year2",
       "topic": "beach",
       "imageId": "img414",
@@ -905,10 +1086,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'protects' as a noun"
       ],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year2_beach_029",
+      "id": "st_year2_beach_035",
       "level": "year2",
       "topic": "beach",
       "imageId": "img421",
@@ -993,10 +1174,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year2_beach_003",
+      "id": "st_year2_beach_009",
       "level": "year2",
       "topic": "beach",
       "imageId": "img410",
@@ -1085,10 +1266,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year2_beach_018",
+      "id": "st_year2_beach_024",
       "level": "year2",
       "topic": "beach",
       "imageId": "img416",
@@ -1173,10 +1354,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year2_beach_040",
+      "id": "st_year2_beach_046",
       "level": "year2",
       "topic": "beach",
       "imageId": "img425",
@@ -1255,10 +1436,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year2_beach_041",
+      "id": "st_year2_beach_047",
       "level": "year2",
       "topic": "beach",
       "imageId": "img425",
@@ -1337,10 +1518,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year2_beach_007",
+      "id": "st_year2_beach_001",
+      "level": "year2",
+      "topic": "beach",
+      "imageId": "img1039",
+      "image": "koleksigambar/basic_year2_beach_bucket.png",
+      "sourceSentenceId": "s003",
+      "original": "I fill the bucket with sand.",
+      "translation": {
+        "ms": "Saya mengisi baldi dengan pasir.",
+        "zh": "我把沙子装进桶里。",
+        "iba": "Aku ngisi baldi enggau pasir."
+      },
+      "kernel": "I fill with sand.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I fill"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "with sand."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the bucket",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bucket"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.9,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 17
+    },
+    {
+      "id": "st_year2_beach_013",
       "level": "year2",
       "topic": "beach",
       "imageId": "img411",
@@ -1425,10 +1688,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 15
+      "order": 18
     },
     {
-      "id": "st_year2_beach_031",
+      "id": "st_year2_beach_037",
       "level": "year2",
       "topic": "beach",
       "imageId": "img421",
@@ -1513,10 +1776,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 16
+      "order": 19
     },
     {
-      "id": "st_year2_beach_042",
+      "id": "st_year2_beach_048",
       "level": "year2",
       "topic": "beach",
       "imageId": "img425",
@@ -1595,10 +1858,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 17
+      "order": 20
     },
     {
-      "id": "st_year2_beach_037",
+      "id": "st_year2_beach_043",
       "level": "year2",
       "topic": "beach",
       "imageId": "img424",
@@ -1684,10 +1947,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 18
+      "order": 21
     },
     {
-      "id": "st_year2_beach_021",
+      "id": "st_year2_beach_027",
       "level": "year2",
       "topic": "beach",
       "imageId": "img417",
@@ -1766,10 +2029,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 19
+      "order": 22
     },
     {
-      "id": "st_year2_beach_023",
+      "id": "st_year2_beach_029",
       "level": "year2",
       "topic": "beach",
       "imageId": "img418",
@@ -1848,10 +2111,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 20
+      "order": 23
     },
     {
-      "id": "st_year2_beach_044",
+      "id": "st_year2_beach_050",
       "level": "year2",
       "topic": "beach",
       "imageId": "img426",
@@ -1936,10 +2199,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 21
+      "order": 24
     },
     {
-      "id": "st_year2_beach_010",
+      "id": "st_year2_beach_016",
       "level": "year2",
       "topic": "beach",
       "imageId": "img412",
@@ -1987,12 +2250,11 @@
           ],
           "wrong": [
             {
-              "text": "along the sandy beach",
-              "reason": "question",
-              "answers": "where"
+              "text": "along a sandy beach shoreline",
+              "reason": "question"
             },
             {
-              "text": "along sandy shores",
+              "text": "along the sandy beach",
               "reason": "question",
               "answers": "where"
             }
@@ -2030,10 +2292,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 22
+      "order": 25
     },
     {
-      "id": "st_year2_beach_034",
+      "id": "st_year2_beach_040",
       "level": "year2",
       "topic": "beach",
       "imageId": "img423",
@@ -2093,12 +2355,12 @@
           ],
           "wrong": [
             {
-              "text": "over the sea",
+              "text": "in the sky",
               "reason": "question",
               "answers": "where"
             },
             {
-              "text": "in the sky",
+              "text": "over the sea",
               "reason": "question",
               "answers": "where"
             }
@@ -2128,10 +2390,10 @@
       "warnings": [
         "copula source: 'day' pinned as the complement"
       ],
-      "order": 23
+      "order": 26
     },
     {
-      "id": "st_year2_beach_045",
+      "id": "st_year2_beach_051",
       "level": "year2",
       "topic": "beach",
       "imageId": "img426",
@@ -2208,10 +2470,10 @@
       "warnings": [
         "copula source: 'experience' pinned as the complement"
       ],
-      "order": 24
+      "order": 27
     },
     {
-      "id": "st_year2_beach_038",
+      "id": "st_year2_beach_044",
       "level": "year2",
       "topic": "beach",
       "imageId": "img424",
@@ -2283,10 +2545,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 25
+      "order": 28
     },
     {
-      "id": "st_year2_beach_014",
+      "id": "st_year2_beach_020",
       "level": "year2",
       "topic": "beach",
       "imageId": "img413",
@@ -2351,10 +2613,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 26
+      "order": 29
     },
     {
-      "id": "st_year2_beach_011",
+      "id": "st_year2_beach_017",
       "level": "year2",
       "topic": "beach",
       "imageId": "img412",
@@ -2402,14 +2664,14 @@
           ],
           "wrong": [
             {
-              "text": "along sandy shores",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "along sandy shores",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -2437,10 +2699,10 @@
       "warnings": [
         "copula source: 'adventure' pinned as the complement"
       ],
-      "order": 27
+      "order": 30
     },
     {
-      "id": "st_year2_beach_036",
+      "id": "st_year2_beach_042",
       "level": "year2",
       "topic": "beach",
       "imageId": "img424",
@@ -2516,10 +2778,96 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 28
+      "order": 31
     },
     {
-      "id": "st_year2_beach_015",
+      "id": "st_year2_beach_006",
+      "level": "year2",
+      "topic": "beach",
+      "imageId": "img1041",
+      "image": "koleksigambar/basic_year2_beach_starfish.png",
+      "sourceSentenceId": "s003",
+      "original": "It lies on the sand.",
+      "translation": {
+        "ms": "Tapak sulaiman itu terbaring di atas pasir.",
+        "zh": "它躺在沙子上。",
+        "iba": "Iya gali ba atas pasir."
+      },
+      "kernel": "It lies.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It lies"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the sand",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "five arms",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 4.9,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 32
+    },
+    {
+      "id": "st_year2_beach_021",
       "level": "year2",
       "topic": "beach",
       "imageId": "img414",
@@ -2602,10 +2950,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 29
+      "order": 33
     },
     {
-      "id": "st_year2_beach_005",
+      "id": "st_year2_beach_011",
       "level": "year2",
       "topic": "beach",
       "imageId": "img410",
@@ -2694,10 +3042,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 30
+      "order": 34
     },
     {
-      "id": "st_year2_beach_004",
+      "id": "st_year2_beach_010",
       "level": "year2",
       "topic": "beach",
       "imageId": "img410",
@@ -2780,10 +3128,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 31
+      "order": 35
     },
     {
-      "id": "st_year2_beach_032",
+      "id": "st_year2_beach_038",
       "level": "year2",
       "topic": "beach",
       "imageId": "img423",
@@ -2866,10 +3214,89 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 32
+      "order": 36
     },
     {
-      "id": "st_year2_beach_028",
+      "id": "st_year2_beach_004",
+      "level": "year2",
+      "topic": "beach",
+      "imageId": "img1040",
+      "image": "koleksigambar/basic_year2_beach_seagull.png",
+      "sourceSentenceId": "s003",
+      "original": "A seagull lives near the sea.",
+      "translation": {
+        "ms": "Burung camar tinggal berhampiran laut.",
+        "zh": "海鸥住在海边。",
+        "iba": "Burung camar diau semak laut."
+      },
+      "kernel": "A seagull lives.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A seagull lives"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "near the sea",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a seagull",
+        "determiner": "a",
+        "rest": "seagull",
+        "headLemma": "seagull",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.1,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 37
+    },
+    {
+      "id": "st_year2_beach_034",
       "level": "year2",
       "topic": "beach",
       "imageId": "img420",
@@ -2952,10 +3379,89 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 33
+      "order": 38
     },
     {
-      "id": "st_year2_beach_002",
+      "id": "st_year2_beach_003",
+      "level": "year2",
+      "topic": "beach",
+      "imageId": "img1040",
+      "image": "koleksigambar/basic_year2_beach_seagull.png",
+      "sourceSentenceId": "s002",
+      "original": "The seagull stands on the sand.",
+      "translation": {
+        "ms": "Burung camar itu berdiri di atas pasir.",
+        "zh": "海鸥站在沙子上。",
+        "iba": "Burung camar nya bediri ba atas pasir."
+      },
+      "kernel": "The seagull stands.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The seagull stands"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the sand",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the seagull",
+        "determiner": "the",
+        "rest": "seagull",
+        "headLemma": "seagull",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.1,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 39
+    },
+    {
+      "id": "st_year2_beach_008",
       "level": "year2",
       "topic": "beach",
       "imageId": "img409",
@@ -3038,10 +3544,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 34
+      "order": 40
     },
     {
-      "id": "st_year2_beach_030",
+      "id": "st_year2_beach_036",
       "level": "year2",
       "topic": "beach",
       "imageId": "img421",
@@ -3129,10 +3635,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 35
+      "order": 41
     },
     {
-      "id": "st_year2_beach_025",
+      "id": "st_year2_beach_031",
       "level": "year2",
       "topic": "beach",
       "imageId": "img419",
@@ -3192,12 +3698,12 @@
           ],
           "wrong": [
             {
-              "text": "many pictures",
+              "text": "a book",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "a book",
+              "text": "many pictures",
               "reason": "question",
               "answers": "what"
             }
@@ -3232,10 +3738,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 36
+      "order": 42
     },
     {
-      "id": "st_year2_beach_008",
+      "id": "st_year2_beach_014",
       "level": "year2",
       "topic": "beach",
       "imageId": "img411",
@@ -3318,10 +3824,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 37
+      "order": 43
     },
     {
-      "id": "st_year2_beach_035",
+      "id": "st_year2_beach_041",
       "level": "year2",
       "topic": "beach",
       "imageId": "img424",
@@ -3404,10 +3910,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 38
+      "order": 44
     },
     {
-      "id": "st_year2_beach_033",
+      "id": "st_year2_beach_039",
       "level": "year2",
       "topic": "beach",
       "imageId": "img423",
@@ -3519,10 +4025,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 45
     },
     {
-      "id": "st_year2_beach_027",
+      "id": "st_year2_beach_033",
       "level": "year2",
       "topic": "beach",
       "imageId": "img420",
@@ -3643,10 +4149,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 46
     },
     {
-      "id": "st_year2_beach_019",
+      "id": "st_year2_beach_025",
       "level": "year2",
       "topic": "beach",
       "imageId": "img416",
@@ -3767,10 +4273,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 47
     },
     {
-      "id": "st_year2_beach_009",
+      "id": "st_year2_beach_015",
       "level": "year2",
       "topic": "beach",
       "imageId": "img412",
@@ -3826,9 +4332,9 @@
               "reason": "question"
             },
             {
-              "text": "along sandy shores",
+              "text": "slowly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -3857,9 +4363,9 @@
               "answers": "what"
             },
             {
-              "text": "slowly",
+              "text": "exciting",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3896,10 +4402,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 42
+      "order": 48
     },
     {
-      "id": "st_year2_beach_012",
+      "id": "st_year2_beach_018",
       "level": "year2",
       "topic": "beach",
       "imageId": "img412",
@@ -3960,8 +4466,9 @@
               "answers": "where"
             },
             {
-              "text": "along a sandy beach shoreline",
-              "reason": "question"
+              "text": "along the sandy beach",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -3990,9 +4497,9 @@
               "answers": "where"
             },
             {
-              "text": "along the sandy beach",
+              "text": "slowly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -4022,14 +4529,14 @@
           ],
           "wrong": [
             {
-              "text": "a horse",
+              "text": "exciting",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "the wind",
+              "text": "young",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -4062,10 +4569,10 @@
       "warnings": [
         "3 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 43
+      "order": 49
     },
     {
-      "id": "st_year2_beach_043",
+      "id": "st_year2_beach_049",
       "level": "year2",
       "topic": "beach",
       "imageId": "img426",
@@ -4180,10 +4687,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'family' as a noun"
       ],
-      "order": 44
+      "order": 50
     },
     {
-      "id": "st_year2_beach_013",
+      "id": "st_year2_beach_019",
       "level": "year2",
       "topic": "beach",
       "imageId": "img412",
@@ -4256,9 +4763,9 @@
               "answers": "how"
             },
             {
-              "text": "exciting",
+              "text": "the wind",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         },
@@ -4287,9 +4794,8 @@
               "answers": "where"
             },
             {
-              "text": "along sandy shores",
-              "reason": "question",
-              "answers": "where"
+              "text": "along a sandy beach shoreline",
+              "reason": "question"
             }
           ]
         },
@@ -4318,8 +4824,9 @@
               "answers": "how"
             },
             {
-              "text": "along a sandy beach shoreline",
-              "reason": "question"
+              "text": "along sandy shores",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4343,9 +4850,9 @@
           ],
           "wrong": [
             {
-              "text": "along the sandy beach",
+              "text": "slowly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             },
             {
               "text": "along sandy shores",
@@ -4385,7 +4892,7 @@
               "answers": "what"
             },
             {
-              "text": "a horse",
+              "text": "the wind",
               "reason": "question",
               "answers": "what"
             }
@@ -4421,7 +4928,7 @@
       "warnings": [
         "5 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 45
+      "order": 51
     }
   ]
 }

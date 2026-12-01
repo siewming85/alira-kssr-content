@@ -140,6 +140,170 @@
       "id": "st_year2_home_001",
       "level": "year2",
       "topic": "home",
+      "imageId": "img1050",
+      "image": "koleksigambar/basic_year2_home_bathtub.png",
+      "sourceSentenceId": "s002",
+      "original": "I see many bubbles.",
+      "translation": {
+        "ms": "Saya nampak banyak buih.",
+        "zh": "我看到很多泡泡。",
+        "iba": "Aku meda mayuh buih."
+      },
+      "kernel": "I see.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I see"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "many bubbles",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bubble"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.5,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year2_home_006",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1053",
+      "image": "koleksigambar/basic_year2_home_gate.png",
+      "sourceSentenceId": "s003",
+      "original": "My friend opens the gate.",
+      "translation": {
+        "ms": "Kawan saya membuka pintu pagar.",
+        "zh": "我的朋友打开大门。",
+        "iba": "Pangan aku muka pintu pagar."
+      },
+      "kernel": "My friend opens.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "My friend opens"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the gate",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "my friend",
+        "determiner": "my",
+        "rest": "friend",
+        "headLemma": "friend",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "gate"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year2_home_015",
+      "level": "year2",
+      "topic": "home",
       "imageId": "img462",
       "image": "koleksigambar/basic_year2_home_bathroom.webp",
       "sourceSentenceId": "s002",
@@ -226,10 +390,98 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 3
     },
     {
-      "id": "st_year2_home_022",
+      "id": "st_year2_home_007",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1054",
+      "image": "koleksigambar/basic_year2_home_roof.png",
+      "sourceSentenceId": "s001",
+      "original": "The house has a red roof.",
+      "translation": {
+        "ms": "Rumah itu ada bumbung merah.",
+        "zh": "房子有红色的屋顶。",
+        "iba": "Rumah nya bisi atap mirah."
+      },
+      "kernel": "The house has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The house has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a red roof",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rain",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the house",
+        "determiner": "the",
+        "rest": "house",
+        "headLemma": "house",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "roof"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year2_home_036",
       "level": "year2",
       "topic": "home",
       "imageId": "img470",
@@ -315,10 +567,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 5
     },
     {
-      "id": "st_year2_home_039",
+      "id": "st_year2_home_053",
       "level": "year2",
       "topic": "home",
       "imageId": "img475",
@@ -402,10 +654,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 6
     },
     {
-      "id": "st_year2_home_024",
+      "id": "st_year2_home_038",
       "level": "year2",
       "topic": "home",
       "imageId": "img470",
@@ -491,10 +743,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 7
     },
     {
-      "id": "st_year2_home_037",
+      "id": "st_year2_home_051",
       "level": "year2",
       "topic": "home",
       "imageId": "img474",
@@ -573,10 +825,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 8
     },
     {
-      "id": "st_year2_home_014",
+      "id": "st_year2_home_028",
       "level": "year2",
       "topic": "home",
       "imageId": "img467",
@@ -662,10 +914,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 9
     },
     {
-      "id": "st_year2_home_035",
+      "id": "st_year2_home_049",
       "level": "year2",
       "topic": "home",
       "imageId": "img474",
@@ -744,10 +996,170 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 10
     },
     {
-      "id": "st_year2_home_021",
+      "id": "st_year2_home_004",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1052",
+      "image": "koleksigambar/basic_year2_home_fan.png",
+      "sourceSentenceId": "s001",
+      "original": "This is a white fan.",
+      "translation": {
+        "ms": "Ini kipas putih.",
+        "zh": "这是一台白色的风扇。",
+        "iba": "Tu kipas putih."
+      },
+      "kernel": "This is a fan.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "This is a"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "fan."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "white",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the fan",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'fan' pinned as the complement"
+      ],
+      "order": 11
+    },
+    {
+      "id": "st_year2_home_011",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1056",
+      "image": "koleksigambar/basic_year2_home_sink.png",
+      "sourceSentenceId": "s001",
+      "original": "This is a white sink.",
+      "translation": {
+        "ms": "Ini sinki putih.",
+        "zh": "这是一个白色的洗手盆。",
+        "iba": "Tu sinki putih."
+      },
+      "kernel": "This is a sink.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "This is a"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "sink."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "white",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the sink",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'sink' pinned as the complement"
+      ],
+      "order": 12
+    },
+    {
+      "id": "st_year2_home_035",
       "level": "year2",
       "topic": "home",
       "imageId": "img470",
@@ -825,10 +1237,90 @@
       "warnings": [
         "copula source: 'house' pinned as the complement"
       ],
-      "order": 8
+      "order": 13
     },
     {
-      "id": "st_year2_home_020",
+      "id": "st_year2_home_009",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1055",
+      "image": "koleksigambar/basic_year2_home_shelf.png",
+      "sourceSentenceId": "s002",
+      "original": "A small plant is on the shelf.",
+      "translation": {
+        "ms": "Tumbuhan kecil ada di atas rak.",
+        "zh": "一棵小植物在架子上。",
+        "iba": "Tumbuhan mit bisi ba rak."
+      },
+      "kernel": "A plant is on the shelf.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "plant is on the shelf."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "small",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the shelf",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.5,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'on' pinned as the complement"
+      ],
+      "order": 14
+    },
+    {
+      "id": "st_year2_home_034",
       "level": "year2",
       "topic": "home",
       "imageId": "img469",
@@ -906,10 +1398,10 @@
       "warnings": [
         "copula source: 'by' pinned as the complement"
       ],
-      "order": 9
+      "order": 15
     },
     {
-      "id": "st_year2_home_013",
+      "id": "st_year2_home_027",
       "level": "year2",
       "topic": "home",
       "imageId": "img467",
@@ -987,10 +1479,10 @@
       "warnings": [
         "copula source: 'activity' pinned as the complement"
       ],
-      "order": 10
+      "order": 16
     },
     {
-      "id": "st_year2_home_027",
+      "id": "st_year2_home_041",
       "level": "year2",
       "topic": "home",
       "imageId": "img471",
@@ -1073,10 +1565,10 @@
       "warnings": [
         "copula source: 'exercise' pinned as the complement"
       ],
-      "order": 11
+      "order": 17
     },
     {
-      "id": "st_year2_home_028",
+      "id": "st_year2_home_042",
       "level": "year2",
       "topic": "home",
       "imageId": "img471",
@@ -1130,14 +1622,14 @@
           ],
           "wrong": [
             {
-              "text": "on a grassy park",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "on a grassy park",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -1165,10 +1657,10 @@
       "warnings": [
         "copula source: 'sport' pinned as the complement"
       ],
-      "order": 12
+      "order": 18
     },
     {
-      "id": "st_year2_home_032",
+      "id": "st_year2_home_046",
       "level": "year2",
       "topic": "home",
       "imageId": "img473",
@@ -1247,10 +1739,10 @@
         "participial describer 'living' - check it is not half of a compound noun (living room)",
         "copula source: 'room' pinned as the complement"
       ],
-      "order": 13
+      "order": 19
     },
     {
-      "id": "st_year2_home_042",
+      "id": "st_year2_home_056",
       "level": "year2",
       "topic": "home",
       "imageId": "img476",
@@ -1334,10 +1826,10 @@
       "warnings": [
         "possible phrasal-verb particle: 'up'"
       ],
-      "order": 14
+      "order": 20
     },
     {
-      "id": "st_year2_home_015",
+      "id": "st_year2_home_029",
       "level": "year2",
       "topic": "home",
       "imageId": "img468",
@@ -1419,10 +1911,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 15
+      "order": 21
     },
     {
-      "id": "st_year2_home_017",
+      "id": "st_year2_home_031",
       "level": "year2",
       "topic": "home",
       "imageId": "img468",
@@ -1498,10 +1990,101 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 16
+      "order": 22
     },
     {
-      "id": "st_year2_home_041",
+      "id": "st_year2_home_014",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1057",
+      "image": "koleksigambar/basic_year2_home_sofa.png",
+      "sourceSentenceId": "s003",
+      "original": "We sit on the sofa.",
+      "translation": {
+        "ms": "Kami duduk di atas sofa.",
+        "zh": "我们坐在沙发上。",
+        "iba": "Kami duduk ba sofa."
+      },
+      "kernel": "We sit.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We sit"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the sofa",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "blue",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "big",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 4.9,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 23
+    },
+    {
+      "id": "st_year2_home_055",
       "level": "year2",
       "topic": "home",
       "imageId": "img476",
@@ -1584,10 +2167,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 17
+      "order": 24
     },
     {
-      "id": "st_year2_home_031",
+      "id": "st_year2_home_045",
       "level": "year2",
       "topic": "home",
       "imageId": "img472",
@@ -1671,10 +2254,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'cooks' as a noun"
       ],
-      "order": 18
+      "order": 25
     },
     {
-      "id": "st_year2_home_011",
+      "id": "st_year2_home_025",
       "level": "year2",
       "topic": "home",
       "imageId": "img466",
@@ -1750,10 +2333,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 19
+      "order": 26
     },
     {
-      "id": "st_year2_home_006",
+      "id": "st_year2_home_020",
       "level": "year2",
       "topic": "home",
       "imageId": "img463",
@@ -1836,10 +2419,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 20
+      "order": 27
     },
     {
-      "id": "st_year2_home_023",
+      "id": "st_year2_home_037",
       "level": "year2",
       "topic": "home",
       "imageId": "img470",
@@ -1927,10 +2510,96 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 21
+      "order": 28
     },
     {
-      "id": "st_year2_home_029",
+      "id": "st_year2_home_002",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1051",
+      "image": "koleksigambar/basic_year2_home_curtains.png",
+      "sourceSentenceId": "s002",
+      "original": "The curtains hang at the window.",
+      "translation": {
+        "ms": "Langsir itu tergantung di tingkap.",
+        "zh": "窗帘挂在窗边。",
+        "iba": "Langsir nya beganchang ba tingkap."
+      },
+      "kernel": "The curtains hang.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The curtains hang"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the window",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the curtains",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the curtains",
+        "determiner": "the",
+        "rest": "curtains",
+        "headLemma": "curtain",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.1,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 29
+    },
+    {
+      "id": "st_year2_home_043",
       "level": "year2",
       "topic": "home",
       "imageId": "img472",
@@ -2006,10 +2675,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 22
+      "order": 30
     },
     {
-      "id": "st_year2_home_005",
+      "id": "st_year2_home_019",
       "level": "year2",
       "topic": "home",
       "imageId": "img463",
@@ -2092,10 +2761,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 23
+      "order": 31
     },
     {
-      "id": "st_year2_home_010",
+      "id": "st_year2_home_024",
       "level": "year2",
       "topic": "home",
       "imageId": "img466",
@@ -2171,10 +2840,205 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 24
+      "order": 32
     },
     {
-      "id": "st_year2_home_040",
+      "id": "st_year2_home_005",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1052",
+      "image": "koleksigambar/basic_year2_home_fan.png",
+      "sourceSentenceId": "s003",
+      "original": "I turn on the fan when I am hot.",
+      "translation": {
+        "ms": "Saya membuka kipas apabila saya panas.",
+        "zh": "我热的时候打开风扇。",
+        "iba": "Aku muka kipas lebuh aku angat."
+      },
+      "kernel": "I turn when I am hot.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I turn"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "when I am hot."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the fan",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "white",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.7,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 33
+    },
+    {
+      "id": "st_year2_home_013",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1057",
+      "image": "koleksigambar/basic_year2_home_sofa.png",
+      "sourceSentenceId": "s001",
+      "original": "This is a big blue sofa.",
+      "translation": {
+        "ms": "Ini sofa biru yang besar.",
+        "zh": "这是一张蓝色的大沙发。",
+        "iba": "Tu sofa biru ti besai."
+      },
+      "kernel": "This is a sofa.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "This is a"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "sofa."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "big",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sofa",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "blue",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sofa",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 7,
+      "difficulty": 3.4,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.0,
+        "shapes": 0.0,
+        "length": 0.6
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "copula source: 'sofa' pinned as the complement"
+      ],
+      "order": 34
+    },
+    {
+      "id": "st_year2_home_054",
       "level": "year2",
       "topic": "home",
       "imageId": "img475",
@@ -2226,14 +3090,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "along a park path",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2294,10 +3158,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 35
     },
     {
-      "id": "st_year2_home_033",
+      "id": "st_year2_home_047",
       "level": "year2",
       "topic": "home",
       "imageId": "img473",
@@ -2417,10 +3281,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 36
     },
     {
-      "id": "st_year2_home_016",
+      "id": "st_year2_home_030",
       "level": "year2",
       "topic": "home",
       "imageId": "img468",
@@ -2499,8 +3363,9 @@
               "reason": "question"
             },
             {
-              "text": "on the green grass",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -2529,10 +3394,10 @@
       "warnings": [
         "copula source: 'activity' pinned as the complement"
       ],
-      "order": 27
+      "order": 37
     },
     {
-      "id": "st_year2_home_009",
+      "id": "st_year2_home_023",
       "level": "year2",
       "topic": "home",
       "imageId": "img465",
@@ -2649,10 +3514,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 38
     },
     {
-      "id": "st_year2_home_030",
+      "id": "st_year2_home_044",
       "level": "year2",
       "topic": "home",
       "imageId": "img472",
@@ -2708,8 +3573,9 @@
               "reason": "question"
             },
             {
-              "text": "on the stove",
-              "reason": "question"
+              "text": "in the kitchen",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -2765,10 +3631,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 39
     },
     {
-      "id": "st_year2_home_034",
+      "id": "st_year2_home_048",
       "level": "year2",
       "topic": "home",
       "imageId": "img473",
@@ -2890,10 +3756,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 40
     },
     {
-      "id": "st_year2_home_008",
+      "id": "st_year2_home_022",
       "level": "year2",
       "topic": "home",
       "imageId": "img464",
@@ -3013,10 +3879,255 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 41
     },
     {
-      "id": "st_year2_home_002",
+      "id": "st_year2_home_008",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1054",
+      "image": "koleksigambar/basic_year2_home_roof.png",
+      "sourceSentenceId": "s003",
+      "original": "The roof keeps us dry in the rain.",
+      "translation": {
+        "ms": "Bumbung memastikan kita kering semasa hujan.",
+        "zh": "下雨时，屋顶让我们不被淋湿。",
+        "iba": "Atap ngasuh kitai kering lebuh hari ujan."
+      },
+      "kernel": "The roof keeps dry.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The roof keeps"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "dry"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whom",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "Whom?",
+            "ms": "Siapa?",
+            "zh": "谁？",
+            "iba": "Sapa?"
+          },
+          "options": [
+            {
+              "text": "us",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rain",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the rain",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a red roof",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the roof",
+        "determiner": "the",
+        "rest": "roof",
+        "headLemma": "roof",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "we"
+      },
+      "skills": [
+        "whom",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.2,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "object is a bare pronoun: 'us'"
+      ],
+      "order": 42
+    },
+    {
+      "id": "st_year2_home_003",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1051",
+      "image": "koleksigambar/basic_year2_home_curtains.png",
+      "sourceSentenceId": "s003",
+      "original": "I open the curtains every morning.",
+      "translation": {
+        "ms": "Saya membuka langsir setiap pagi.",
+        "zh": "我每天早上拉开窗帘。",
+        "iba": "Aku muka langsir tiap pagi."
+      },
+      "kernel": "I open.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I open"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the curtains",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the window",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "howoften",
+          "shape": "phrase",
+          "stage": 3,
+          "question": {
+            "en": "How often?",
+            "ms": "Berapa kerap?",
+            "zh": "多久一次？",
+            "iba": "Berapa kali?"
+          },
+          "options": [
+            {
+              "text": "every morning",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the curtains",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "curtain"
+      },
+      "skills": [
+        "what",
+        "howoften"
+      ],
+      "stage": 7,
+      "difficulty": 6.3,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.7,
+        "shapes": 2.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 43
+    },
+    {
+      "id": "st_year2_home_016",
       "level": "year2",
       "topic": "home",
       "imageId": "img462",
@@ -3106,7 +4217,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "my hands",
+              "text": "her teeth",
               "reason": "question",
               "answers": "what"
             }
@@ -3135,10 +4246,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 44
     },
     {
-      "id": "st_year2_home_019",
+      "id": "st_year2_home_033",
       "level": "year2",
       "topic": "home",
       "imageId": "img469",
@@ -3260,10 +4371,258 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 45
     },
     {
-      "id": "st_year2_home_003",
+      "id": "st_year2_home_010",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1055",
+      "image": "koleksigambar/basic_year2_home_shelf.png",
+      "sourceSentenceId": "s003",
+      "original": "I keep my things on the shelf.",
+      "translation": {
+        "ms": "Saya menyimpan barang saya di atas rak.",
+        "zh": "我把东西放在架子上。",
+        "iba": "Aku nyimpan utai aku ba rak."
+      },
+      "kernel": "I keep.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I keep"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "my things",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the shelf",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the shelf",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my things",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "thing"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 46
+    },
+    {
+      "id": "st_year2_home_012",
+      "level": "year2",
+      "topic": "home",
+      "imageId": "img1056",
+      "image": "koleksigambar/basic_year2_home_sink.png",
+      "sourceSentenceId": "s003",
+      "original": "I wash my hands at the sink.",
+      "translation": {
+        "ms": "Saya membasuh tangan di sinki.",
+        "zh": "我在洗手盆洗手。",
+        "iba": "Aku masu jari aku ba sinki."
+      },
+      "kernel": "I wash.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wash"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "my hands",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the sink",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the sink",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my hands",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "white",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hand"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 47
+    },
+    {
+      "id": "st_year2_home_017",
       "level": "year2",
       "topic": "home",
       "imageId": "img462",
@@ -3355,9 +4714,9 @@
               "answers": "what"
             },
             {
-              "text": "her teeth",
+              "text": "yellow",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3394,10 +4753,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 48
     },
     {
-      "id": "st_year2_home_007",
+      "id": "st_year2_home_021",
       "level": "year2",
       "topic": "home",
       "imageId": "img464",
@@ -3517,10 +4876,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 49
     },
     {
-      "id": "st_year2_home_025",
+      "id": "st_year2_home_039",
       "level": "year2",
       "topic": "home",
       "imageId": "img471",
@@ -3647,10 +5006,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 50
     },
     {
-      "id": "st_year2_home_012",
+      "id": "st_year2_home_026",
       "level": "year2",
       "topic": "home",
       "imageId": "img467",
@@ -3772,10 +5131,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 37
+      "order": 51
     },
     {
-      "id": "st_year2_home_036",
+      "id": "st_year2_home_050",
       "level": "year2",
       "topic": "home",
       "imageId": "img474",
@@ -3890,10 +5249,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 52
     },
     {
-      "id": "st_year2_home_026",
+      "id": "st_year2_home_040",
       "level": "year2",
       "topic": "home",
       "imageId": "img471",
@@ -4007,10 +5366,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 53
     },
     {
-      "id": "st_year2_home_004",
+      "id": "st_year2_home_018",
       "level": "year2",
       "topic": "home",
       "imageId": "img463",
@@ -4117,10 +5476,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 54
     },
     {
-      "id": "st_year2_home_038",
+      "id": "st_year2_home_052",
       "level": "year2",
       "topic": "home",
       "imageId": "img475",
@@ -4292,10 +5651,10 @@
       "warnings": [
         "3 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 41
+      "order": 55
     },
     {
-      "id": "st_year2_home_018",
+      "id": "st_year2_home_032",
       "level": "year2",
       "topic": "home",
       "imageId": "img468",
@@ -4363,14 +5722,14 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "quickly",
+              "text": "fun",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         },
@@ -4424,7 +5783,7 @@
           ],
           "wrong": [
             {
-              "text": "on a red slide",
+              "text": "on the green grass",
               "reason": "question"
             },
             {
@@ -4510,7 +5869,7 @@
       "warnings": [
         "5 slots - more than year2 would normally show at once (2)"
       ],
-      "order": 42
+      "order": 56
     }
   ]
 }

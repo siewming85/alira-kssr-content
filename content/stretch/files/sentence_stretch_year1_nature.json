@@ -137,7 +137,672 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year1_nature.json",
   "tasks": [
     {
-      "id": "st_year1_nature_001",
+      "id": "st_year1_nature_003",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1031",
+      "image": "koleksigambar/basic_year1_nature_hill.png",
+      "sourceSentenceId": "s004",
+      "original": "We can climb the hill.",
+      "translation": {
+        "ms": "Kita boleh memanjat bukit itu.",
+        "zh": "我们可以爬这座小山。",
+        "iba": "Kitai ulih nangking bukit nya."
+      },
+      "kernel": "We can climb.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We can climb"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the hill",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hill"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year1_nature_010",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1036",
+      "image": "koleksigambar/basic_year1_nature_star.png",
+      "sourceSentenceId": "s003",
+      "original": "The star has five corners.",
+      "translation": {
+        "ms": "Bintang itu ada lima bucu.",
+        "zh": "星星有五个角。",
+        "iba": "Bintang nya bisi lima bucu."
+      },
+      "kernel": "The star has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The star has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "five corners",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the star",
+        "determiner": "the",
+        "rest": "star",
+        "headLemma": "star",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "corner"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year1_nature_008",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1034",
+      "image": "koleksigambar/basic_year1_nature_rain.png",
+      "sourceSentenceId": "s004",
+      "original": "The rain makes a puddle.",
+      "translation": {
+        "ms": "Hujan itu membentuk lopak air.",
+        "zh": "雨水形成了一个水坑。",
+        "iba": "Ujan nya ngaga genangan ai."
+      },
+      "kernel": "The rain makes.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The rain makes"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a puddle",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the rain",
+        "determiner": "the",
+        "rest": "rain",
+        "headLemma": "rain",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "puddle"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year1_nature_002",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1029",
+      "image": "koleksigambar/basic_year1_nature_flower.png",
+      "sourceSentenceId": "s002",
+      "original": "It has two green leaves.",
+      "translation": {
+        "ms": "Bunga itu ada dua helai daun hijau.",
+        "zh": "它有两片绿叶。",
+        "iba": "Iya bisi dua iti daun gadong."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "two green leaves",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "leaf"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year1_nature_004",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1032",
+      "image": "koleksigambar/basic_year1_nature_moon.png",
+      "sourceSentenceId": "s004",
+      "original": "The moon has a curved shape.",
+      "translation": {
+        "ms": "Bulan itu berbentuk melengkung.",
+        "zh": "月亮的形状是弯曲的。",
+        "iba": "Bulan nya bengkok."
+      },
+      "kernel": "The moon has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The moon has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a curved shape",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the moon",
+        "determiner": "the",
+        "rest": "moon",
+        "headLemma": "moon",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "shape"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year1_nature_006",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1033",
+      "image": "koleksigambar/basic_year1_nature_pond.png",
+      "sourceSentenceId": "s003",
+      "original": "The pond has four lily pads.",
+      "translation": {
+        "ms": "Kolam itu ada empat helai daun teratai.",
+        "zh": "池塘里有四片睡莲叶。",
+        "iba": "Kolam nya bisi empat iti daun tunjung."
+      },
+      "kernel": "The pond has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The pond has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "four lily pads",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the water",
+              "reason": "question"
+            },
+            {
+              "text": "around the pond",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the pond",
+        "determiner": "the",
+        "rest": "pond",
+        "headLemma": "pond",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "pad"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 6
+    },
+    {
+      "id": "st_year1_nature_011",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1037",
+      "image": "koleksigambar/basic_year1_nature_tree.png",
+      "sourceSentenceId": "s003",
+      "original": "The tree has a brown trunk.",
+      "translation": {
+        "ms": "Pokok itu ada batang yang berwarna perang.",
+        "zh": "这棵树有棕色的树干。",
+        "iba": "Kayu nya bisi batang chelat."
+      },
+      "kernel": "The tree has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The tree has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a brown trunk",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the grass",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the tree",
+        "determiner": "the",
+        "rest": "tree",
+        "headLemma": "tree",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "trunk"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 7
+    },
+    {
+      "id": "st_year1_nature_009",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1035",
+      "image": "koleksigambar/basic_year1_nature_rock.png",
+      "sourceSentenceId": "s003",
+      "original": "It is a big rock.",
+      "translation": {
+        "ms": "Itu batu yang besar.",
+        "zh": "这是一块大岩石。",
+        "iba": "Nya batu ti besai."
+      },
+      "kernel": "It is a rock.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It is a"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "rock."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "big",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'rock' pinned as the complement"
+      ],
+      "order": 8
+    },
+    {
+      "id": "st_year1_nature_013",
       "level": "year1",
       "topic": "nature",
       "imageId": "img350",
@@ -197,14 +862,14 @@
           ],
           "wrong": [
             {
+              "text": "brown",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
               "text": "quietly",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "big",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         }
@@ -237,10 +902,421 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 1
+      "order": 9
     },
     {
-      "id": "st_year1_nature_002",
+      "id": "st_year1_nature_012",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1037",
+      "image": "koleksigambar/basic_year1_nature_tree.png",
+      "sourceSentenceId": "s004",
+      "original": "It stands on the grass.",
+      "translation": {
+        "ms": "Pokok itu berdiri di atas rumput.",
+        "zh": "它立在草地上。",
+        "iba": "Iya bediri ba rumput."
+      },
+      "kernel": "It stands.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It stands"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the grass",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a brown trunk",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 4.9,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 10
+    },
+    {
+      "id": "st_year1_nature_001",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1028",
+      "image": "koleksigambar/basic_year1_nature_cloud.png",
+      "sourceSentenceId": "s002",
+      "original": "The cloud floats in the sky.",
+      "translation": {
+        "ms": "Awan itu terapung di langit.",
+        "zh": "云漂浮在天空中。",
+        "iba": "Remang nya terapung ba langit."
+      },
+      "kernel": "The cloud floats.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The cloud floats"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the sky",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the cloud",
+        "determiner": "the",
+        "rest": "cloud",
+        "headLemma": "cloud",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.1,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year1_nature_007",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1033",
+      "image": "koleksigambar/basic_year1_nature_pond.png",
+      "sourceSentenceId": "s004",
+      "original": "Green grass grows around the pond.",
+      "translation": {
+        "ms": "Rumput hijau tumbuh di sekeliling kolam.",
+        "zh": "绿草长在池塘周围。",
+        "iba": "Rumput gadong tumbuh ngelingi kolam."
+      },
+      "kernel": "Grass grows.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "grass grows"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "green",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "around the pond",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the water",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "around the pond",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "green",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "four lily pads",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.2,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "2 slots - more than year1 would normally show at once (1)"
+      ],
+      "order": 12
+    },
+    {
+      "id": "st_year1_nature_005",
+      "level": "year1",
+      "topic": "nature",
+      "imageId": "img1033",
+      "image": "koleksigambar/basic_year1_nature_pond.png",
+      "sourceSentenceId": "s002",
+      "original": "The lily pads float on the water.",
+      "translation": {
+        "ms": "Daun teratai itu terapung di atas air.",
+        "zh": "睡莲叶漂浮在水面上。",
+        "iba": "Daun tunjung nya terapung ba atas ai."
+      },
+      "kernel": "The pads float.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "pads float"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "lily",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the water",
+              "reason": "question"
+            },
+            {
+              "text": "around the pond",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the water",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "lily",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "four lily pads",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "2 slots - more than year1 would normally show at once (1)"
+      ],
+      "order": 13
+    },
+    {
+      "id": "st_year1_nature_014",
       "level": "year1",
       "topic": "nature",
       "imageId": "img350",
@@ -308,9 +1384,8 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the soft green grass",
+              "reason": "question"
             },
             {
               "text": "on the grass",
@@ -338,8 +1413,9 @@
           ],
           "wrong": [
             {
-              "text": "on the soft green grass",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "on the grass",
@@ -415,12 +1491,12 @@
           ],
           "wrong": [
             {
-              "text": "brown",
+              "text": "quietly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "big",
+              "text": "brown",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -453,7 +1529,7 @@
       "warnings": [
         "5 slots - more than year1 would normally show at once (1)"
       ],
-      "order": 2
+      "order": 14
     }
   ]
 }
