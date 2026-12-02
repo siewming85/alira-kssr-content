@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_appearance.json",
   "tasks": [
     {
-      "id": "st_year3_appearance_002",
+      "id": "st_year3_appearance_007",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img497",
@@ -185,11 +185,11 @@
           ],
           "wrong": [
             {
-              "text": "on his nose",
+              "text": "in his yellow hoodie",
               "reason": "question"
             },
             {
-              "text": "in his yellow hoodie",
+              "text": "on his nose",
               "reason": "question"
             }
           ]
@@ -229,7 +229,7 @@
       "order": 1
     },
     {
-      "id": "st_year3_appearance_001",
+      "id": "st_year3_appearance_006",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img497",
@@ -277,13 +277,13 @@
           ],
           "wrong": [
             {
-              "text": "on his nose",
-              "reason": "question"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "in his yellow hoodie",
+              "reason": "question"
             }
           ]
         }
@@ -322,7 +322,7 @@
       "order": 2
     },
     {
-      "id": "st_year3_appearance_005",
+      "id": "st_year3_appearance_010",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img498",
@@ -370,11 +370,11 @@
           ],
           "wrong": [
             {
-              "text": "on his face",
+              "text": "in his striped sweater",
               "reason": "question"
             },
             {
-              "text": "in his striped sweater",
+              "text": "on his face",
               "reason": "question"
             }
           ]
@@ -414,7 +414,7 @@
       "order": 3
     },
     {
-      "id": "st_year3_appearance_013",
+      "id": "st_year3_appearance_018",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img500",
@@ -503,7 +503,89 @@
       "order": 4
     },
     {
-      "id": "st_year3_appearance_014",
+      "id": "st_year3_appearance_003",
+      "level": "year3",
+      "topic": "appearance",
+      "imageId": "img1075",
+      "image": "koleksigambar/basic_year3_appearance_blonde.png",
+      "sourceSentenceId": "s003",
+      "original": "Her friend has curly brown hair.",
+      "translation": {
+        "ms": "Kawannya ada rambut coklat yang kerinting.",
+        "zh": "她的朋友有一头棕色卷发。",
+        "iba": "Pangan iya bisi buk perang kerinting."
+      },
+      "kernel": "Her friend has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Her friend has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "curly brown hair",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "her friend",
+        "determiner": "her",
+        "rest": "friend",
+        "headLemma": "friend",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hair"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year3_appearance_019",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img500",
@@ -589,10 +671,256 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year3_appearance_010",
+      "id": "st_year3_appearance_001",
+      "level": "year3",
+      "topic": "appearance",
+      "imageId": "img1075",
+      "image": "koleksigambar/basic_year3_appearance_blonde.png",
+      "sourceSentenceId": "s001",
+      "original": "The girl on the left has blonde hair.",
+      "translation": {
+        "ms": "Budak perempuan di sebelah kiri ada rambut perang.",
+        "zh": "左边的女孩有一头金发。",
+        "iba": "Anak indu ti ba kiba bisi buk kuning."
+      },
+      "kernel": "The girl on the left has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The girl on the left has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "blonde hair",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the girl",
+        "determiner": "the",
+        "rest": "girl",
+        "headLemma": "girl",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hair"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 7
+    },
+    {
+      "id": "st_year3_appearance_005",
+      "level": "year3",
+      "topic": "appearance",
+      "imageId": "img1075",
+      "image": "koleksigambar/basic_year3_appearance_blonde.png",
+      "sourceSentenceId": "s005",
+      "original": "The girl with curly hair wears a yellow dress.",
+      "translation": {
+        "ms": "Budak perempuan yang berambut kerinting itu memakai gaun kuning.",
+        "zh": "卷发女孩穿着黄色的连衣裙。",
+        "iba": "Anak indu ti bebuk kerinting nya ngena gaun kuning."
+      },
+      "kernel": "The girl with curly hair wears.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The girl with curly hair wears"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a yellow dress",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the girl",
+        "determiner": "the",
+        "rest": "girl",
+        "headLemma": "girl",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "dress"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.6,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 8
+    },
+    {
+      "id": "st_year3_appearance_004",
+      "level": "year3",
+      "topic": "appearance",
+      "imageId": "img1075",
+      "image": "koleksigambar/basic_year3_appearance_blonde.png",
+      "sourceSentenceId": "s004",
+      "original": "The girl with blonde hair wears a purple T-shirt.",
+      "translation": {
+        "ms": "Budak perempuan yang berambut perang itu memakai baju-T ungu.",
+        "zh": "金发女孩穿着紫色的T恤。",
+        "iba": "Anak indu ti bebuk kuning nya ngena baju-T ungu."
+      },
+      "kernel": "The girl with blonde hair wears.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The girl with blonde hair wears"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a purple T-shirt",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the girl",
+        "determiner": "the",
+        "rest": "girl",
+        "headLemma": "girl",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "shirt"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.6,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 9
+    },
+    {
+      "id": "st_year3_appearance_015",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img499",
@@ -640,14 +968,14 @@
           ],
           "wrong": [
             {
-              "text": "in the meadow",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "brightly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "in the meadow",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -683,10 +1011,84 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 10
     },
     {
-      "id": "st_year3_appearance_017",
+      "id": "st_year3_appearance_002",
+      "level": "year3",
+      "topic": "appearance",
+      "imageId": "img1075",
+      "image": "koleksigambar/basic_year3_appearance_blonde.png",
+      "sourceSentenceId": "s002",
+      "original": "Her blonde hair is long and straight.",
+      "translation": {
+        "ms": "Rambut perangnya panjang dan lurus.",
+        "zh": "她的金发又长又直。",
+        "iba": "Buk kuning iya panjai sereta lurus."
+      },
+      "kernel": "Her hair is long and straight.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Her"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "hair is long and straight."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "blonde",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.5,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'long' pinned as the complement"
+      ],
+      "order": 11
+    },
+    {
+      "id": "st_year3_appearance_022",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img501",
@@ -734,14 +1136,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "friendly",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -774,10 +1176,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 7
+      "order": 12
     },
     {
-      "id": "st_year3_appearance_008",
+      "id": "st_year3_appearance_013",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img498",
@@ -860,10 +1262,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 8
+      "order": 13
     },
     {
-      "id": "st_year3_appearance_009",
+      "id": "st_year3_appearance_014",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img499",
@@ -939,10 +1341,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 9
+      "order": 14
     },
     {
-      "id": "st_year3_appearance_015",
+      "id": "st_year3_appearance_020",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img500",
@@ -1025,10 +1427,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 10
+      "order": 15
     },
     {
-      "id": "st_year3_appearance_006",
+      "id": "st_year3_appearance_011",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img498",
@@ -1144,10 +1546,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 16
     },
     {
-      "id": "st_year3_appearance_003",
+      "id": "st_year3_appearance_008",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img497",
@@ -1268,10 +1670,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 17
     },
     {
-      "id": "st_year3_appearance_011",
+      "id": "st_year3_appearance_016",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img499",
@@ -1397,10 +1799,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 18
     },
     {
-      "id": "st_year3_appearance_007",
+      "id": "st_year3_appearance_012",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img498",
@@ -1520,10 +1922,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 19
     },
     {
-      "id": "st_year3_appearance_012",
+      "id": "st_year3_appearance_017",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img499",
@@ -1641,10 +2043,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 20
     },
     {
-      "id": "st_year3_appearance_004",
+      "id": "st_year3_appearance_009",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img497",
@@ -1757,10 +2159,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 21
     },
     {
-      "id": "st_year3_appearance_016",
+      "id": "st_year3_appearance_021",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img501",
@@ -1816,7 +2218,7 @@
               "reason": "question"
             },
             {
-              "text": "in a bright forest",
+              "text": "in the forest",
               "reason": "question",
               "answers": "where"
             }
@@ -1874,10 +2276,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 22
     },
     {
-      "id": "st_year3_appearance_018",
+      "id": "st_year3_appearance_023",
       "level": "year3",
       "topic": "appearance",
       "imageId": "img501",
@@ -1982,7 +2384,7 @@
           ],
           "wrong": [
             {
-              "text": "on the sandy path",
+              "text": "in a bright forest",
               "reason": "question",
               "answers": "where"
             },
@@ -2018,8 +2420,9 @@
               "answers": "where"
             },
             {
-              "text": "with sticks in it",
-              "reason": "question"
+              "text": "in the forest",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -2068,7 +2471,7 @@
           ],
           "wrong": [
             {
-              "text": "friendly",
+              "text": "green",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -2105,7 +2508,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 18
+      "order": 23
     }
   ]
 }
