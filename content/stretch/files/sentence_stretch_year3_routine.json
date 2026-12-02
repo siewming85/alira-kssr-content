@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_routine.json",
   "tasks": [
     {
-      "id": "st_year3_routine_007",
+      "id": "st_year3_routine_011",
       "level": "year3",
       "topic": "routine",
       "imageId": "img594",
@@ -185,11 +185,11 @@
           ],
           "wrong": [
             {
-              "text": "in front of a mirror",
+              "text": "at her reflection",
               "reason": "question"
             },
             {
-              "text": "at her reflection",
+              "text": "in front of a mirror",
               "reason": "question"
             }
           ]
@@ -232,7 +232,185 @@
       "order": 1
     },
     {
-      "id": "st_year3_routine_016",
+      "id": "st_year3_routine_002",
+      "level": "year3",
+      "topic": "routine",
+      "imageId": "img1072",
+      "image": "koleksigambar/basic_year3_routine_go_to_bed.png",
+      "sourceSentenceId": "s002",
+      "original": "I wear my pyjamas.",
+      "translation": {
+        "ms": "Saya memakai baju tidur saya.",
+        "zh": "我穿上睡衣。",
+        "iba": "Aku ngena baju tinduk aku."
+      },
+      "kernel": "I wear.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wear"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "my pyjamas",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "pyjama"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.5,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year3_routine_003",
+      "level": "year3",
+      "topic": "routine",
+      "imageId": "img1072",
+      "image": "koleksigambar/basic_year3_routine_go_to_bed.png",
+      "sourceSentenceId": "s003",
+      "original": "I pull up the blanket.",
+      "translation": {
+        "ms": "Saya menarik selimut.",
+        "zh": "我拉上被子。",
+        "iba": "Aku narit selimut."
+      },
+      "kernel": "I pull up.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I pull up"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the blanket",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "blanket"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year3_routine_020",
       "level": "year3",
       "topic": "routine",
       "imageId": "img598",
@@ -310,10 +488,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 4
     },
     {
-      "id": "st_year3_routine_012",
+      "id": "st_year3_routine_016",
       "level": "year3",
       "topic": "routine",
       "imageId": "img596",
@@ -392,10 +570,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 5
     },
     {
-      "id": "st_year3_routine_002",
+      "id": "st_year3_routine_006",
       "level": "year3",
       "topic": "routine",
       "imageId": "img593",
@@ -480,10 +658,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 6
     },
     {
-      "id": "st_year3_routine_004",
+      "id": "st_year3_routine_008",
       "level": "year3",
       "topic": "routine",
       "imageId": "img593",
@@ -554,10 +732,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 7
     },
     {
-      "id": "st_year3_routine_008",
+      "id": "st_year3_routine_012",
       "level": "year3",
       "topic": "routine",
       "imageId": "img594",
@@ -605,11 +783,11 @@
           ],
           "wrong": [
             {
-              "text": "at her reflection",
+              "text": "in front of a mirror",
               "reason": "question"
             },
             {
-              "text": "in front of a mirror",
+              "text": "at her reflection",
               "reason": "question"
             }
           ]
@@ -638,10 +816,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 6
+      "order": 8
     },
     {
-      "id": "st_year3_routine_010",
+      "id": "st_year3_routine_014",
       "level": "year3",
       "topic": "routine",
       "imageId": "img595",
@@ -716,10 +894,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year3_routine_020",
+      "id": "st_year3_routine_024",
       "level": "year3",
       "topic": "routine",
       "imageId": "img599",
@@ -802,10 +980,194 @@
         "gerund subject parsed as an adjective: 'Eating' - not offered as a chip",
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year3_routine_011",
+      "id": "st_year3_routine_004",
+      "level": "year3",
+      "topic": "routine",
+      "imageId": "img1072",
+      "image": "koleksigambar/basic_year3_routine_go_to_bed.png",
+      "sourceSentenceId": "s004",
+      "original": "The moon is bright tonight.",
+      "translation": {
+        "ms": "Bulan terang malam ini.",
+        "zh": "今晚的月亮很亮。",
+        "iba": "Bulan terang malam tu."
+      },
+      "kernel": "The moon is bright.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The moon is bright"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "word",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "tonight",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my pyjamas",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the blanket",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the moon",
+        "determiner": "the",
+        "rest": "moon",
+        "headLemma": "moon",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "when"
+      ],
+      "stage": 5,
+      "difficulty": 4.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [
+        "copula source: 'bright' pinned as the complement"
+      ],
+      "order": 11
+    },
+    {
+      "id": "st_year3_routine_001",
+      "level": "year3",
+      "topic": "routine",
+      "imageId": "img1072",
+      "image": "koleksigambar/basic_year3_routine_go_to_bed.png",
+      "sourceSentenceId": "s001",
+      "original": "I go to bed at night.",
+      "translation": {
+        "ms": "Saya pergi tidur pada waktu malam.",
+        "zh": "我晚上上床睡觉。",
+        "iba": "Aku pegi tinduk lebuh malam."
+      },
+      "kernel": "I go to bed.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I go to bed"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "at night",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my pyjamas",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the blanket",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": null,
+      "skills": [
+        "when"
+      ],
+      "stage": 5,
+      "difficulty": 5.4,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.0,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 12
+    },
+    {
+      "id": "st_year3_routine_015",
       "level": "year3",
       "topic": "routine",
       "imageId": "img596",
@@ -888,10 +1250,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 9
+      "order": 13
     },
     {
-      "id": "st_year3_routine_003",
+      "id": "st_year3_routine_007",
       "level": "year3",
       "topic": "routine",
       "imageId": "img593",
@@ -997,10 +1359,10 @@
       "warnings": [
         "copula source: 'routine' pinned as the complement"
       ],
-      "order": 10
+      "order": 14
     },
     {
-      "id": "st_year3_routine_014",
+      "id": "st_year3_routine_018",
       "level": "year3",
       "topic": "routine",
       "imageId": "img598",
@@ -1121,10 +1483,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 15
     },
     {
-      "id": "st_year3_routine_023",
+      "id": "st_year3_routine_027",
       "level": "year3",
       "topic": "routine",
       "imageId": "img600",
@@ -1262,14 +1624,14 @@
           ],
           "wrong": [
             {
-              "text": "at the wooden table",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "at the wooden table",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -1302,10 +1664,10 @@
       "warnings": [
         "3 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 12
+      "order": 16
     },
     {
-      "id": "st_year3_routine_021",
+      "id": "st_year3_routine_025",
       "level": "year3",
       "topic": "routine",
       "imageId": "img600",
@@ -1397,9 +1759,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "young",
+              "text": "his lunch",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -1436,10 +1798,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 17
     },
     {
-      "id": "st_year3_routine_017",
+      "id": "st_year3_routine_021",
       "level": "year3",
       "topic": "routine",
       "imageId": "img599",
@@ -1521,14 +1883,14 @@
           ],
           "wrong": [
             {
-              "text": "her bowl",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "important",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "her bowl",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1565,10 +1927,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 18
     },
     {
-      "id": "st_year3_routine_005",
+      "id": "st_year3_routine_009",
       "level": "year3",
       "topic": "routine",
       "imageId": "img594",
@@ -1693,10 +2055,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 19
     },
     {
-      "id": "st_year3_routine_015",
+      "id": "st_year3_routine_019",
       "level": "year3",
       "topic": "routine",
       "imageId": "img598",
@@ -1817,10 +2179,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 20
     },
     {
-      "id": "st_year3_routine_009",
+      "id": "st_year3_routine_013",
       "level": "year3",
       "topic": "routine",
       "imageId": "img595",
@@ -1941,10 +2303,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 21
     },
     {
-      "id": "st_year3_routine_001",
+      "id": "st_year3_routine_005",
       "level": "year3",
       "topic": "routine",
       "imageId": "img593",
@@ -2065,10 +2427,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 22
     },
     {
-      "id": "st_year3_routine_019",
+      "id": "st_year3_routine_023",
       "level": "year3",
       "topic": "routine",
       "imageId": "img599",
@@ -2182,10 +2544,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 23
     },
     {
-      "id": "st_year3_routine_006",
+      "id": "st_year3_routine_010",
       "level": "year3",
       "topic": "routine",
       "imageId": "img594",
@@ -2243,14 +2605,14 @@
           ],
           "wrong": [
             {
-              "text": "their hair",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "neat",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "their hair",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -2310,10 +2672,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 24
     },
     {
-      "id": "st_year3_routine_022",
+      "id": "st_year3_routine_026",
       "level": "year3",
       "topic": "routine",
       "imageId": "img600",
@@ -2374,9 +2736,9 @@
               "answers": "withwhom"
             },
             {
-              "text": "at a school table",
+              "text": "at lunchtime",
               "reason": "question",
-              "answers": "where"
+              "answers": "when"
             }
           ]
         },
@@ -2478,10 +2840,10 @@
       "warnings": [
         "3 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 21
+      "order": 25
     },
     {
-      "id": "st_year3_routine_018",
+      "id": "st_year3_routine_022",
       "level": "year3",
       "topic": "routine",
       "imageId": "img599",
@@ -2645,10 +3007,10 @@
       "warnings": [
         "3 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 22
+      "order": 26
     },
     {
-      "id": "st_year3_routine_013",
+      "id": "st_year3_routine_017",
       "level": "year3",
       "topic": "routine",
       "imageId": "img597",
@@ -2748,10 +3110,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 27
     },
     {
-      "id": "st_year3_routine_024",
+      "id": "st_year3_routine_028",
       "level": "year3",
       "topic": "routine",
       "imageId": "img600",
@@ -2854,14 +3216,14 @@
           ],
           "wrong": [
             {
-              "text": "at lunchtime",
+              "text": "at the wooden table",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             },
             {
-              "text": "with a friend",
+              "text": "at a school table",
               "reason": "question",
-              "answers": "withwhom"
+              "answers": "where"
             }
           ]
         },
@@ -2990,14 +3352,14 @@
           ],
           "wrong": [
             {
-              "text": "at lunchtime",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
-              "text": "his lunch",
+              "text": "his colourful rice",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "packed",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -3032,7 +3394,7 @@
       "warnings": [
         "6 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 24
+      "order": 28
     }
   ]
 }

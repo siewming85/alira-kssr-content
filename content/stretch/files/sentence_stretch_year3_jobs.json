@@ -137,7 +137,253 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_jobs.json",
   "tasks": [
     {
+      "id": "st_year3_jobs_010",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1070",
+      "image": "koleksigambar/basic_year3_jobs_mechanic.png",
+      "sourceSentenceId": "s001",
+      "original": "The mechanic fixes the car.",
+      "translation": {
+        "ms": "Mekanik itu membaiki kereta.",
+        "zh": "机械师在修车。",
+        "iba": "Mekanik nya ngemanahka kereta."
+      },
+      "kernel": "The mechanic fixes.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The mechanic fixes"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the car",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the mechanic",
+        "determiner": "the",
+        "rest": "mechanic",
+        "headLemma": "mechanic",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "car"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year3_jobs_011",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1070",
+      "image": "koleksigambar/basic_year3_jobs_mechanic.png",
+      "sourceSentenceId": "s002",
+      "original": "The mechanic holds a spanner.",
+      "translation": {
+        "ms": "Mekanik itu memegang sepana.",
+        "zh": "机械师拿着一把扳手。",
+        "iba": "Mekanik nya megai sepana."
+      },
+      "kernel": "The mechanic holds.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The mechanic holds"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a spanner",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the mechanic",
+        "determiner": "the",
+        "rest": "mechanic",
+        "headLemma": "mechanic",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "spanner"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
       "id": "st_year3_jobs_012",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1070",
+      "image": "koleksigambar/basic_year3_jobs_mechanic.png",
+      "sourceSentenceId": "s003",
+      "original": "The mechanic wears blue overalls.",
+      "translation": {
+        "ms": "Mekanik itu memakai baju monyet biru.",
+        "zh": "机械师穿着蓝色工作服。",
+        "iba": "Mekanik nya ngena baju monyet biru."
+      },
+      "kernel": "The mechanic wears.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The mechanic wears"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "blue overalls",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the mechanic",
+        "determiner": "the",
+        "rest": "mechanic",
+        "headLemma": "mechanic",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "overall"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year3_jobs_024",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img562",
@@ -228,10 +474,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 4
     },
     {
-      "id": "st_year3_jobs_023",
+      "id": "st_year3_jobs_035",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img565",
@@ -317,10 +563,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 5
     },
     {
-      "id": "st_year3_jobs_003",
+      "id": "st_year3_jobs_015",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img559",
@@ -405,10 +651,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 6
     },
     {
-      "id": "st_year3_jobs_009",
+      "id": "st_year3_jobs_021",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img561",
@@ -487,10 +733,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 7
     },
     {
-      "id": "st_year3_jobs_027",
+      "id": "st_year3_jobs_039",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img566",
@@ -569,10 +815,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 8
     },
     {
-      "id": "st_year3_jobs_010",
+      "id": "st_year3_jobs_022",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img561",
@@ -651,10 +897,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 9
     },
     {
-      "id": "st_year3_jobs_004",
+      "id": "st_year3_jobs_016",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img560",
@@ -702,11 +948,11 @@
           ],
           "wrong": [
             {
-              "text": "with healthy teeth",
+              "text": "in the green chair",
               "reason": "question"
             },
             {
-              "text": "in the green chair",
+              "text": "with healthy teeth",
               "reason": "question"
             }
           ]
@@ -743,10 +989,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 10
     },
     {
-      "id": "st_year3_jobs_019",
+      "id": "st_year3_jobs_031",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img564",
@@ -794,12 +1040,11 @@
           ],
           "wrong": [
             {
-              "text": "at the pool",
-              "reason": "question",
-              "answers": "where"
+              "text": "in danger",
+              "reason": "question"
             },
             {
-              "text": "beside the blue pool",
+              "text": "at the pool",
               "reason": "question",
               "answers": "where"
             }
@@ -837,10 +1082,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 11
     },
     {
-      "id": "st_year3_jobs_001",
+      "id": "st_year3_jobs_013",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img559",
@@ -925,10 +1170,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year3_jobs_028",
+      "id": "st_year3_jobs_040",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img566",
@@ -1007,10 +1252,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 13
     },
     {
-      "id": "st_year3_jobs_008",
+      "id": "st_year3_jobs_020",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img561",
@@ -1089,10 +1334,180 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 14
     },
     {
-      "id": "st_year3_jobs_026",
+      "id": "st_year3_jobs_007",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1069",
+      "image": "koleksigambar/basic_year3_jobs_bus_driver.png",
+      "sourceSentenceId": "s001",
+      "original": "The bus driver drives the bus to school.",
+      "translation": {
+        "ms": "Pemandu bas itu memandu bas ke sekolah.",
+        "zh": "巴士司机把巴士开到学校。",
+        "iba": "Drebar bas nya mandu bas ngagai sekula."
+      },
+      "kernel": "The bus driver drives to school.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The bus driver drives"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "to school."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the bus",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the driver's seat",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the bus driver",
+        "determiner": "the",
+        "rest": "bus driver",
+        "headLemma": "driver",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bus"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 15
+    },
+    {
+      "id": "st_year3_jobs_006",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1068",
+      "image": "koleksigambar/basic_year3_jobs_baker.png",
+      "sourceSentenceId": "s004",
+      "original": "I like warm bread from the oven.",
+      "translation": {
+        "ms": "Saya suka roti panas dari ketuhar.",
+        "zh": "我喜欢刚出炉的热面包。",
+        "iba": "Aku rinduka roti angat ari ketuhar."
+      },
+      "kernel": "I like.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I like"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "warm bread from the oven",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bread"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.4,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 16
+    },
+    {
+      "id": "st_year3_jobs_038",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img565",
@@ -1178,10 +1593,186 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 17
     },
     {
-      "id": "st_year3_jobs_007",
+      "id": "st_year3_jobs_009",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1069",
+      "image": "koleksigambar/basic_year3_jobs_bus_driver.png",
+      "sourceSentenceId": "s003",
+      "original": "The bus driver holds the big steering wheel.",
+      "translation": {
+        "ms": "Pemandu bas itu memegang stereng yang besar.",
+        "zh": "巴士司机握着大大的方向盘。",
+        "iba": "Drebar bas nya megai stereng ti besai."
+      },
+      "kernel": "The bus driver holds.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The bus driver holds"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the big steering wheel",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the driver's seat",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the bus driver",
+        "determiner": "the",
+        "rest": "bus driver",
+        "headLemma": "driver",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "wheel"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.5,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 18
+    },
+    {
+      "id": "st_year3_jobs_003",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1067",
+      "image": "koleksigambar/basic_year3_jobs_astronaut.png",
+      "sourceSentenceId": "s003",
+      "original": "We can see the Earth and the stars.",
+      "translation": {
+        "ms": "Kita dapat melihat Bumi dan bintang-bintang.",
+        "zh": "我们可以看到地球和星星。",
+        "iba": "Kitai ulih meda Dunya enggau bintang."
+      },
+      "kernel": "We can see.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We can see"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the Earth and the stars",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in space",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "earth"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.6,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 19
+    },
+    {
+      "id": "st_year3_jobs_019",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img560",
@@ -1270,10 +1861,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 20
     },
     {
-      "id": "st_year3_jobs_016",
+      "id": "st_year3_jobs_028",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img563",
@@ -1321,11 +1912,11 @@
           ],
           "wrong": [
             {
-              "text": "behind her",
+              "text": "on the fire",
               "reason": "question"
             },
             {
-              "text": "on the fire",
+              "text": "behind her",
               "reason": "question"
             }
           ]
@@ -1362,10 +1953,180 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 14
+      "order": 21
     },
     {
-      "id": "st_year3_jobs_025",
+      "id": "st_year3_jobs_005",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1068",
+      "image": "koleksigambar/basic_year3_jobs_baker.png",
+      "sourceSentenceId": "s002",
+      "original": "The baker wears a white apron and a tall hat.",
+      "translation": {
+        "ms": "Tukang roti itu memakai apron putih dan topi yang tinggi.",
+        "zh": "面包师穿着白色围裙，戴着高高的帽子。",
+        "iba": "Tukang ngaga roti nya ngena apron burak enggau topi ti tinggi."
+      },
+      "kernel": "The baker wears.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The baker wears"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a white apron and a tall hat",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the baker",
+        "determiner": "the",
+        "rest": "baker",
+        "headLemma": "baker",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "apron"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.2,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 22
+    },
+    {
+      "id": "st_year3_jobs_002",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1067",
+      "image": "koleksigambar/basic_year3_jobs_astronaut.png",
+      "sourceSentenceId": "s002",
+      "original": "The astronaut wears a white space suit and a helmet.",
+      "translation": {
+        "ms": "Angkasawan itu memakai sut angkasa putih dan topi keledar.",
+        "zh": "宇航员穿着白色宇航服，戴着头盔。",
+        "iba": "Angkasawan nya ngena sut angkasa burak enggau topi keledar."
+      },
+      "kernel": "The astronaut wears.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The astronaut wears"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a white space suit and a helmet",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in space",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the astronaut",
+        "determiner": "the",
+        "rest": "astronaut",
+        "headLemma": "astronaut",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "suit"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.2,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 23
+    },
+    {
+      "id": "st_year3_jobs_037",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img565",
@@ -1441,10 +2202,89 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 15
+      "order": 24
     },
     {
-      "id": "st_year3_jobs_017",
+      "id": "st_year3_jobs_001",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1067",
+      "image": "koleksigambar/basic_year3_jobs_astronaut.png",
+      "sourceSentenceId": "s001",
+      "original": "The astronaut floats in space.",
+      "translation": {
+        "ms": "Angkasawan itu terapung di angkasa.",
+        "zh": "宇航员在太空中漂浮。",
+        "iba": "Angkasawan nya timbul ba angkasa."
+      },
+      "kernel": "The astronaut floats.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The astronaut floats"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in space",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the astronaut",
+        "determiner": "the",
+        "rest": "astronaut",
+        "headLemma": "astronaut",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 4.8,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 25
+    },
+    {
+      "id": "st_year3_jobs_029",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img563",
@@ -1492,14 +2332,14 @@
           ],
           "wrong": [
             {
-              "text": "brave",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "the fire",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "brave",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1532,10 +2372,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 16
+      "order": 26
     },
     {
-      "id": "st_year3_jobs_011",
+      "id": "st_year3_jobs_023",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img562",
@@ -1623,10 +2463,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 17
+      "order": 27
     },
     {
-      "id": "st_year3_jobs_029",
+      "id": "st_year3_jobs_041",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img567",
@@ -1674,14 +2514,14 @@
           ],
           "wrong": [
             {
-              "text": "colourful",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "the microphone",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "colourful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1714,10 +2554,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 18
+      "order": 28
     },
     {
-      "id": "st_year3_jobs_005",
+      "id": "st_year3_jobs_017",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img560",
@@ -1800,10 +2640,101 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 19
+      "order": 29
     },
     {
-      "id": "st_year3_jobs_006",
+      "id": "st_year3_jobs_008",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1069",
+      "image": "koleksigambar/basic_year3_jobs_bus_driver.png",
+      "sourceSentenceId": "s002",
+      "original": "The bus driver sits in the driver's seat.",
+      "translation": {
+        "ms": "Pemandu bas itu duduk di tempat duduk pemandu.",
+        "zh": "巴士司机坐在司机座位上。",
+        "iba": "Drebar bas nya duduk ba endur duduk drebar."
+      },
+      "kernel": "The bus driver sits.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The bus driver sits"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the driver's seat",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the bus",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the big steering wheel",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the bus driver",
+        "determiner": "the",
+        "rest": "bus driver",
+        "headLemma": "driver",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 30
+    },
+    {
+      "id": "st_year3_jobs_018",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img560",
@@ -1886,10 +2817,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 20
+      "order": 31
     },
     {
-      "id": "st_year3_jobs_018",
+      "id": "st_year3_jobs_030",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img563",
@@ -1974,11 +2905,11 @@
           ],
           "wrong": [
             {
-              "text": "behind her",
+              "text": "on the fire",
               "reason": "question"
             },
             {
-              "text": "on the fire",
+              "text": "behind her",
               "reason": "question"
             }
           ]
@@ -2009,10 +2940,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 32
     },
     {
-      "id": "st_year3_jobs_015",
+      "id": "st_year3_jobs_027",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img563",
@@ -2093,14 +3024,14 @@
           ],
           "wrong": [
             {
-              "text": "brave",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "the fire",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "brave",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -2137,10 +3068,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 33
     },
     {
-      "id": "st_year3_jobs_021",
+      "id": "st_year3_jobs_033",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img564",
@@ -2196,9 +3127,9 @@
               "reason": "question"
             },
             {
-              "text": "calmly",
+              "text": "beside the blue pool",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -2228,14 +3159,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "calmly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "a rescue float",
+              "text": "tall",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -2272,10 +3203,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 34
     },
     {
-      "id": "st_year3_jobs_031",
+      "id": "st_year3_jobs_043",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img567",
@@ -2404,10 +3335,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 35
     },
     {
-      "id": "st_year3_jobs_014",
+      "id": "st_year3_jobs_026",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img562",
@@ -2528,10 +3459,116 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 36
     },
     {
-      "id": "st_year3_jobs_013",
+      "id": "st_year3_jobs_004",
+      "level": "year3",
+      "topic": "jobs",
+      "imageId": "img1068",
+      "image": "koleksigambar/basic_year3_jobs_baker.png",
+      "sourceSentenceId": "s001",
+      "original": "The baker makes fresh bread every morning.",
+      "translation": {
+        "ms": "Tukang roti itu membuat roti segar setiap pagi.",
+        "zh": "面包师每天早上做新鲜的面包。",
+        "iba": "Tukang ngaga roti nya ngaga roti baru tiap pagi."
+      },
+      "kernel": "The baker makes.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The baker makes"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "fresh bread",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "howoften",
+          "shape": "phrase",
+          "stage": 3,
+          "question": {
+            "en": "How often?",
+            "ms": "Berapa kerap?",
+            "zh": "多久一次？",
+            "iba": "Berapa kali?"
+          },
+          "options": [
+            {
+              "text": "every morning",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the baker",
+        "determiner": "the",
+        "rest": "baker",
+        "headLemma": "baker",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bread"
+      },
+      "skills": [
+        "what",
+        "howoften"
+      ],
+      "stage": 7,
+      "difficulty": 6.5,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.7,
+        "shapes": 2.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 37
+    },
+    {
+      "id": "st_year3_jobs_025",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img562",
@@ -2583,12 +3620,12 @@
           ],
           "wrong": [
             {
-              "text": "on his farm",
+              "text": "near the field",
               "reason": "question",
               "answers": "where"
             },
             {
-              "text": "near the field",
+              "text": "on his farm",
               "reason": "question",
               "answers": "where"
             }
@@ -2653,10 +3690,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 38
     },
     {
-      "id": "st_year3_jobs_002",
+      "id": "st_year3_jobs_014",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img559",
@@ -2783,10 +3820,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 39
     },
     {
-      "id": "st_year3_jobs_024",
+      "id": "st_year3_jobs_036",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img565",
@@ -2908,10 +3945,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 40
     },
     {
-      "id": "st_year3_jobs_030",
+      "id": "st_year3_jobs_042",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img567",
@@ -2968,7 +4005,7 @@
               "answers": "withwhat"
             },
             {
-              "text": "on the stage",
+              "text": "around the stage",
               "reason": "question",
               "answers": "where"
             }
@@ -3033,10 +4070,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 41
     },
     {
-      "id": "st_year3_jobs_020",
+      "id": "st_year3_jobs_032",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img564",
@@ -3088,9 +4125,9 @@
           ],
           "wrong": [
             {
-              "text": "a rescue float",
+              "text": "calmly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
               "text": "young",
@@ -3119,14 +4156,14 @@
           ],
           "wrong": [
             {
-              "text": "calmly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "tall",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "a rescue float",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -3159,10 +4196,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 42
     },
     {
-      "id": "st_year3_jobs_022",
+      "id": "st_year3_jobs_034",
       "level": "year3",
       "topic": "jobs",
       "imageId": "img564",
@@ -3230,9 +4267,9 @@
           ],
           "wrong": [
             {
-              "text": "tall",
+              "text": "calmly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "a rescue float",
@@ -3266,8 +4303,9 @@
               "answers": "where"
             },
             {
-              "text": "over the swimmers",
-              "reason": "question"
+              "text": "at the pool",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -3347,9 +4385,9 @@
           ],
           "wrong": [
             {
-              "text": "tall",
+              "text": "calmly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "a rescue float",
@@ -3384,7 +4422,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 31
+      "order": 43
     }
   ]
 }

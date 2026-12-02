@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_hobbies.json",
   "tasks": [
     {
-      "id": "st_year3_hobbies_002",
+      "id": "st_year3_hobbies_004",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img543",
@@ -226,7 +226,7 @@
       "order": 1
     },
     {
-      "id": "st_year3_hobbies_008",
+      "id": "st_year3_hobbies_010",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img545",
@@ -314,7 +314,7 @@
       "order": 2
     },
     {
-      "id": "st_year3_hobbies_013",
+      "id": "st_year3_hobbies_015",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img546",
@@ -402,7 +402,7 @@
       "order": 3
     },
     {
-      "id": "st_year3_hobbies_001",
+      "id": "st_year3_hobbies_003",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img543",
@@ -491,7 +491,7 @@
       "order": 4
     },
     {
-      "id": "st_year3_hobbies_005",
+      "id": "st_year3_hobbies_007",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img544",
@@ -539,13 +539,13 @@
           ],
           "wrong": [
             {
+              "text": "beside a bright puzzle",
+              "reason": "question"
+            },
+            {
               "text": "quietly",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "beside a bright puzzle",
-              "reason": "question"
             }
           ]
         }
@@ -584,7 +584,7 @@
       "order": 5
     },
     {
-      "id": "st_year3_hobbies_010",
+      "id": "st_year3_hobbies_012",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img545",
@@ -672,7 +672,7 @@
       "order": 6
     },
     {
-      "id": "st_year3_hobbies_011",
+      "id": "st_year3_hobbies_013",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img545",
@@ -752,7 +752,7 @@
       "order": 7
     },
     {
-      "id": "st_year3_hobbies_006",
+      "id": "st_year3_hobbies_008",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img544",
@@ -805,9 +805,8 @@
               "answers": "where"
             },
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
+              "text": "beside a bright puzzle",
+              "reason": "question"
             }
           ]
         }
@@ -838,7 +837,7 @@
       "order": 8
     },
     {
-      "id": "st_year3_hobbies_003",
+      "id": "st_year3_hobbies_005",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img543",
@@ -919,7 +918,7 @@
       "order": 9
     },
     {
-      "id": "st_year3_hobbies_012",
+      "id": "st_year3_hobbies_014",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img546",
@@ -967,7 +966,7 @@
           ],
           "wrong": [
             {
-              "text": "favourite",
+              "text": "soft",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -1010,7 +1009,7 @@
       "order": 10
     },
     {
-      "id": "st_year3_hobbies_014",
+      "id": "st_year3_hobbies_016",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img546",
@@ -1119,7 +1118,136 @@
       "order": 11
     },
     {
-      "id": "st_year3_hobbies_009",
+      "id": "st_year3_hobbies_001",
+      "level": "year3",
+      "topic": "hobbies",
+      "imageId": "img1065",
+      "image": "koleksigambar/basic_year3_hobbies_gardening.png",
+      "sourceSentenceId": "s002",
+      "original": "I plant a flower in the soil.",
+      "translation": {
+        "ms": "Saya menanam sekuntum bunga di dalam tanah.",
+        "zh": "我把一朵花种在土里。",
+        "iba": "Aku nanam bungai dalam tanah."
+      },
+      "kernel": "I plant.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I plant"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a flower",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the soil",
+              "reason": "question"
+            },
+            {
+              "text": "with a spade",
+              "reason": "question",
+              "answers": "withwhat"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the soil",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a flower",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a small hole",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "flower"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 12
+    },
+    {
+      "id": "st_year3_hobbies_011",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img545",
@@ -1201,9 +1329,9 @@
               "answers": "what"
             },
             {
-              "text": "a picture",
+              "text": "favourite",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -1240,10 +1368,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 13
     },
     {
-      "id": "st_year3_hobbies_004",
+      "id": "st_year3_hobbies_006",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img543",
@@ -1365,10 +1493,139 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 14
     },
     {
-      "id": "st_year3_hobbies_007",
+      "id": "st_year3_hobbies_002",
+      "level": "year3",
+      "topic": "hobbies",
+      "imageId": "img1065",
+      "image": "koleksigambar/basic_year3_hobbies_gardening.png",
+      "sourceSentenceId": "s003",
+      "original": "I dig a small hole with a spade.",
+      "translation": {
+        "ms": "Saya menggali lubang kecil dengan penyodok.",
+        "zh": "我用铲子挖一个小洞。",
+        "iba": "Aku ngali lubang mit ngena penyudok."
+      },
+      "kernel": "I dig.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I dig"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a small hole",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with a spade",
+              "reason": "question",
+              "answers": "withwhat"
+            },
+            {
+              "text": "in the soil",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "withwhat",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "With what?",
+            "ms": "Dengan apa?",
+            "zh": "用什么？",
+            "iba": "Ngena nama?"
+          },
+          "options": [
+            {
+              "text": "with a spade",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a small hole",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a flower",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "hole"
+      },
+      "skills": [
+        "what",
+        "withwhat"
+      ],
+      "stage": 7,
+      "difficulty": 8.2,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 4.0,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 15
+    },
+    {
+      "id": "st_year3_hobbies_009",
       "level": "year3",
       "topic": "hobbies",
       "imageId": "img544",
@@ -1436,14 +1693,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
-              "text": "quiet",
+              "text": "loose",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "the puzzle",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -1467,14 +1724,13 @@
           ],
           "wrong": [
             {
-              "text": "on the white table",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "quietly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "beside a bright puzzle",
+              "reason": "question"
             }
           ]
         },
@@ -1560,9 +1816,9 @@
               "answers": "how"
             },
             {
-              "text": "the puzzle",
+              "text": "quiet",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -1593,7 +1849,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 14
+      "order": 16
     }
   ]
 }

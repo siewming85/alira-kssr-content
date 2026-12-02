@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_animals.json",
   "tasks": [
     {
-      "id": "st_year3_animals_009",
+      "id": "st_year3_animals_012",
       "level": "year3",
       "topic": "animals",
       "imageId": "img495",
@@ -225,7 +225,183 @@
       "order": 1
     },
     {
-      "id": "st_year3_animals_007",
+      "id": "st_year3_animals_001",
+      "level": "year3",
+      "topic": "animals",
+      "imageId": "img1058",
+      "image": "koleksigambar/basic_year3_animals_orang_utan.png",
+      "sourceSentenceId": "s002",
+      "original": "An orang utan has long arms.",
+      "translation": {
+        "ms": "Orang utan mempunyai lengan yang panjang.",
+        "zh": "红毛猩猩有长长的手臂。",
+        "iba": "Mayas bisi lengan ti panjai."
+      },
+      "kernel": "An orang utan has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "An orang utan has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "long arms",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rainforests of Sabah and Sarawak",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "an orang utan",
+        "determiner": "an",
+        "rest": "orang utan",
+        "headLemma": "utan",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "arm"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.9,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year3_animals_003",
+      "level": "year3",
+      "topic": "animals",
+      "imageId": "img1058",
+      "image": "koleksigambar/basic_year3_animals_orang_utan.png",
+      "sourceSentenceId": "s004",
+      "original": "We must protect the orang utans.",
+      "translation": {
+        "ms": "Kita mesti melindungi orang utan.",
+        "zh": "我们必须保护红毛猩猩。",
+        "iba": "Kitai mesti ngintu mayas."
+      },
+      "kernel": "We must protect.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We must protect"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the orang utans",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the rainforests of Sabah and Sarawak",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "utan"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year3_animals_010",
       "level": "year3",
       "topic": "animals",
       "imageId": "img493",
@@ -311,10 +487,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 4
     },
     {
-      "id": "st_year3_animals_010",
+      "id": "st_year3_animals_013",
       "level": "year3",
       "topic": "animals",
       "imageId": "img495",
@@ -391,10 +567,10 @@
       "warnings": [
         "copula source: 'animal' pinned as the complement"
       ],
-      "order": 3
+      "order": 5
     },
     {
-      "id": "st_year3_animals_014",
+      "id": "st_year3_animals_017",
       "level": "year3",
       "topic": "animals",
       "imageId": "img496",
@@ -469,11 +645,13 @@
         "zh": "入门",
         "iba": "Pun"
       },
-      "warnings": [],
-      "order": 4
+      "warnings": [
+        "authored option 'loudly' is a word but slot 0 takes a phrase - skipped"
+      ],
+      "order": 6
     },
     {
-      "id": "st_year3_animals_008",
+      "id": "st_year3_animals_011",
       "level": "year3",
       "topic": "animals",
       "imageId": "img494",
@@ -517,6 +695,18 @@
               "fromOriginal": true,
               "source": "original",
               "article": "an"
+            },
+            {
+              "text": "in the water",
+              "fromOriginal": false,
+              "source": "authored",
+              "article": "an"
+            },
+            {
+              "text": "in the sea",
+              "fromOriginal": false,
+              "source": "authored",
+              "article": "an"
             }
           ]
         }
@@ -549,10 +739,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 5
+      "order": 7
     },
     {
-      "id": "st_year3_animals_001",
+      "id": "st_year3_animals_004",
       "level": "year3",
       "topic": "animals",
       "imageId": "img492",
@@ -640,10 +830,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 6
+      "order": 8
     },
     {
-      "id": "st_year3_animals_006",
+      "id": "st_year3_animals_009",
       "level": "year3",
       "topic": "animals",
       "imageId": "img493",
@@ -732,10 +922,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year3_animals_013",
+      "id": "st_year3_animals_016",
       "level": "year3",
       "topic": "animals",
       "imageId": "img496",
@@ -818,10 +1008,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year3_animals_011",
+      "id": "st_year3_animals_014",
       "level": "year3",
       "topic": "animals",
       "imageId": "img495",
@@ -904,10 +1094,96 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year3_animals_003",
+      "id": "st_year3_animals_002",
+      "level": "year3",
+      "topic": "animals",
+      "imageId": "img1058",
+      "image": "koleksigambar/basic_year3_animals_orang_utan.png",
+      "sourceSentenceId": "s003",
+      "original": "Orang utans live in the rainforests of Sabah and Sarawak.",
+      "translation": {
+        "ms": "Orang utan tinggal di hutan hujan Sabah dan Sarawak.",
+        "zh": "红毛猩猩生活在沙巴和砂拉越的热带雨林里。",
+        "iba": "Mayas diau dalam kampung ba Sabah enggau Sarawak."
+      },
+      "kernel": "Orang utans live.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Orang utans live"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the rainforests of Sabah and Sarawak",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the orang utans",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "orang utans",
+        "determiner": null,
+        "rest": "orang utans",
+        "headLemma": "utan",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 6.3,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 12
+    },
+    {
+      "id": "st_year3_animals_006",
       "level": "year3",
       "topic": "animals",
       "imageId": "img492",
@@ -989,10 +1265,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 10
+      "order": 13
     },
     {
-      "id": "st_year3_animals_002",
+      "id": "st_year3_animals_005",
       "level": "year3",
       "topic": "animals",
       "imageId": "img492",
@@ -1048,7 +1324,7 @@
               "reason": "question"
             },
             {
-              "text": "on the sand",
+              "text": "in the hot desert",
               "reason": "question"
             }
           ]
@@ -1084,7 +1360,7 @@
               "answers": "how"
             },
             {
-              "text": "brown",
+              "text": "tall",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1123,10 +1399,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 14
     },
     {
-      "id": "st_year3_animals_012",
+      "id": "st_year3_animals_015",
       "level": "year3",
       "topic": "animals",
       "imageId": "img496",
@@ -1239,10 +1515,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 15
     },
     {
-      "id": "st_year3_animals_004",
+      "id": "st_year3_animals_007",
       "level": "year3",
       "topic": "animals",
       "imageId": "img492",
@@ -1298,7 +1574,7 @@
               "reason": "question"
             },
             {
-              "text": "across the desert",
+              "text": "without water",
               "reason": "question"
             }
           ]
@@ -1328,7 +1604,7 @@
               "answers": "how"
             },
             {
-              "text": "tall",
+              "text": "brown",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1367,10 +1643,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 16
     },
     {
-      "id": "st_year3_animals_005",
+      "id": "st_year3_animals_008",
       "level": "year3",
       "topic": "animals",
       "imageId": "img492",
@@ -1438,12 +1714,12 @@
           ],
           "wrong": [
             {
-              "text": "brown",
+              "text": "quietly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "tall",
+              "text": "brown",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1474,7 +1750,7 @@
               "answers": "how"
             },
             {
-              "text": "on its back",
+              "text": "without water",
               "reason": "question"
             }
           ]
@@ -1499,11 +1775,12 @@
           ],
           "wrong": [
             {
-              "text": "on the golden sand",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "without water",
+              "text": "on the sand",
               "reason": "question"
             }
           ]
@@ -1553,14 +1830,14 @@
           ],
           "wrong": [
             {
-              "text": "brown",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "quietly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "brown",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1590,7 +1867,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 14
+      "order": 17
     }
   ]
 }

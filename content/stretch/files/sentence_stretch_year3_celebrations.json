@@ -137,7 +137,89 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_celebrations.json",
   "tasks": [
     {
-      "id": "st_year3_celebrations_002",
+      "id": "st_year3_celebrations_004",
+      "level": "year3",
+      "topic": "celebrations",
+      "imageId": "img1060",
+      "image": "koleksigambar/basic_year3_celebrations_candles.png",
+      "sourceSentenceId": "s004",
+      "original": "We sing a birthday song.",
+      "translation": {
+        "ms": "Kami menyanyikan lagu hari jadi.",
+        "zh": "我们唱生日歌。",
+        "iba": "Kami nyanyi lagu hari basa."
+      },
+      "kernel": "We sing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We sing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a birthday song",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "song"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year3_celebrations_006",
       "level": "year3",
       "topic": "celebrations",
       "imageId": "img502",
@@ -185,13 +267,13 @@
           ],
           "wrong": [
             {
+              "text": "at a birthday party",
+              "reason": "question"
+            },
+            {
               "text": "around the long table",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "at a birthday party",
-              "reason": "question"
             }
           ]
         }
@@ -227,10 +309,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 2
     },
     {
-      "id": "st_year3_celebrations_001",
+      "id": "st_year3_celebrations_005",
       "level": "year3",
       "topic": "celebrations",
       "imageId": "img502",
@@ -283,9 +365,8 @@
               "answers": "how"
             },
             {
-              "text": "around the long table",
-              "reason": "question",
-              "answers": "where"
+              "text": "at a birthday party",
+              "reason": "question"
             }
           ]
         }
@@ -321,10 +402,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
-      "id": "st_year3_celebrations_003",
+      "id": "st_year3_celebrations_007",
       "level": "year3",
       "topic": "celebrations",
       "imageId": "img502",
@@ -415,10 +496,309 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year3_celebrations_004",
+      "id": "st_year3_celebrations_002",
+      "level": "year3",
+      "topic": "celebrations",
+      "imageId": "img1059",
+      "image": "koleksigambar/basic_year3_celebrations_balloons.png",
+      "sourceSentenceId": "s003",
+      "original": "I hold the strings of the balloons.",
+      "translation": {
+        "ms": "Saya memegang tali belon-belon itu.",
+        "zh": "我拿着气球的绳子。",
+        "iba": "Aku megai tali belon nya."
+      },
+      "kernel": "I hold.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I hold"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the strings of the balloons",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the party",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "string"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.4,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year3_celebrations_003",
+      "level": "year3",
+      "topic": "celebrations",
+      "imageId": "img1060",
+      "image": "koleksigambar/basic_year3_celebrations_candles.png",
+      "sourceSentenceId": "s002",
+      "original": "Each candle has a small flame.",
+      "translation": {
+        "ms": "Setiap lilin ada nyalaan api yang kecil.",
+        "zh": "每根蜡烛都有小小的火焰。",
+        "iba": "Tiap iti lilin bisi api ti mit."
+      },
+      "kernel": "Candle has.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "candle has"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howmany",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "How many?",
+            "ms": "Berapa banyak?",
+            "zh": "多少？",
+            "iba": "Berapa iku?"
+          },
+          "options": [
+            {
+              "text": "each",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a small flame",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "flame"
+      },
+      "skills": [
+        "what",
+        "howmany"
+      ],
+      "stage": 7,
+      "difficulty": 4.2,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 1.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 6
+    },
+    {
+      "id": "st_year3_celebrations_001",
+      "level": "year3",
+      "topic": "celebrations",
+      "imageId": "img1059",
+      "image": "koleksigambar/basic_year3_celebrations_balloons.png",
+      "sourceSentenceId": "s002",
+      "original": "We have balloons at the party.",
+      "translation": {
+        "ms": "Kami ada belon di parti itu.",
+        "zh": "派对上有气球。",
+        "iba": "Kami bisi belon ba pesta nya."
+      },
+      "kernel": "We have.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "balloons",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the party",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the party",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "balloon"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 5.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 7
+    },
+    {
+      "id": "st_year3_celebrations_008",
       "level": "year3",
       "topic": "celebrations",
       "imageId": "img502",
@@ -491,7 +871,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "a birthday party",
+              "text": "a colourful party hat",
               "reason": "question",
               "answers": "what"
             }
@@ -547,13 +927,13 @@
           ],
           "wrong": [
             {
-              "text": "at a birthday party",
-              "reason": "question"
-            },
-            {
               "text": "around the long table",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "at a birthday party",
+              "reason": "question"
             }
           ]
         },
@@ -583,12 +963,12 @@
           ],
           "wrong": [
             {
-              "text": "the candles",
+              "text": "a birthday party",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "a colourful party hat",
+              "text": "the candles",
               "reason": "question",
               "answers": "what"
             }
@@ -619,7 +999,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "the candles",
+              "text": "a colourful party hat",
               "reason": "question",
               "answers": "what"
             }
@@ -652,7 +1032,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 4
+      "order": 8
     }
   ]
 }

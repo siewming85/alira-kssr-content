@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_home.json",
   "tasks": [
     {
-      "id": "st_year3_home_017",
+      "id": "st_year3_home_021",
       "level": "year3",
       "topic": "home",
       "imageId": "img552",
@@ -219,7 +219,7 @@
       "order": 1
     },
     {
-      "id": "st_year3_home_009",
+      "id": "st_year3_home_013",
       "level": "year3",
       "topic": "home",
       "imageId": "img549",
@@ -301,7 +301,7 @@
       "order": 2
     },
     {
-      "id": "st_year3_home_035",
+      "id": "st_year3_home_039",
       "level": "year3",
       "topic": "home",
       "imageId": "img558",
@@ -389,7 +389,7 @@
       "order": 3
     },
     {
-      "id": "st_year3_home_002",
+      "id": "st_year3_home_006",
       "level": "year3",
       "topic": "home",
       "imageId": "img547",
@@ -471,7 +471,7 @@
       "order": 4
     },
     {
-      "id": "st_year3_home_011",
+      "id": "st_year3_home_015",
       "level": "year3",
       "topic": "home",
       "imageId": "img550",
@@ -559,7 +559,7 @@
       "order": 5
     },
     {
-      "id": "st_year3_home_004",
+      "id": "st_year3_home_008",
       "level": "year3",
       "topic": "home",
       "imageId": "img548",
@@ -647,7 +647,7 @@
       "order": 6
     },
     {
-      "id": "st_year3_home_026",
+      "id": "st_year3_home_030",
       "level": "year3",
       "topic": "home",
       "imageId": "img555",
@@ -735,7 +735,7 @@
       "order": 7
     },
     {
-      "id": "st_year3_home_008",
+      "id": "st_year3_home_012",
       "level": "year3",
       "topic": "home",
       "imageId": "img549",
@@ -817,7 +817,7 @@
       "order": 8
     },
     {
-      "id": "st_year3_home_021",
+      "id": "st_year3_home_025",
       "level": "year3",
       "topic": "home",
       "imageId": "img554",
@@ -865,13 +865,13 @@
           ],
           "wrong": [
             {
-              "text": "on the hooks",
-              "reason": "question"
-            },
-            {
               "text": "through the hall",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "on the hooks",
+              "reason": "question"
             }
           ]
         }
@@ -910,7 +910,183 @@
       "order": 9
     },
     {
-      "id": "st_year3_home_028",
+      "id": "st_year3_home_002",
+      "level": "year3",
+      "topic": "home",
+      "imageId": "img1066",
+      "image": "koleksigambar/basic_year3_home_washing_machine.png",
+      "sourceSentenceId": "s002",
+      "original": "The clothes spin round and round.",
+      "translation": {
+        "ms": "Pakaian itu berpusing-pusing.",
+        "zh": "衣服转呀转。",
+        "iba": "Gari nya bepusin-pusin."
+      },
+      "kernel": "The clothes spin.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The clothes spin"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "round and round",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the washing machine",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the clothes",
+        "determiner": "the",
+        "rest": "clothes",
+        "headLemma": "clothe",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "round"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 10
+    },
+    {
+      "id": "st_year3_home_001",
+      "level": "year3",
+      "topic": "home",
+      "imageId": "img1066",
+      "image": "koleksigambar/basic_year3_home_washing_machine.png",
+      "sourceSentenceId": "s001",
+      "original": "The washing machine washes our dirty clothes.",
+      "translation": {
+        "ms": "Mesin basuh membasuh pakaian kotor kami.",
+        "zh": "洗衣机洗我们的脏衣服。",
+        "iba": "Mesin basu basu gari kamah kami."
+      },
+      "kernel": "The washing machine washes.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The washing machine washes"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "our dirty clothes",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the washing machine",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the washing machine",
+        "determiner": "the",
+        "rest": "washing machine",
+        "headLemma": "machine",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "clothe"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year3_home_032",
       "level": "year3",
       "topic": "home",
       "imageId": "img556",
@@ -989,10 +1165,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year3_home_006",
+      "id": "st_year3_home_010",
       "level": "year3",
       "topic": "home",
       "imageId": "img548",
@@ -1077,10 +1253,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year3_home_027",
+      "id": "st_year3_home_031",
       "level": "year3",
       "topic": "home",
       "imageId": "img556",
@@ -1159,10 +1335,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year3_home_018",
+      "id": "st_year3_home_022",
       "level": "year3",
       "topic": "home",
       "imageId": "img553",
@@ -1216,12 +1392,12 @@
           ],
           "wrong": [
             {
-              "text": "around the garden",
+              "text": "along the path",
               "reason": "question",
               "answers": "where"
             },
             {
-              "text": "along the path",
+              "text": "around the garden",
               "reason": "question",
               "answers": "where"
             }
@@ -1251,10 +1427,10 @@
       "warnings": [
         "copula source: 'garden' pinned as the complement"
       ],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year3_home_010",
+      "id": "st_year3_home_014",
       "level": "year3",
       "topic": "home",
       "imageId": "img550",
@@ -1337,10 +1513,10 @@
       "warnings": [
         "copula source: 'cupboard' pinned as the complement"
       ],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year3_home_016",
+      "id": "st_year3_home_020",
       "level": "year3",
       "topic": "home",
       "imageId": "img552",
@@ -1417,10 +1593,10 @@
       "warnings": [
         "copula source: 'fridge' pinned as the complement"
       ],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year3_home_030",
+      "id": "st_year3_home_034",
       "level": "year3",
       "topic": "home",
       "imageId": "img557",
@@ -1498,10 +1674,10 @@
       "warnings": [
         "copula source: 'slippers' pinned as the complement"
       ],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year3_home_029",
+      "id": "st_year3_home_033",
       "level": "year3",
       "topic": "home",
       "imageId": "img556",
@@ -1572,10 +1748,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year3_home_005",
+      "id": "st_year3_home_009",
       "level": "year3",
       "topic": "home",
       "imageId": "img548",
@@ -1634,9 +1810,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "big",
+              "text": "many colourful books",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -1669,10 +1845,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year3_home_014",
+      "id": "st_year3_home_018",
       "level": "year3",
       "topic": "home",
       "imageId": "img551",
@@ -1760,10 +1936,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year3_home_013",
+      "id": "st_year3_home_017",
       "level": "year3",
       "topic": "home",
       "imageId": "img551",
@@ -1851,10 +2027,98 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year3_home_024",
+      "id": "st_year3_home_004",
+      "level": "year3",
+      "topic": "home",
+      "imageId": "img1066",
+      "image": "koleksigambar/basic_year3_home_washing_machine.png",
+      "sourceSentenceId": "s004",
+      "original": "The clothes are clean now.",
+      "translation": {
+        "ms": "Pakaian itu sudah bersih sekarang.",
+        "zh": "现在衣服干净了。",
+        "iba": "Gari nya udah beresih diatu."
+      },
+      "kernel": "The clothes are clean.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The clothes are clean"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "word",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "now",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "our dirty clothes",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the clothes",
+        "determiner": "the",
+        "rest": "clothes",
+        "headLemma": "clothe",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "when"
+      ],
+      "stage": 5,
+      "difficulty": 4.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [
+        "copula source: 'clean' pinned as the complement"
+      ],
+      "order": 23
+    },
+    {
+      "id": "st_year3_home_028",
       "level": "year3",
       "topic": "home",
       "imageId": "img555",
@@ -1960,10 +2224,10 @@
       "warnings": [
         "copula source: 'radio' pinned as the complement"
       ],
-      "order": 21
+      "order": 24
     },
     {
-      "id": "st_year3_home_003",
+      "id": "st_year3_home_007",
       "level": "year3",
       "topic": "home",
       "imageId": "img548",
@@ -2069,10 +2333,10 @@
       "warnings": [
         "copula source: 'bookcase' pinned as the complement"
       ],
-      "order": 22
+      "order": 25
     },
     {
-      "id": "st_year3_home_001",
+      "id": "st_year3_home_005",
       "level": "year3",
       "topic": "home",
       "imageId": "img547",
@@ -2178,10 +2442,10 @@
       "warnings": [
         "copula source: 'armchair' pinned as the complement"
       ],
-      "order": 23
+      "order": 26
     },
     {
-      "id": "st_year3_home_007",
+      "id": "st_year3_home_011",
       "level": "year3",
       "topic": "home",
       "imageId": "img549",
@@ -2289,10 +2553,10 @@
       "warnings": [
         "object is a bare pronoun: 'it'"
       ],
-      "order": 24
+      "order": 27
     },
     {
-      "id": "st_year3_home_033",
+      "id": "st_year3_home_037",
       "level": "year3",
       "topic": "home",
       "imageId": "img558",
@@ -2412,10 +2676,10 @@
       "warnings": [
         "object is a bare pronoun: 'it'"
       ],
-      "order": 25
+      "order": 28
     },
     {
-      "id": "st_year3_home_032",
+      "id": "st_year3_home_036",
       "level": "year3",
       "topic": "home",
       "imageId": "img558",
@@ -2492,12 +2756,12 @@
           ],
           "wrong": [
             {
-              "text": "our teeth",
+              "text": "my teeth",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "my teeth",
+              "text": "our teeth",
               "reason": "question",
               "answers": "what"
             }
@@ -2536,10 +2800,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 29
     },
     {
-      "id": "st_year3_home_012",
+      "id": "st_year3_home_016",
       "level": "year3",
       "topic": "home",
       "imageId": "img550",
@@ -2616,14 +2880,14 @@
           ],
           "wrong": [
             {
-              "text": "purple",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "two wooden doors",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "purple",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -2660,10 +2924,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 30
     },
     {
-      "id": "st_year3_home_031",
+      "id": "st_year3_home_035",
       "level": "year3",
       "topic": "home",
       "imageId": "img557",
@@ -2786,10 +3050,129 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 31
     },
     {
-      "id": "st_year3_home_034",
+      "id": "st_year3_home_003",
+      "level": "year3",
+      "topic": "home",
+      "imageId": "img1066",
+      "image": "koleksigambar/basic_year3_home_washing_machine.png",
+      "sourceSentenceId": "s003",
+      "original": "Mother puts soap in the washing machine.",
+      "translation": {
+        "ms": "Ibu memasukkan sabun ke dalam mesin basuh.",
+        "zh": "妈妈把洗衣粉放进洗衣机。",
+        "iba": "Indai ngengkah sabun dalam mesin basu."
+      },
+      "kernel": "Mother puts.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mother puts"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "soap",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the washing machine",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the washing machine",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "our dirty clothes",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "mother",
+        "determiner": null,
+        "rest": "mother",
+        "headLemma": "mother",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "soap"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 32
+    },
+    {
+      "id": "st_year3_home_038",
       "level": "year3",
       "topic": "home",
       "imageId": "img558",
@@ -2910,10 +3293,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 33
     },
     {
-      "id": "st_year3_home_019",
+      "id": "st_year3_home_023",
       "level": "year3",
       "topic": "home",
       "imageId": "img553",
@@ -3036,10 +3419,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 34
     },
     {
-      "id": "st_year3_home_020",
+      "id": "st_year3_home_024",
       "level": "year3",
       "topic": "home",
       "imageId": "img553",
@@ -3178,10 +3561,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 35
     },
     {
-      "id": "st_year3_home_025",
+      "id": "st_year3_home_029",
       "level": "year3",
       "topic": "home",
       "imageId": "img555",
@@ -3263,9 +3646,9 @@
               "answers": "what"
             },
             {
-              "text": "the news",
+              "text": "small",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3302,10 +3685,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 36
     },
     {
-      "id": "st_year3_home_022",
+      "id": "st_year3_home_026",
       "level": "year3",
       "topic": "home",
       "imageId": "img554",
@@ -3437,10 +3820,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 37
     },
     {
-      "id": "st_year3_home_023",
+      "id": "st_year3_home_027",
       "level": "year3",
       "topic": "home",
       "imageId": "img554",
@@ -3527,7 +3910,7 @@
               "answers": "what"
             },
             {
-              "text": "our coats",
+              "text": "a front door",
               "reason": "question",
               "answers": "what"
             }
@@ -3566,10 +3949,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 38
     },
     {
-      "id": "st_year3_home_015",
+      "id": "st_year3_home_019",
       "level": "year3",
       "topic": "home",
       "imageId": "img551",
@@ -3704,7 +4087,7 @@
               "answers": "how"
             },
             {
-              "text": "at the table",
+              "text": "in the dining room",
               "reason": "question",
               "answers": "where"
             }
@@ -3787,7 +4170,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 35
+      "order": 39
     }
   ]
 }

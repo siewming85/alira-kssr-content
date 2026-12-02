@@ -137,7 +137,95 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year3_transport.json",
   "tasks": [
     {
-      "id": "st_year3_transport_008",
+      "id": "st_year3_transport_004",
+      "level": "year3",
+      "topic": "transport",
+      "imageId": "img1074",
+      "image": "koleksigambar/basic_year3_transport_van.png",
+      "sourceSentenceId": "s003",
+      "original": "The van brings parcels to our house.",
+      "translation": {
+        "ms": "Van itu membawa bungkusan ke rumah kami.",
+        "zh": "面包车把包裹送到我们家。",
+        "iba": "Van nya mai bungkus ngagai rumah kami."
+      },
+      "kernel": "The van brings to our house.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The van brings"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "to our house."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "parcels",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the side",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the van",
+        "determiner": "the",
+        "rest": "van",
+        "headLemma": "van",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "parcel"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.0,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year3_transport_012",
       "level": "year3",
       "topic": "transport",
       "imageId": "img622",
@@ -223,10 +311,104 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 2
     },
     {
-      "id": "st_year3_transport_021",
+      "id": "st_year3_transport_001",
+      "level": "year3",
+      "topic": "transport",
+      "imageId": "img1073",
+      "image": "koleksigambar/basic_year3_transport_lorry.png",
+      "sourceSentenceId": "s002",
+      "original": "The lorry carries heavy boxes.",
+      "translation": {
+        "ms": "Lori itu membawa kotak-kotak yang berat.",
+        "zh": "卡车运送重重的箱子。",
+        "iba": "Lori nya mai kutak ti berat."
+      },
+      "kernel": "The lorry carries.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The lorry carries"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "heavy boxes",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "on the road",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the lorry",
+        "determiner": "the",
+        "rest": "lorry",
+        "headLemma": "lorry",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "box"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year3_transport_025",
       "level": "year3",
       "topic": "transport",
       "imageId": "img626",
@@ -305,10 +487,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 4
     },
     {
-      "id": "st_year3_transport_003",
+      "id": "st_year3_transport_007",
       "level": "year3",
       "topic": "transport",
       "imageId": "img620",
@@ -356,14 +538,14 @@
           ],
           "wrong": [
             {
-              "text": "on the road",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "safely",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "on the road",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -399,10 +581,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 5
     },
     {
-      "id": "st_year3_transport_001",
+      "id": "st_year3_transport_005",
       "level": "year3",
       "topic": "transport",
       "imageId": "img620",
@@ -493,10 +675,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 6
     },
     {
-      "id": "st_year3_transport_010",
+      "id": "st_year3_transport_014",
       "level": "year3",
       "topic": "transport",
       "imageId": "img623",
@@ -544,9 +726,8 @@
           ],
           "wrong": [
             {
-              "text": "on the path",
-              "reason": "question",
-              "answers": "where"
+              "text": "in her basket",
+              "reason": "question"
             },
             {
               "text": "safely",
@@ -587,10 +768,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 7
     },
     {
-      "id": "st_year3_transport_009",
+      "id": "st_year3_transport_013",
       "level": "year3",
       "topic": "transport",
       "imageId": "img622",
@@ -676,10 +857,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 8
     },
     {
-      "id": "st_year3_transport_014",
+      "id": "st_year3_transport_018",
       "level": "year3",
       "topic": "transport",
       "imageId": "img624",
@@ -731,9 +912,8 @@
               "reason": "question"
             },
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
+              "text": "at the bus stop",
+              "reason": "question"
             }
           ]
         }
@@ -769,10 +949,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year3_transport_011",
+      "id": "st_year3_transport_015",
       "level": "year3",
       "topic": "transport",
       "imageId": "img623",
@@ -825,9 +1005,8 @@
               "answers": "where"
             },
             {
-              "text": "safely",
-              "reason": "question",
-              "answers": "how"
+              "text": "in her basket",
+              "reason": "question"
             }
           ]
         }
@@ -863,10 +1042,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year3_transport_022",
+      "id": "st_year3_transport_026",
       "level": "year3",
       "topic": "transport",
       "imageId": "img626",
@@ -937,10 +1116,10 @@
       "warnings": [
         "copula source: 'day' pinned as the complement"
       ],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year3_transport_006",
+      "id": "st_year3_transport_010",
       "level": "year3",
       "topic": "transport",
       "imageId": "img621",
@@ -1023,10 +1202,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year3_transport_019",
+      "id": "st_year3_transport_023",
       "level": "year3",
       "topic": "transport",
       "imageId": "img625",
@@ -1120,10 +1299,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year3_transport_016",
+      "id": "st_year3_transport_020",
       "level": "year3",
       "topic": "transport",
       "imageId": "img624",
@@ -1171,12 +1350,12 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "young",
+              "text": "cheerful",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1211,10 +1390,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year3_transport_012",
+      "id": "st_year3_transport_016",
       "level": "year3",
       "topic": "transport",
       "imageId": "img623",
@@ -1302,10 +1481,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year3_transport_007",
+      "id": "st_year3_transport_011",
       "level": "year3",
       "topic": "transport",
       "imageId": "img622",
@@ -1393,10 +1572,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year3_transport_020",
+      "id": "st_year3_transport_024",
       "level": "year3",
       "topic": "transport",
       "imageId": "img625",
@@ -1457,8 +1636,9 @@
               "answers": "where"
             },
             {
-              "text": "on the platform",
-              "reason": "question"
+              "text": "with his mother",
+              "reason": "question",
+              "answers": "withwhom"
             }
           ]
         },
@@ -1516,10 +1696,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year3_transport_013",
+      "id": "st_year3_transport_017",
       "level": "year3",
       "topic": "transport",
       "imageId": "img623",
@@ -1650,10 +1830,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year3_transport_004",
+      "id": "st_year3_transport_008",
       "level": "year3",
       "topic": "transport",
       "imageId": "img620",
@@ -1711,12 +1891,12 @@
           ],
           "wrong": [
             {
-              "text": "the red car",
+              "text": "her seatbelt",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "her seatbelt",
+              "text": "the red car",
               "reason": "question",
               "answers": "what"
             }
@@ -1747,7 +1927,7 @@
               "answers": "how"
             },
             {
-              "text": "her seatbelt",
+              "text": "the red car",
               "reason": "question",
               "answers": "what"
             }
@@ -1783,10 +1963,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year3_transport_002",
+      "id": "st_year3_transport_006",
       "level": "year3",
       "topic": "transport",
       "imageId": "img620",
@@ -1912,10 +2092,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year3_transport_005",
+      "id": "st_year3_transport_009",
       "level": "year3",
       "topic": "transport",
       "imageId": "img621",
@@ -2037,10 +2217,120 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year3_transport_018",
+      "id": "st_year3_transport_002",
+      "level": "year3",
+      "topic": "transport",
+      "imageId": "img1073",
+      "image": "koleksigambar/basic_year3_transport_lorry.png",
+      "sourceSentenceId": "s003",
+      "original": "The lorry moves slowly on the road.",
+      "translation": {
+        "ms": "Lori itu bergerak perlahan di jalan raya.",
+        "zh": "卡车在马路上慢慢地行驶。",
+        "iba": "Lori nya bejalai lambat ba jalai raya."
+      },
+      "kernel": "The lorry moves.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The lorry moves"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "slowly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the road",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the lorry",
+        "determiner": "the",
+        "rest": "lorry",
+        "headLemma": "lorry",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "how",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 4.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 22
+    },
+    {
+      "id": "st_year3_transport_022",
       "level": "year3",
       "topic": "transport",
       "imageId": "img625",
@@ -2097,9 +2387,8 @@
               "answers": "withwhom"
             },
             {
-              "text": "at the station",
-              "reason": "question",
-              "answers": "where"
+              "text": "on the platform",
+              "reason": "question"
             }
           ]
         },
@@ -2162,10 +2451,122 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 23
     },
     {
-      "id": "st_year3_transport_015",
+      "id": "st_year3_transport_003",
+      "level": "year3",
+      "topic": "transport",
+      "imageId": "img1074",
+      "image": "koleksigambar/basic_year3_transport_van.png",
+      "sourceSentenceId": "s002",
+      "original": "The van has a sliding door on the side.",
+      "translation": {
+        "ms": "Van itu ada pintu gelongsor di sisinya.",
+        "zh": "面包车侧面有一扇滑门。",
+        "iba": "Van nya bisi pintu ti ditarit ba rusuk."
+      },
+      "kernel": "The van has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The van has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "clause",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a sliding door",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the side",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the side",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the van",
+        "determiner": "the",
+        "rest": "van",
+        "headLemma": "van",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "door"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 8.5,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.1,
+        "shapes": 3.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 24
+    },
+    {
+      "id": "st_year3_transport_019",
       "level": "year3",
       "topic": "transport",
       "imageId": "img624",
@@ -2236,14 +2637,14 @@
           ],
           "wrong": [
             {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "cheerful",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         }
@@ -2277,10 +2678,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 25
     },
     {
-      "id": "st_year3_transport_017",
+      "id": "st_year3_transport_021",
       "level": "year3",
       "topic": "transport",
       "imageId": "img624",
@@ -2414,7 +2815,7 @@
               "answers": "how"
             },
             {
-              "text": "at the bus stop",
+              "text": "at him",
               "reason": "question"
             }
           ]
@@ -2491,7 +2892,7 @@
       "warnings": [
         "5 slots - more than year3 would normally show at once (2)"
       ],
-      "order": 22
+      "order": 26
     }
   ]
 }
