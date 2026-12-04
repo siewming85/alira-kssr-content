@@ -137,7 +137,89 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_transport.json",
   "tasks": [
     {
-      "id": "st_year4_transport_015",
+      "id": "st_year4_transport_004",
+      "level": "year4",
+      "topic": "transport",
+      "imageId": "img1095",
+      "image": "koleksigambar/basic_year4_transport_sydney_opera_house.png",
+      "sourceSentenceId": "s004",
+      "original": "Tourists can watch shows and concerts there.",
+      "translation": {
+        "ms": "Pelancong boleh menonton persembahan dan konsert di sana.",
+        "zh": "游客可以在那里观看表演和音乐会。",
+        "iba": "Pelancong ulih nonton pertunjuk enggau konsert ba nya."
+      },
+      "kernel": "Tourists can watch.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Tourists can watch"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "shows and concerts there",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "tourists",
+        "determiner": null,
+        "rest": "tourists",
+        "headLemma": "tourist",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "show"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year4_transport_019",
       "level": "year4",
       "topic": "transport",
       "imageId": "img778",
@@ -190,9 +272,9 @@
               "answers": "when"
             },
             {
-              "text": "carefully",
+              "text": "because every passenger needs one",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -228,10 +310,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 2
     },
     {
-      "id": "st_year4_transport_020",
+      "id": "st_year4_transport_024",
       "level": "year4",
       "topic": "transport",
       "imageId": "img779",
@@ -284,9 +366,9 @@
               "answers": "why"
             },
             {
-              "text": "on a sunny day",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -322,10 +404,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
-      "id": "st_year4_transport_016",
+      "id": "st_year4_transport_020",
       "level": "year4",
       "topic": "transport",
       "imageId": "img778",
@@ -373,9 +455,9 @@
           ],
           "wrong": [
             {
-              "text": "before the journey",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "in her bag",
@@ -415,10 +497,84 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year4_transport_010",
+      "id": "st_year4_transport_001",
+      "level": "year4",
+      "topic": "transport",
+      "imageId": "img1095",
+      "image": "koleksigambar/basic_year4_transport_sydney_opera_house.png",
+      "sourceSentenceId": "s001",
+      "original": "The Sydney Opera House is a famous building in Australia.",
+      "translation": {
+        "ms": "Rumah Opera Sydney ialah bangunan yang terkenal di Australia.",
+        "zh": "悉尼歌剧院是澳大利亚一座著名的建筑。",
+        "iba": "Rumah Opera Sydney tu bangunan ti dikenal ba Australia."
+      },
+      "kernel": "The Sydney Opera House is a building in Australia.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The Sydney Opera House is a"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "building in Australia."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "famous",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 3.1,
+      "difficultyParts": {
+        "kernel": 1.8,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'building' pinned as the complement"
+      ],
+      "order": 5
+    },
+    {
+      "id": "st_year4_transport_014",
       "level": "year4",
       "topic": "transport",
       "imageId": "img776",
@@ -466,14 +622,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "quickly",
               "reason": "question",
               "answers": "how"
             },
             {
-              "text": "along the sandy village road",
+              "text": "slowly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         }
@@ -501,10 +657,10 @@
       "warnings": [
         "copula source: 'experience' pinned as the complement"
       ],
-      "order": 4
+      "order": 6
     },
     {
-      "id": "st_year4_transport_009",
+      "id": "st_year4_transport_013",
       "level": "year4",
       "topic": "transport",
       "imageId": "img776",
@@ -552,13 +708,13 @@
           ],
           "wrong": [
             {
+              "text": "in a colourful tuk-tuk",
+              "reason": "question"
+            },
+            {
               "text": "through the busy street",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "in a colourful tuk-tuk",
-              "reason": "question"
             }
           ]
         }
@@ -586,10 +742,10 @@
       "warnings": [
         "copula source: 'form' pinned as the complement"
       ],
-      "order": 5
+      "order": 7
     },
     {
-      "id": "st_year4_transport_005",
+      "id": "st_year4_transport_009",
       "level": "year4",
       "topic": "transport",
       "imageId": "img775",
@@ -643,7 +799,7 @@
           ],
           "wrong": [
             {
-              "text": "along the calm water",
+              "text": "along a canal",
               "reason": "question"
             },
             {
@@ -677,10 +833,10 @@
       "warnings": [
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 6
+      "order": 8
     },
     {
-      "id": "st_year4_transport_007",
+      "id": "st_year4_transport_011",
       "level": "year4",
       "topic": "transport",
       "imageId": "img776",
@@ -734,12 +890,12 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "exciting",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "exciting",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -774,10 +930,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year4_transport_022",
+      "id": "st_year4_transport_026",
       "level": "year4",
       "topic": "transport",
       "imageId": "img779",
@@ -825,14 +981,14 @@
           ],
           "wrong": [
             {
-              "text": "a sun hat",
+              "text": "a brown suitcase",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "because his holiday begins today",
+              "text": "a sun hat",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -865,10 +1021,113 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year4_transport_001",
+      "id": "st_year4_transport_003",
+      "level": "year4",
+      "topic": "transport",
+      "imageId": "img1095",
+      "image": "koleksigambar/basic_year4_transport_sydney_opera_house.png",
+      "sourceSentenceId": "s003",
+      "original": "A Danish architect designed the building.",
+      "translation": {
+        "ms": "Seorang arkitek dari Denmark mereka bentuk bangunan itu.",
+        "zh": "一位丹麦建筑师设计了这座建筑。",
+        "iba": "Siku arkitek ari Denmark ngereka bangunan nya."
+      },
+      "kernel": "An architect designed.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "An"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "architect designed"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "Danish",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the building",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "building"
+      },
+      "skills": [
+        "what",
+        "whatkind"
+      ],
+      "stage": 7,
+      "difficulty": 4.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 1.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year4_transport_005",
       "level": "year4",
       "topic": "transport",
       "imageId": "img774",
@@ -916,14 +1175,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after work",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because it needs a safe place",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -947,14 +1206,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because it needs a safe place",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "after work",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -981,10 +1240,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year4_transport_019",
+      "id": "st_year4_transport_023",
       "level": "year4",
       "topic": "transport",
       "imageId": "img779",
@@ -1040,9 +1299,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "because his holiday begins today",
@@ -1108,10 +1367,102 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 10
+      "order": 13
     },
     {
-      "id": "st_year4_transport_021",
+      "id": "st_year4_transport_002",
+      "level": "year4",
+      "topic": "transport",
+      "imageId": "img1095",
+      "image": "koleksigambar/basic_year4_transport_sydney_opera_house.png",
+      "sourceSentenceId": "s002",
+      "original": "Its white roofs look like the sails of a boat.",
+      "translation": {
+        "ms": "Bumbung putihnya kelihatan seperti layar perahu.",
+        "zh": "它白色的屋顶看起来像船帆。",
+        "iba": "Atap iya ti burak baka layar perau."
+      },
+      "kernel": "Roofs look like the sails of a boat.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "roofs look like the sails of a boat."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whose",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "Whose?",
+            "ms": "Kepunyaan siapa?",
+            "zh": "谁的？",
+            "iba": "Enggi sapa?"
+          },
+          "options": [
+            {
+              "text": "its",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        },
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "white",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "whose"
+      ],
+      "stage": 7,
+      "difficulty": 4.5,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 2.3,
+        "shapes": 0.0,
+        "length": 0.6
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 14
+    },
+    {
+      "id": "st_year4_transport_025",
       "level": "year4",
       "topic": "transport",
       "imageId": "img779",
@@ -1203,9 +1554,9 @@
               "answers": "when"
             },
             {
-              "text": "happily",
+              "text": "because his holiday begins today",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -1242,10 +1593,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 15
     },
     {
-      "id": "st_year4_transport_012",
+      "id": "st_year4_transport_016",
       "level": "year4",
       "topic": "transport",
       "imageId": "img777",
@@ -1301,9 +1652,9 @@
               "reason": "question"
             },
             {
-              "text": "because the taxi is waiting",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -1332,9 +1683,9 @@
               "answers": "what"
             },
             {
-              "text": "because the taxi is waiting",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -1371,10 +1722,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 16
     },
     {
-      "id": "st_year4_transport_017",
+      "id": "st_year4_transport_021",
       "level": "year4",
       "topic": "transport",
       "imageId": "img778",
@@ -1434,9 +1785,9 @@
               "reason": "question"
             },
             {
-              "text": "carefully",
+              "text": "because every passenger needs one",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -1504,10 +1855,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 17
     },
     {
-      "id": "st_year4_transport_013",
+      "id": "st_year4_transport_017",
       "level": "year4",
       "topic": "transport",
       "imageId": "img777",
@@ -1634,10 +1985,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 18
     },
     {
-      "id": "st_year4_transport_008",
+      "id": "st_year4_transport_012",
       "level": "year4",
       "topic": "transport",
       "imageId": "img776",
@@ -1719,7 +2070,7 @@
               "answers": "how"
             },
             {
-              "text": "cheerful",
+              "text": "common",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1757,10 +2108,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'moves' as a noun"
       ],
-      "order": 15
+      "order": 19
     },
     {
-      "id": "st_year4_transport_004",
+      "id": "st_year4_transport_008",
       "level": "year4",
       "topic": "transport",
       "imageId": "img775",
@@ -1854,9 +2205,9 @@
               "answers": "how"
             },
             {
-              "text": "young",
+              "text": "a long black gondola",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -1890,10 +2241,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 20
     },
     {
-      "id": "st_year4_transport_024",
+      "id": "st_year4_transport_028",
       "level": "year4",
       "topic": "transport",
       "imageId": "img780",
@@ -1945,12 +2296,12 @@
           ],
           "wrong": [
             {
-              "text": "because the early bus never waits",
+              "text": "patiently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "patiently",
+              "text": "carefully",
               "reason": "question",
               "answers": "how"
             }
@@ -2020,10 +2371,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 21
     },
     {
-      "id": "st_year4_transport_003",
+      "id": "st_year4_transport_007",
       "level": "year4",
       "topic": "transport",
       "imageId": "img775",
@@ -2080,9 +2431,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "gently",
+              "text": "on a calm afternoon",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -2112,14 +2463,14 @@
           ],
           "wrong": [
             {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
               "text": "on a calm afternoon",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "peaceful",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         }
@@ -2152,10 +2503,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 22
     },
     {
-      "id": "st_year4_transport_011",
+      "id": "st_year4_transport_015",
       "level": "year4",
       "topic": "transport",
       "imageId": "img776",
@@ -2223,9 +2574,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "exciting",
@@ -2259,9 +2610,9 @@
               "answers": "where"
             },
             {
-              "text": "quickly",
+              "text": "through the busy street",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -2285,9 +2636,9 @@
           ],
           "wrong": [
             {
-              "text": "along the sandy village road",
+              "text": "slowly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             },
             {
               "text": "through the busy street",
@@ -2341,7 +2692,7 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -2378,10 +2729,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 19
+      "order": 23
     },
     {
-      "id": "st_year4_transport_025",
+      "id": "st_year4_transport_029",
       "level": "year4",
       "topic": "transport",
       "imageId": "img780",
@@ -2438,9 +2789,9 @@
               "answers": "what"
             },
             {
-              "text": "a wristwatch",
+              "text": "because the early bus never waits",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         },
@@ -2505,10 +2856,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 24
     },
     {
-      "id": "st_year4_transport_002",
+      "id": "st_year4_transport_006",
       "level": "year4",
       "topic": "transport",
       "imageId": "img774",
@@ -2634,9 +2985,9 @@
           ],
           "wrong": [
             {
-              "text": "after work",
+              "text": "because it needs a safe place",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "carefully",
@@ -2665,14 +3016,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "the shiny red motorbike",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -2713,10 +3064,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 21
+      "order": 25
     },
     {
-      "id": "st_year4_transport_018",
+      "id": "st_year4_transport_022",
       "level": "year4",
       "topic": "transport",
       "imageId": "img778",
@@ -2788,9 +3139,9 @@
           ],
           "wrong": [
             {
-              "text": "a small blue ticket",
+              "text": "because every passenger needs one",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "her ticket",
@@ -2819,9 +3170,9 @@
           ],
           "wrong": [
             {
-              "text": "because every passenger needs one",
+              "text": "before the journey",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "in her bag",
@@ -2880,9 +3231,9 @@
           ],
           "wrong": [
             {
-              "text": "before the journey",
+              "text": "because every passenger needs one",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "in her bag",
@@ -2952,10 +3303,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 22
+      "order": 26
     },
     {
-      "id": "st_year4_transport_014",
+      "id": "st_year4_transport_018",
       "level": "year4",
       "topic": "transport",
       "imageId": "img777",
@@ -3031,9 +3382,9 @@
           ],
           "wrong": [
             {
-              "text": "his backpack",
+              "text": "because the taxi is waiting",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a roof sign",
@@ -3062,14 +3413,13 @@
           ],
           "wrong": [
             {
-              "text": "because the taxi is waiting",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "after their journey",
-              "reason": "question",
-              "answers": "when"
+              "text": "on top",
+              "reason": "question"
             }
           ]
         },
@@ -3123,9 +3473,9 @@
           ],
           "wrong": [
             {
-              "text": "his backpack",
+              "text": "because the taxi is waiting",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a fare",
@@ -3154,9 +3504,9 @@
           ],
           "wrong": [
             {
-              "text": "because the taxi is waiting",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "after their journey",
@@ -3227,10 +3577,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 23
+      "order": 27
     },
     {
-      "id": "st_year4_transport_023",
+      "id": "st_year4_transport_027",
       "level": "year4",
       "topic": "transport",
       "imageId": "img779",
@@ -3337,14 +3687,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because his holiday begins today",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3430,14 +3780,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because his holiday begins today",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3461,9 +3811,9 @@
           ],
           "wrong": [
             {
-              "text": "a brown suitcase",
+              "text": "excited",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "cheerful",
@@ -3503,10 +3853,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 24
+      "order": 28
     },
     {
-      "id": "st_year4_transport_006",
+      "id": "st_year4_transport_010",
       "level": "year4",
       "topic": "transport",
       "imageId": "img775",
@@ -3582,14 +3932,14 @@
           ],
           "wrong": [
             {
-              "text": "a long black gondola",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because they love the canal",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a long black gondola",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3613,9 +3963,9 @@
           ],
           "wrong": [
             {
-              "text": "on a calm afternoon",
+              "text": "because they love the canal",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "along the calm water",
@@ -3643,14 +3993,13 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "on a calm afternoon",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "gently",
-              "reason": "question",
-              "answers": "how"
+              "text": "along the calm water",
+              "reason": "question"
             }
           ]
         },
@@ -3705,13 +4054,14 @@
           ],
           "wrong": [
             {
-              "text": "on a calm afternoon",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "along a canal",
-              "reason": "question"
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3735,14 +4085,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "a long black gondola",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "gently",
+              "text": "peaceful",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3777,10 +4127,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 29
     },
     {
-      "id": "st_year4_transport_026",
+      "id": "st_year4_transport_030",
       "level": "year4",
       "topic": "transport",
       "imageId": "img780",
@@ -3883,9 +4233,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because the early bus never waits",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "patiently",
@@ -3914,9 +4264,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because the early bus never waits",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "patiently",
@@ -3945,9 +4295,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because the early bus never waits",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "patiently",
@@ -3982,9 +4332,9 @@
           ],
           "wrong": [
             {
-              "text": "the black watch",
+              "text": "because the early bus never waits",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a wristwatch",
@@ -4018,9 +4368,9 @@
               "answers": "what"
             },
             {
-              "text": "a wristwatch",
+              "text": "patiently",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -4055,7 +4405,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 26
+      "order": 30
     }
   ]
 }

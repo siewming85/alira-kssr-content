@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_school_subjects.json",
   "tasks": [
     {
-      "id": "st_year4_school_subjects_025",
+      "id": "st_year4_school_subjects_028",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img757",
@@ -185,14 +185,14 @@
           ],
           "wrong": [
             {
-              "text": "on the table",
+              "text": "because she wants to learn",
               "reason": "question",
-              "answers": "where"
+              "answers": "why"
             },
             {
-              "text": "during science class",
+              "text": "quietly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -231,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_school_subjects_011",
+      "id": "st_year4_school_subjects_014",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img754",
@@ -279,14 +279,14 @@
           ],
           "wrong": [
             {
-              "text": "because exercise keeps them fit",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
-              "text": "during the PE lesson",
+              "text": "during a PE lesson",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -318,7 +318,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_school_subjects_003",
+      "id": "st_year4_school_subjects_006",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img752",
@@ -411,7 +411,7 @@
       "order": 3
     },
     {
-      "id": "st_year4_school_subjects_015",
+      "id": "st_year4_school_subjects_018",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img755",
@@ -459,13 +459,13 @@
           ],
           "wrong": [
             {
-              "text": "on her fingers",
+              "text": "beside her",
               "reason": "question"
             },
             {
-              "text": "slowly",
+              "text": "because careful counting prevents silly mistakes",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -504,7 +504,7 @@
       "order": 4
     },
     {
-      "id": "st_year4_school_subjects_020",
+      "id": "st_year4_school_subjects_023",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img756",
@@ -552,12 +552,12 @@
           ],
           "wrong": [
             {
-              "text": "softly",
+              "text": "because she loves music",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "above the recorder",
+              "text": "in music class",
               "reason": "question"
             }
           ]
@@ -589,7 +589,91 @@
       "order": 5
     },
     {
-      "id": "st_year4_school_subjects_002",
+      "id": "st_year4_school_subjects_003",
+      "level": "year4",
+      "topic": "school_subjects",
+      "imageId": "img1089",
+      "image": "koleksigambar/basic_year4_school_subjects_social_studies.png",
+      "sourceSentenceId": "s004",
+      "original": "Social Studies is my favourite subject.",
+      "translation": {
+        "ms": "Kajian Sosial ialah mata pelajaran kegemaran saya.",
+        "zh": "社会研究是我最喜欢的科目。",
+        "iba": "Kajian Sosial tu pelajaran ti paling dikerinduka aku."
+      },
+      "kernel": "Social Studies is my subject.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Social Studies is my"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "subject."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "favourite",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the desk",
+              "reason": "question"
+            },
+            {
+              "text": "at a country on the globe",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.3,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'subject' pinned as the complement"
+      ],
+      "order": 6
+    },
+    {
+      "id": "st_year4_school_subjects_005",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img752",
@@ -633,9 +717,8 @@
           ],
           "wrong": [
             {
-              "text": "during art class",
-              "reason": "question",
-              "answers": "when"
+              "text": "at an easel",
+              "reason": "question"
             },
             {
               "text": "happily",
@@ -666,10 +749,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year4_school_subjects_001",
+      "id": "st_year4_school_subjects_004",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img752",
@@ -722,9 +805,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "cheerful",
+              "text": "because he loves colours",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -757,10 +840,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year4_school_subjects_024",
+      "id": "st_year4_school_subjects_027",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img757",
@@ -808,9 +891,9 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "during science class",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "young",
@@ -848,10 +931,96 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year4_school_subjects_007",
+      "id": "st_year4_school_subjects_002",
+      "level": "year4",
+      "topic": "school_subjects",
+      "imageId": "img1089",
+      "image": "koleksigambar/basic_year4_school_subjects_social_studies.png",
+      "sourceSentenceId": "s003",
+      "original": "A world map lies open on the desk.",
+      "translation": {
+        "ms": "Sebuah peta dunia terbentang di atas meja.",
+        "zh": "桌子上摊开着一张世界地图。",
+        "iba": "Siti peta dunya tebuka ba atas meja."
+      },
+      "kernel": "A world map lies open.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A world map lies open"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the desk",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "favourite",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a world map",
+        "determiner": "a",
+        "rest": "world map",
+        "headLemma": "map",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.5,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 10
+    },
+    {
+      "id": "st_year4_school_subjects_010",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img753",
@@ -899,14 +1068,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "a yellow pencil",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -934,10 +1103,96 @@
       "warnings": [
         "copula source: 'easier' pinned as the complement"
       ],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year4_school_subjects_005",
+      "id": "st_year4_school_subjects_001",
+      "level": "year4",
+      "topic": "school_subjects",
+      "imageId": "img1089",
+      "image": "koleksigambar/basic_year4_school_subjects_social_studies.png",
+      "sourceSentenceId": "s001",
+      "original": "The child points at a country on the globe.",
+      "translation": {
+        "ms": "Kanak-kanak itu menunjuk ke arah sebuah negara pada glob.",
+        "zh": "孩子指着地球仪上的一个国家。",
+        "iba": "Anak mit nya nunjuk ngagai siti menua ba glob."
+      },
+      "kernel": "The child points.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child points"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at a country on the globe",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "favourite",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 6.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 12
+    },
+    {
+      "id": "st_year4_school_subjects_008",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img753",
@@ -985,9 +1240,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "her answers carefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
               "text": "carefully",
@@ -1027,10 +1282,10 @@
       "warnings": [
         "very long where slot: 'at a desk doing homework with a pencil and exercise book'"
       ],
-      "order": 10
+      "order": 13
     },
     {
-      "id": "st_year4_school_subjects_010",
+      "id": "st_year4_school_subjects_013",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img754",
@@ -1087,9 +1342,8 @@
               "answers": "how"
             },
             {
-              "text": "during a PE lesson",
-              "reason": "question",
-              "answers": "when"
+              "text": "in a school gym",
+              "reason": "question"
             }
           ]
         },
@@ -1163,10 +1417,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 14
     },
     {
-      "id": "st_year4_school_subjects_018",
+      "id": "st_year4_school_subjects_021",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img756",
@@ -1252,7 +1506,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "the recorder",
+              "text": "a black recorder",
               "reason": "question",
               "answers": "what"
             }
@@ -1281,10 +1535,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 15
     },
     {
-      "id": "st_year4_school_subjects_019",
+      "id": "st_year4_school_subjects_022",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img756",
@@ -1336,9 +1590,9 @@
           ],
           "wrong": [
             {
-              "text": "because she loves music",
+              "text": "softly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "after school",
@@ -1411,10 +1665,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 16
     },
     {
-      "id": "st_year4_school_subjects_014",
+      "id": "st_year4_school_subjects_017",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img755",
@@ -1510,9 +1764,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "because careful counting prevents silly mistakes",
+              "text": "young",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         }
@@ -1539,10 +1793,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 17
     },
     {
-      "id": "st_year4_school_subjects_017",
+      "id": "st_year4_school_subjects_020",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img756",
@@ -1598,8 +1852,9 @@
               "reason": "question"
             },
             {
-              "text": "above the recorder",
-              "reason": "question"
+              "text": "softly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -1628,9 +1883,9 @@
               "answers": "what"
             },
             {
-              "text": "a new melody",
+              "text": "because she loves music",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -1667,10 +1922,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 18
     },
     {
-      "id": "st_year4_school_subjects_022",
+      "id": "st_year4_school_subjects_025",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img757",
@@ -1726,9 +1981,9 @@
               "reason": "question"
             },
             {
-              "text": "because she wants to learn",
+              "text": "on the table",
               "reason": "question",
-              "answers": "why"
+              "answers": "where"
             }
           ]
         },
@@ -1796,10 +2051,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 19
     },
     {
-      "id": "st_year4_school_subjects_006",
+      "id": "st_year4_school_subjects_009",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img753",
@@ -1885,9 +2140,9 @@
               "answers": "what"
             },
             {
-              "text": "carefully",
+              "text": "a yellow pencil",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -1924,10 +2179,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 20
     },
     {
-      "id": "st_year4_school_subjects_023",
+      "id": "st_year4_school_subjects_026",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img757",
@@ -1983,13 +2238,14 @@
           ],
           "wrong": [
             {
-              "text": "closely",
+              "text": "on the table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
-              "text": "in its pot",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2095,10 +2351,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 21
     },
     {
-      "id": "st_year4_school_subjects_013",
+      "id": "st_year4_school_subjects_016",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img755",
@@ -2150,9 +2406,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "during maths lessons",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "the bright number blocks",
@@ -2181,14 +2437,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "small",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "small",
+              "text": "during maths lessons",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "when"
             }
           ]
         }
@@ -2221,10 +2477,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 22
     },
     {
-      "id": "st_year4_school_subjects_009",
+      "id": "st_year4_school_subjects_012",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img754",
@@ -2284,13 +2540,14 @@
           ],
           "wrong": [
             {
-              "text": "in a school gym",
-              "reason": "question"
+              "text": "during a PE lesson",
+              "reason": "question",
+              "answers": "when"
             },
             {
-              "text": "because exercise keeps them fit",
+              "text": "during the PE lesson",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -2319,9 +2576,9 @@
               "answers": "when"
             },
             {
-              "text": "their legs",
+              "text": "young",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         },
@@ -2345,12 +2602,12 @@
           ],
           "wrong": [
             {
-              "text": "because exercise keeps them fit",
+              "text": "their legs",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "their legs",
+              "text": "the teacher's instructions",
               "reason": "question",
               "answers": "what"
             }
@@ -2390,10 +2647,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 23
     },
     {
-      "id": "st_year4_school_subjects_008",
+      "id": "st_year4_school_subjects_011",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img753",
@@ -2551,11 +2808,12 @@
           ],
           "wrong": [
             {
-              "text": "at the wooden desk",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "in a quiet place",
+              "text": "in the exercise book",
               "reason": "question"
             }
           ]
@@ -2621,10 +2879,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 21
+      "order": 24
     },
     {
-      "id": "st_year4_school_subjects_021",
+      "id": "st_year4_school_subjects_024",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img756",
@@ -2731,12 +2989,12 @@
           ],
           "wrong": [
             {
-              "text": "softly",
+              "text": "because she loves music",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "above the recorder",
+              "text": "in music class",
               "reason": "question"
             }
           ]
@@ -2761,12 +3019,12 @@
           ],
           "wrong": [
             {
-              "text": "because she loves music",
+              "text": "softly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "above the recorder",
+              "text": "in music class",
               "reason": "question"
             }
           ]
@@ -2822,9 +3080,9 @@
           ],
           "wrong": [
             {
-              "text": "because she loves music",
+              "text": "after school",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "above the recorder",
@@ -2852,14 +3110,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
-              "text": "a new melody",
+              "text": "a black recorder",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "musical",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -2894,10 +3152,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 22
+      "order": 25
     },
     {
-      "id": "st_year4_school_subjects_004",
+      "id": "st_year4_school_subjects_007",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img752",
@@ -2973,9 +3231,9 @@
           ],
           "wrong": [
             {
-              "text": "because he loves colours",
+              "text": "a bright picture",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "his art subject",
@@ -3004,9 +3262,9 @@
           ],
           "wrong": [
             {
-              "text": "during art class",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "at an easel",
@@ -3034,9 +3292,9 @@
           ],
           "wrong": [
             {
-              "text": "because he loves colours",
+              "text": "during art class",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "at an easel",
@@ -3064,9 +3322,9 @@
           ],
           "wrong": [
             {
-              "text": "a bright picture",
+              "text": "because he loves colours",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "his art subject",
@@ -3095,9 +3353,9 @@
           ],
           "wrong": [
             {
-              "text": "because he loves colours",
+              "text": "during art class",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "at an easel",
@@ -3125,9 +3383,9 @@
           ],
           "wrong": [
             {
-              "text": "a bright picture",
+              "text": "cheerful",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "his art subject",
@@ -3167,10 +3425,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 23
+      "order": 26
     },
     {
-      "id": "st_year4_school_subjects_012",
+      "id": "st_year4_school_subjects_015",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img754",
@@ -3282,9 +3540,8 @@
               "answers": "when"
             },
             {
-              "text": "during a PE lesson",
-              "reason": "question",
-              "answers": "when"
+              "text": "in a school gym",
+              "reason": "question"
             }
           ]
         },
@@ -3374,9 +3631,9 @@
               "answers": "when"
             },
             {
-              "text": "during a PE lesson",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -3400,14 +3657,14 @@
           ],
           "wrong": [
             {
-              "text": "active",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
-              "text": "carefully",
+              "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "the teacher's instructions",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -3442,10 +3699,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 24
+      "order": 27
     },
     {
-      "id": "st_year4_school_subjects_026",
+      "id": "st_year4_school_subjects_029",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img757",
@@ -3521,9 +3778,9 @@
           ],
           "wrong": [
             {
-              "text": "a small green plant",
+              "text": "because she wants to learn",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a lab coat",
@@ -3552,9 +3809,9 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because she wants to learn",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in its pot",
@@ -3582,12 +3839,12 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because she wants to learn",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "in science class",
+              "text": "in its pot",
               "reason": "question"
             }
           ]
@@ -3617,7 +3874,7 @@
               "answers": "what"
             },
             {
-              "text": "a lab coat",
+              "text": "the plant",
               "reason": "question",
               "answers": "what"
             }
@@ -3643,14 +3900,13 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "during science class",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "closely",
-              "reason": "question",
-              "answers": "how"
+              "text": "in science class",
+              "reason": "question"
             }
           ]
         },
@@ -3674,9 +3930,9 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "curious",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
               "text": "closely",
@@ -3716,10 +3972,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 28
     },
     {
-      "id": "st_year4_school_subjects_016",
+      "id": "st_year4_school_subjects_019",
       "level": "year4",
       "topic": "school_subjects",
       "imageId": "img755",
@@ -3791,14 +4047,14 @@
           ],
           "wrong": [
             {
-              "text": "the bright number blocks",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because careful counting prevents silly mistakes",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the bright number blocks",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3822,9 +4078,9 @@
           ],
           "wrong": [
             {
-              "text": "during maths lessons",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "beside her",
@@ -3852,9 +4108,9 @@
           ],
           "wrong": [
             {
-              "text": "during maths lessons",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "beside her",
@@ -3882,12 +4138,12 @@
           ],
           "wrong": [
             {
-              "text": "during maths lessons",
+              "text": "because careful counting prevents silly mistakes",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "at the desk",
+              "text": "on her fingers",
               "reason": "question"
             }
           ]
@@ -3949,9 +4205,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "small",
@@ -3991,7 +4247,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 26
+      "order": 29
     }
   ]
 }

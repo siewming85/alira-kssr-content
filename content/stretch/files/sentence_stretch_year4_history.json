@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_history.json",
   "tasks": [
     {
-      "id": "st_year4_history_011",
+      "id": "st_year4_history_013",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
@@ -190,8 +190,9 @@
               "answers": "why"
             },
             {
-              "text": "outside his small hut",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -230,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_history_006",
+      "id": "st_year4_history_008",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
@@ -324,7 +325,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_history_012",
+      "id": "st_year4_history_014",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
@@ -417,7 +418,7 @@
       "order": 3
     },
     {
-      "id": "st_year4_history_007",
+      "id": "st_year4_history_009",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
@@ -466,9 +467,9 @@
               "answers": "when"
             },
             {
-              "text": "tightly",
+              "text": "because she wants everything",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -497,7 +498,7 @@
       "order": 4
     },
     {
-      "id": "st_year4_history_003",
+      "id": "st_year4_history_005",
       "level": "year4",
       "topic": "history",
       "imageId": "img709",
@@ -577,7 +578,7 @@
       "order": 5
     },
     {
-      "id": "st_year4_history_001",
+      "id": "st_year4_history_003",
       "level": "year4",
       "topic": "history",
       "imageId": "img709",
@@ -636,9 +637,9 @@
               "answers": "why"
             },
             {
-              "text": "happily",
+              "text": "in the morning",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -669,7 +670,169 @@
       "order": 6
     },
     {
-      "id": "st_year4_history_016",
+      "id": "st_year4_history_001",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img1085",
+      "image": "koleksigambar/basic_year4_history_diamond.png",
+      "sourceSentenceId": "s001",
+      "original": "The diamonds sparkle on the blue cushion.",
+      "translation": {
+        "ms": "Berlian-berlian itu berkilauan di atas kusyen biru.",
+        "zh": "钻石在蓝色垫子上闪闪发光。",
+        "iba": "Berlian nya bekilat ba atas kusyen biru."
+      },
+      "kernel": "The diamonds sparkle.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The diamonds sparkle"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the blue cushion",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the diamonds",
+        "determiner": "the",
+        "rest": "diamonds",
+        "headLemma": "diamond",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [
+        "verb re-parsed with stand-in 'follows' - spaCy tagged 'sparkle' as a noun"
+      ],
+      "order": 7
+    },
+    {
+      "id": "st_year4_history_002",
+      "level": "year4",
+      "topic": "history",
+      "imageId": "img1085",
+      "image": "koleksigambar/basic_year4_history_diamond.png",
+      "sourceSentenceId": "s003",
+      "original": "The toy bird in the story has diamonds on it.",
+      "translation": {
+        "ms": "Burung mainan dalam cerita itu dihiasi berlian.",
+        "zh": "故事里的玩具鸟身上镶着钻石。",
+        "iba": "Burung permainan dalam cerita nya bisi berlian ba tubuh iya."
+      },
+      "kernel": "The toy bird in the story has diamonds.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The toy bird in the story has diamonds"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on it",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the toy bird",
+        "determiner": "the",
+        "rest": "toy bird",
+        "headLemma": "bird",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.8,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [
+        "verb re-parsed with stand-in 'follows' - spaCy tagged 'diamonds' as a noun"
+      ],
+      "order": 8
+    },
+    {
+      "id": "st_year4_history_018",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
@@ -723,14 +886,14 @@
           ],
           "wrong": [
             {
-              "text": "on sunny days",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "a tall camel",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "on sunny days",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -763,10 +926,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year4_history_024",
+      "id": "st_year4_history_026",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
@@ -822,14 +985,12 @@
           ],
           "wrong": [
             {
-              "text": "because the pharaoh needs protection",
-              "reason": "question",
-              "answers": "why"
+              "text": "on the stone bench",
+              "reason": "question"
             },
             {
-              "text": "during the ritual",
-              "reason": "question",
-              "answers": "when"
+              "text": "in careful order",
+              "reason": "question"
             }
           ]
         },
@@ -858,8 +1019,9 @@
               "answers": "how"
             },
             {
-              "text": "on the stone bench",
-              "reason": "question"
+              "text": "during the ritual",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -889,10 +1051,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year4_history_015",
+      "id": "st_year4_history_017",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
@@ -944,14 +1106,13 @@
           ],
           "wrong": [
             {
+              "text": "near the sandy base of the pyramid",
+              "reason": "question"
+            },
+            {
               "text": "on sunny days",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "because the hot sand tires everyone",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         },
@@ -975,8 +1136,9 @@
           ],
           "wrong": [
             {
-              "text": "near the sandy base of the pyramid",
-              "reason": "question"
+              "text": "on sunny days",
+              "reason": "question",
+              "answers": "when"
             },
             {
               "text": "slowly",
@@ -1011,10 +1173,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year4_history_020",
+      "id": "st_year4_history_022",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
@@ -1079,8 +1241,9 @@
               "answers": "how"
             },
             {
-              "text": "beside his treasure chest",
-              "reason": "question"
+              "text": "because he loves his treasure",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -1135,14 +1298,13 @@
           ],
           "wrong": [
             {
+              "text": "beside his treasure chest",
+              "reason": "question"
+            },
+            {
               "text": "because he loves his treasure",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -1173,10 +1335,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year4_history_010",
+      "id": "st_year4_history_012",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
@@ -1296,10 +1458,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year4_history_018",
+      "id": "st_year4_history_020",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
@@ -1359,9 +1521,9 @@
               "reason": "question"
             },
             {
-              "text": "because he loves his treasure",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -1390,9 +1552,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "his open chest",
+              "text": "because he loves his treasure",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -1419,10 +1581,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year4_history_005",
+      "id": "st_year4_history_007",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
@@ -1549,9 +1711,9 @@
               "answers": "what"
             },
             {
-              "text": "because she wants everything",
+              "text": "her gold",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -1582,10 +1744,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year4_history_002",
+      "id": "st_year4_history_004",
       "level": "year4",
       "topic": "history",
       "imageId": "img709",
@@ -1672,9 +1834,9 @@
               "answers": "what"
             },
             {
-              "text": "in the morning",
+              "text": "its small wings",
               "reason": "question",
-              "answers": "when"
+              "answers": "what"
             }
           ]
         }
@@ -1711,10 +1873,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year4_history_014",
+      "id": "st_year4_history_016",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
@@ -1780,9 +1942,9 @@
               "reason": "question"
             },
             {
-              "text": "because the hot sand tires everyone",
+              "text": "on sunny days",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -1811,9 +1973,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "a tall camel",
+              "text": "because the hot sand tires everyone",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -1840,10 +2002,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year4_history_019",
+      "id": "st_year4_history_021",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
@@ -1899,9 +2061,9 @@
               "reason": "question"
             },
             {
-              "text": "happily",
+              "text": "because he loves his treasure",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -1930,7 +2092,7 @@
               "answers": "why"
             },
             {
-              "text": "many valuable things",
+              "text": "his open chest",
               "reason": "question",
               "answers": "what"
             }
@@ -1969,10 +2131,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year4_history_023",
+      "id": "st_year4_history_025",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
@@ -2049,7 +2211,7 @@
               "answers": "what"
             },
             {
-              "text": "many days",
+              "text": "the body",
               "reason": "question",
               "answers": "what"
             }
@@ -2079,9 +2241,8 @@
               "reason": "question"
             },
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the stone bench",
+              "reason": "question"
             }
           ]
         },
@@ -2110,9 +2271,9 @@
               "answers": "how"
             },
             {
-              "text": "during the ritual",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -2150,10 +2311,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year4_history_022",
+      "id": "st_year4_history_024",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
@@ -2230,9 +2391,9 @@
               "answers": "what"
             },
             {
-              "text": "a long bandage",
+              "text": "because the pharaoh needs protection",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         },
@@ -2291,9 +2452,9 @@
               "answers": "what"
             },
             {
-              "text": "ancient",
+              "text": "many days",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -2331,10 +2492,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year4_history_025",
+      "id": "st_year4_history_027",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
@@ -2391,9 +2552,9 @@
               "answers": "when"
             },
             {
-              "text": "slowly",
+              "text": "ancient",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         },
@@ -2417,12 +2578,12 @@
           ],
           "wrong": [
             {
-              "text": "because the pharaoh needs protection",
+              "text": "many days",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "many days",
+              "text": "a long bandage",
               "reason": "question",
               "answers": "what"
             }
@@ -2458,10 +2619,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year4_history_009",
+      "id": "st_year4_history_011",
       "level": "year4",
       "topic": "history",
       "imageId": "img711",
@@ -2534,9 +2695,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "small",
+              "text": "quietly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         },
@@ -2564,9 +2725,8 @@
               "reason": "question"
             },
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
+              "text": "beside a golden coffin",
+              "reason": "question"
             }
           ]
         },
@@ -2594,9 +2754,8 @@
               "reason": "question"
             },
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
+              "text": "in the stone tomb",
+              "reason": "question"
             }
           ]
         },
@@ -2676,10 +2835,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year4_history_021",
+      "id": "st_year4_history_023",
       "level": "year4",
       "topic": "history",
       "imageId": "img714",
@@ -2791,7 +2950,7 @@
               "answers": "why"
             },
             {
-              "text": "beside his treasure chest",
+              "text": "with golden trim",
               "reason": "question"
             }
           ]
@@ -2821,7 +2980,7 @@
               "answers": "why"
             },
             {
-              "text": "with golden trim",
+              "text": "beside his treasure chest",
               "reason": "question"
             }
           ]
@@ -2949,10 +3108,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 21
+      "order": 23
     },
     {
-      "id": "st_year4_history_013",
+      "id": "st_year4_history_015",
       "level": "year4",
       "topic": "history",
       "imageId": "img712",
@@ -3059,9 +3218,9 @@
           ],
           "wrong": [
             {
-              "text": "because he has no food",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "outside his small hut",
@@ -3119,14 +3278,14 @@
           ],
           "wrong": [
             {
-              "text": "because he has no food",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "his empty basket",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because he has no food",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3150,9 +3309,9 @@
           ],
           "wrong": [
             {
-              "text": "because he has no food",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "outside his small hut",
@@ -3180,14 +3339,14 @@
           ],
           "wrong": [
             {
-              "text": "thin",
+              "text": "poor",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "his empty basket",
+              "text": "quietly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -3222,10 +3381,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 22
+      "order": 24
     },
     {
-      "id": "st_year4_history_017",
+      "id": "st_year4_history_019",
       "level": "year4",
       "topic": "history",
       "imageId": "img713",
@@ -3293,14 +3452,14 @@
           ],
           "wrong": [
             {
-              "text": "a tall camel",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the hot sand tires everyone",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a tall camel",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3324,12 +3483,12 @@
           ],
           "wrong": [
             {
-              "text": "on sunny days",
+              "text": "because the hot sand tires everyone",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "in the middle of the desert",
+              "text": "near the sandy base of the pyramid",
               "reason": "question"
             }
           ]
@@ -3469,10 +3628,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 23
+      "order": 25
     },
     {
-      "id": "st_year4_history_026",
+      "id": "st_year4_history_028",
       "level": "year4",
       "topic": "history",
       "imageId": "img715",
@@ -3553,7 +3712,7 @@
               "answers": "what"
             },
             {
-              "text": "the body",
+              "text": "each bandage",
               "reason": "question",
               "answers": "what"
             }
@@ -3579,9 +3738,9 @@
           ],
           "wrong": [
             {
-              "text": "during the ritual",
+              "text": "because the pharaoh needs protection",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "gently",
@@ -3615,7 +3774,7 @@
               "answers": "why"
             },
             {
-              "text": "in careful order",
+              "text": "on the stone bench",
               "reason": "question"
             }
           ]
@@ -3671,13 +3830,14 @@
           ],
           "wrong": [
             {
-              "text": "during the ritual",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "on the stone bench",
-              "reason": "question"
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3706,7 +3866,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "many days",
+              "text": "the body",
               "reason": "question",
               "answers": "what"
             }
@@ -3743,10 +3903,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 24
+      "order": 26
     },
     {
-      "id": "st_year4_history_004",
+      "id": "st_year4_history_006",
       "level": "year4",
       "topic": "history",
       "imageId": "img709",
@@ -3913,9 +4073,9 @@
           ],
           "wrong": [
             {
-              "text": "because it has just hatched",
+              "text": "its small wings",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "its wings",
@@ -3974,14 +4134,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
-              "text": "its wings",
+              "text": "its small wings",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "new",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -4016,10 +4176,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 27
     },
     {
-      "id": "st_year4_history_008",
+      "id": "st_year4_history_010",
       "level": "year4",
       "topic": "history",
       "imageId": "img710",
@@ -4126,9 +4286,9 @@
           ],
           "wrong": [
             {
-              "text": "after the game",
+              "text": "because she wants everything",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "tightly",
@@ -4157,14 +4317,14 @@
           ],
           "wrong": [
             {
+              "text": "because she wants everything",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "tightly",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "after the game",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -4224,9 +4384,9 @@
               "answers": "how"
             },
             {
-              "text": "after the game",
+              "text": "because she wants everything",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -4292,7 +4452,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 26
+      "order": 28
     }
   ]
 }

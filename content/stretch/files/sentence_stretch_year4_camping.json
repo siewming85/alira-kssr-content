@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_camping.json",
   "tasks": [
     {
-      "id": "st_year4_camping_011",
+      "id": "st_year4_camping_015",
       "level": "year4",
       "topic": "camping",
       "imageId": "img654",
@@ -185,14 +185,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because a good shelter keeps them dry",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -231,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_camping_010",
+      "id": "st_year4_camping_014",
       "level": "year4",
       "topic": "camping",
       "imageId": "img654",
@@ -279,14 +279,14 @@
           ],
           "wrong": [
             {
-              "text": "because a good shelter keeps them dry",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because a good shelter keeps them dry",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -318,7 +318,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_camping_006",
+      "id": "st_year4_camping_010",
       "level": "year4",
       "topic": "camping",
       "imageId": "img653",
@@ -366,13 +366,13 @@
           ],
           "wrong": [
             {
+              "text": "after themselves",
+              "reason": "question"
+            },
+            {
               "text": "because litter harms the campsite",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "after themselves",
-              "reason": "question"
             }
           ]
         }
@@ -404,7 +404,100 @@
       "order": 3
     },
     {
-      "id": "st_year4_camping_009",
+      "id": "st_year4_camping_001",
+      "level": "year4",
+      "topic": "camping",
+      "imageId": "img1078",
+      "image": "koleksigambar/basic_year4_camping_cave.png",
+      "sourceSentenceId": "s001",
+      "original": "The cave has a big dark opening.",
+      "translation": {
+        "ms": "Gua itu mempunyai pintu masuk yang besar dan gelap.",
+        "zh": "山洞有一个又大又黑的洞口。",
+        "iba": "Gua nya bisi pintu ti besai lalu petang."
+      },
+      "kernel": "The cave has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The cave has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a big dark opening",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "from the rain inside the cave",
+              "reason": "question"
+            },
+            {
+              "text": "outside a cave",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the cave",
+        "determiner": "the",
+        "rest": "cave",
+        "headLemma": "cave",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "opening"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year4_camping_013",
       "level": "year4",
       "topic": "camping",
       "imageId": "img654",
@@ -452,14 +545,14 @@
           ],
           "wrong": [
             {
-              "text": "because a good shelter keeps them dry",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because a good shelter keeps them dry",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -495,10 +588,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year4_camping_003",
+      "id": "st_year4_camping_007",
       "level": "year4",
       "topic": "camping",
       "imageId": "img652",
@@ -579,10 +672,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year4_camping_002",
+      "id": "st_year4_camping_006",
       "level": "year4",
       "topic": "camping",
       "imageId": "img652",
@@ -636,14 +729,14 @@
           ],
           "wrong": [
             {
-              "text": "a big red backpack",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because he loves camping outdoors",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a big red backpack",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -676,10 +769,96 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year4_camping_005",
+      "id": "st_year4_camping_003",
+      "level": "year4",
+      "topic": "camping",
+      "imageId": "img1078",
+      "image": "koleksigambar/basic_year4_camping_cave.png",
+      "sourceSentenceId": "s003",
+      "original": "Green trees grow around the rocky hill.",
+      "translation": {
+        "ms": "Pokok-pokok hijau tumbuh di sekeliling bukit berbatu itu.",
+        "zh": "绿树长在岩石山的四周。",
+        "iba": "Kayu ti gadung tumbuh ngelingi bukit ti bebatu nya."
+      },
+      "kernel": "Green trees grow.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Green trees grow"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "around the rocky hill",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a big dark opening",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "green trees",
+        "determiner": null,
+        "rest": "green trees",
+        "headLemma": "tree",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 8
+    },
+    {
+      "id": "st_year4_camping_009",
       "level": "year4",
       "topic": "camping",
       "imageId": "img653",
@@ -736,9 +915,8 @@
               "answers": "how"
             },
             {
-              "text": "because litter harms the campsite",
-              "reason": "question",
-              "answers": "why"
+              "text": "after themselves",
+              "reason": "question"
             }
           ]
         },
@@ -767,9 +945,9 @@
               "answers": "what"
             },
             {
-              "text": "a big black bag",
+              "text": "because litter harms the campsite",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -806,10 +984,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year4_camping_017",
+      "id": "st_year4_camping_021",
       "level": "year4",
       "topic": "camping",
       "imageId": "img656",
@@ -899,9 +1077,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "because it saves food for winter",
+              "text": "a nut",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -928,10 +1106,135 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year4_camping_021",
+      "id": "st_year4_camping_004",
+      "level": "year4",
+      "topic": "camping",
+      "imageId": "img1078",
+      "image": "koleksigambar/basic_year4_camping_cave.png",
+      "sourceSentenceId": "s004",
+      "original": "Ali Baba saw forty thieves outside a cave.",
+      "translation": {
+        "ms": "Ali Baba melihat empat puluh orang pencuri di luar sebuah gua.",
+        "zh": "阿里巴巴在山洞外看见了四十个大盗。",
+        "iba": "Ali Baba meda empat puluh iku penchuri ba luar siti gua."
+      },
+      "kernel": "Ali Baba saw.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Ali Baba saw"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "forty thieves",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "outside a cave",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "around the rocky hill",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "outside a cave",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a big dark opening",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "ali Baba",
+        "determiner": null,
+        "rest": "ali Baba",
+        "headLemma": "baba",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "thief"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.2,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year4_camping_025",
       "level": "year4",
       "topic": "camping",
       "imageId": "img657",
@@ -988,9 +1291,9 @@
               "answers": "where"
             },
             {
-              "text": "at night",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -1019,9 +1322,9 @@
               "answers": "what"
             },
             {
-              "text": "because the dark tent needs light",
+              "text": "at night",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -1058,10 +1361,134 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year4_camping_015",
+      "id": "st_year4_camping_002",
+      "level": "year4",
+      "topic": "camping",
+      "imageId": "img1078",
+      "image": "koleksigambar/basic_year4_camping_cave.png",
+      "sourceSentenceId": "s002",
+      "original": "We took shelter from the rain inside the cave.",
+      "translation": {
+        "ms": "Kami berlindung daripada hujan di dalam gua.",
+        "zh": "我们躲进山洞里避雨。",
+        "iba": "Kami belindung ari ujan dalam gua."
+      },
+      "kernel": "We took.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We took"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "shelter",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "from the rain inside the cave",
+              "reason": "question"
+            },
+            {
+              "text": "outside a cave",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "fromwhere",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "From where?",
+            "ms": "Dari mana?",
+            "zh": "从哪里？",
+            "iba": "Ari dini?"
+          },
+          "options": [
+            {
+              "text": "from the rain inside the cave",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a big dark opening",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "shelter"
+      },
+      "skills": [
+        "what",
+        "fromwhere"
+      ],
+      "stage": 7,
+      "difficulty": 8.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 4.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 13
+    },
+    {
+      "id": "st_year4_camping_019",
       "level": "year4",
       "topic": "camping",
       "imageId": "img655",
@@ -1160,9 +1587,9 @@
               "answers": "when"
             },
             {
-              "text": "under a starry sky",
+              "text": "peacefully",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -1221,10 +1648,10 @@
       "warnings": [
         "object is a bare pronoun: 'us'"
       ],
-      "order": 10
+      "order": 14
     },
     {
-      "id": "st_year4_camping_001",
+      "id": "st_year4_camping_005",
       "level": "year4",
       "topic": "camping",
       "imageId": "img652",
@@ -1280,9 +1707,9 @@
               "reason": "question"
             },
             {
-              "text": "proudly",
+              "text": "during the camping trip",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -1311,9 +1738,9 @@
               "answers": "how"
             },
             {
-              "text": "proudly",
+              "text": "because he loves camping outdoors",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -1350,10 +1777,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 15
     },
     {
-      "id": "st_year4_camping_019",
+      "id": "st_year4_camping_023",
       "level": "year4",
       "topic": "camping",
       "imageId": "img656",
@@ -1413,9 +1840,9 @@
           ],
           "wrong": [
             {
-              "text": "a nut",
+              "text": "because it saves food for winter",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a big brown nut",
@@ -1449,9 +1876,9 @@
               "answers": "where"
             },
             {
-              "text": "tightly",
+              "text": "because it saves food for winter",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -1481,14 +1908,14 @@
           ],
           "wrong": [
             {
-              "text": "a big brown nut",
+              "text": "because it saves food for winter",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "carefully",
+              "text": "a nut",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -1526,10 +1953,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 16
     },
     {
-      "id": "st_year4_camping_013",
+      "id": "st_year4_camping_017",
       "level": "year4",
       "topic": "camping",
       "imageId": "img655",
@@ -1585,7 +2012,7 @@
               "reason": "question"
             },
             {
-              "text": "under a starry sky",
+              "text": "inside the warm tent",
               "reason": "question",
               "answers": "where"
             }
@@ -1650,10 +2077,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 17
     },
     {
-      "id": "st_year4_camping_007",
+      "id": "st_year4_camping_011",
       "level": "year4",
       "topic": "camping",
       "imageId": "img653",
@@ -1743,7 +2170,7 @@
           ],
           "wrong": [
             {
-              "text": "the environment",
+              "text": "the campsite",
               "reason": "question",
               "answers": "what"
             },
@@ -1774,7 +2201,7 @@
           ],
           "wrong": [
             {
-              "text": "the environment",
+              "text": "the campsite",
               "reason": "question",
               "answers": "what"
             },
@@ -1809,10 +2236,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 18
     },
     {
-      "id": "st_year4_camping_018",
+      "id": "st_year4_camping_022",
       "level": "year4",
       "topic": "camping",
       "imageId": "img656",
@@ -1872,9 +2299,9 @@
               "reason": "question"
             },
             {
-              "text": "near a campsite",
+              "text": "tightly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -1903,9 +2330,9 @@
               "answers": "what"
             },
             {
-              "text": "because it saves food for winter",
+              "text": "a big brown nut",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         },
@@ -1934,9 +2361,9 @@
               "answers": "what"
             },
             {
-              "text": "because it saves food for winter",
+              "text": "a big brown nut",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -1974,10 +2401,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 19
     },
     {
-      "id": "st_year4_camping_014",
+      "id": "st_year4_camping_018",
       "level": "year4",
       "topic": "camping",
       "imageId": "img655",
@@ -2040,7 +2467,7 @@
               "answers": "how"
             },
             {
-              "text": "sleepy",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -2066,14 +2493,14 @@
           ],
           "wrong": [
             {
-              "text": "cosy",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "our sleeping bags",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "cosy",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -2106,10 +2533,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 20
     },
     {
-      "id": "st_year4_camping_016",
+      "id": "st_year4_camping_020",
       "level": "year4",
       "topic": "camping",
       "imageId": "img655",
@@ -2177,14 +2604,14 @@
           ],
           "wrong": [
             {
-              "text": "sleepy",
+              "text": "peacefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "our sleeping bags",
+              "text": "at night",
               "reason": "question",
-              "answers": "what"
+              "answers": "when"
             }
           ]
         },
@@ -2208,9 +2635,9 @@
           ],
           "wrong": [
             {
-              "text": "peacefully",
+              "text": "inside the warm tent",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
               "text": "under a starry sky",
@@ -2239,8 +2666,9 @@
           ],
           "wrong": [
             {
-              "text": "beside a glowing lantern",
-              "reason": "question"
+              "text": "inside the warm tent",
+              "reason": "question",
+              "answers": "where"
             },
             {
               "text": "at night",
@@ -2295,14 +2723,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "peacefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "cosy",
+              "text": "our sleeping bags",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -2332,10 +2760,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 17
+      "order": 21
     },
     {
-      "id": "st_year4_camping_012",
+      "id": "st_year4_camping_016",
       "level": "year4",
       "topic": "camping",
       "imageId": "img654",
@@ -2469,14 +2897,14 @@
           ],
           "wrong": [
             {
-              "text": "because a good shelter keeps them dry",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because a good shelter keeps them dry",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2531,9 +2959,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "the orange tent",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "a camping tent",
@@ -2573,10 +3001,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 18
+      "order": 22
     },
     {
-      "id": "st_year4_camping_020",
+      "id": "st_year4_camping_024",
       "level": "year4",
       "topic": "camping",
       "imageId": "img656",
@@ -2671,9 +3099,9 @@
           ],
           "wrong": [
             {
-              "text": "a big brown nut",
+              "text": "because it saves food for winter",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a nut",
@@ -2707,9 +3135,9 @@
               "answers": "why"
             },
             {
-              "text": "near a campsite",
+              "text": "carefully",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -2733,14 +3161,14 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "a big brown nut",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "carefully",
+              "text": "fluffy",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -2781,10 +3209,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 19
+      "order": 23
     },
     {
-      "id": "st_year4_camping_022",
+      "id": "st_year4_camping_026",
       "level": "year4",
       "topic": "camping",
       "imageId": "img657",
@@ -2891,9 +3319,9 @@
           ],
           "wrong": [
             {
-              "text": "at night",
+              "text": "because the dark tent needs light",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "inside the tent",
@@ -2922,9 +3350,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because the dark tent needs light",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "inside the tent",
@@ -2984,9 +3412,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because the dark tent needs light",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "inside the tent",
@@ -3015,9 +3443,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "a small red torch",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "a glowing torch",
@@ -3057,10 +3485,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 20
+      "order": 24
     },
     {
-      "id": "st_year4_camping_008",
+      "id": "st_year4_camping_012",
       "level": "year4",
       "topic": "camping",
       "imageId": "img653",
@@ -3136,9 +3564,9 @@
           ],
           "wrong": [
             {
-              "text": "because litter harms the campsite",
+              "text": "a big black bag",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the environment",
@@ -3167,9 +3595,9 @@
           ],
           "wrong": [
             {
-              "text": "because litter harms the campsite",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "after themselves",
@@ -3197,9 +3625,9 @@
           ],
           "wrong": [
             {
-              "text": "because litter harms the campsite",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "after themselves",
@@ -3227,12 +3655,12 @@
           ],
           "wrong": [
             {
-              "text": "a big black bag",
+              "text": "because litter harms the campsite",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "the campsite",
+              "text": "the environment",
               "reason": "question",
               "answers": "what"
             }
@@ -3330,10 +3758,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 21
+      "order": 25
     },
     {
-      "id": "st_year4_camping_004",
+      "id": "st_year4_camping_008",
       "level": "year4",
       "topic": "camping",
       "imageId": "img652",
@@ -3409,14 +3837,14 @@
           ],
           "wrong": [
             {
-              "text": "because he loves camping outdoors",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "a big red backpack",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because he loves camping outdoors",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3440,13 +3868,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "because he loves camping outdoors",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "along a trail",
-              "reason": "question"
+              "text": "steadily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3470,9 +3899,9 @@
           ],
           "wrong": [
             {
-              "text": "because he loves camping outdoors",
+              "text": "during the camping trip",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "steadily",
@@ -3501,14 +3930,14 @@
           ],
           "wrong": [
             {
-              "text": "a big red backpack",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because he loves camping outdoors",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a big red backpack",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3537,8 +3966,9 @@
               "answers": "how"
             },
             {
-              "text": "along a trail",
-              "reason": "question"
+              "text": "steadily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3562,14 +3992,14 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "proudly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "good",
+              "text": "steadily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -3604,7 +4034,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 22
+      "order": 26
     }
   ]
 }

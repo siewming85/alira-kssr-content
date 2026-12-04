@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_hobbies.json",
   "tasks": [
     {
-      "id": "st_year4_hobbies_007",
+      "id": "st_year4_hobbies_010",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img717",
@@ -185,14 +185,14 @@
           ],
           "wrong": [
             {
-              "text": "because she works very hard",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "during training",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "with a focused expression",
+              "reason": "question",
+              "answers": "withwhat"
             }
           ]
         }
@@ -231,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_hobbies_001",
+      "id": "st_year4_hobbies_004",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img716",
@@ -279,9 +279,9 @@
           ],
           "wrong": [
             {
-              "text": "after school",
+              "text": "because the game is exciting",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "on the screen",
@@ -324,7 +324,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_hobbies_030",
+      "id": "st_year4_hobbies_033",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img723",
@@ -372,13 +372,13 @@
           ],
           "wrong": [
             {
-              "text": "because he loves the park",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "on its wheels",
               "reason": "question"
+            },
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -419,7 +419,7 @@
       "order": 3
     },
     {
-      "id": "st_year4_hobbies_006",
+      "id": "st_year4_hobbies_009",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img717",
@@ -467,14 +467,14 @@
           ],
           "wrong": [
             {
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because she works very hard",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "with a focused expression",
-              "reason": "question",
-              "answers": "withwhat"
             }
           ]
         }
@@ -513,7 +513,100 @@
       "order": 4
     },
     {
-      "id": "st_year4_hobbies_031",
+      "id": "st_year4_hobbies_003",
+      "level": "year4",
+      "topic": "hobbies",
+      "imageId": "img1086",
+      "image": "koleksigambar/basic_year4_hobbies_glitter.png",
+      "sourceSentenceId": "s004",
+      "original": "My sister likes to decorate her crafts with glitter.",
+      "translation": {
+        "ms": "Kakak saya suka menghias krafnya dengan serbuk kilat.",
+        "zh": "我姐姐喜欢用亮粉装饰她的手工作品。",
+        "iba": "Menyadi indu aku rinduka ngias kraf iya enggau serbuk bekilat."
+      },
+      "kernel": "My sister likes to decorate with glitter.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "My sister likes to decorate"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "with glitter."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "her crafts",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the paper plane",
+              "reason": "question"
+            },
+            {
+              "text": "because it spreads everywhere",
+              "reason": "question",
+              "answers": "why"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "my sister",
+        "determiner": "my",
+        "rest": "sister",
+        "headLemma": "sister",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": null
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.5,
+      "difficultyParts": {
+        "kernel": 1.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year4_hobbies_034",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img723",
@@ -561,9 +654,8 @@
           ],
           "wrong": [
             {
-              "text": "smoothly",
-              "reason": "question",
-              "answers": "how"
+              "text": "on its wheels",
+              "reason": "question"
             },
             {
               "text": "because he loves the park",
@@ -596,10 +688,10 @@
       "warnings": [
         "copula source: 'hobby' pinned as the complement"
       ],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year4_hobbies_002",
+      "id": "st_year4_hobbies_005",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img716",
@@ -647,14 +739,14 @@
           ],
           "wrong": [
             {
-              "text": "closely",
+              "text": "after school",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "because the game is exciting",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -682,10 +774,10 @@
       "warnings": [
         "copula source: 'hobby' pinned as the complement"
       ],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year4_hobbies_024",
+      "id": "st_year4_hobbies_027",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img721",
@@ -738,9 +830,9 @@
               "answers": "whereto"
             },
             {
-              "text": "happily",
+              "text": "along the sandy path",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         }
@@ -768,10 +860,10 @@
       "warnings": [
         "copula source: 'hobby' pinned as the complement"
       ],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year4_hobbies_019",
+      "id": "st_year4_hobbies_022",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img720",
@@ -854,10 +946,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year4_hobbies_016",
+      "id": "st_year4_hobbies_019",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img719",
@@ -905,14 +997,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "clever",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "because he wants to win",
+              "text": "young",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         }
@@ -945,10 +1037,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 9
+      "order": 10
     },
     {
-      "id": "st_year4_hobbies_032",
+      "id": "st_year4_hobbies_035",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img723",
@@ -996,14 +1088,14 @@
           ],
           "wrong": [
             {
-              "text": "favourite",
+              "text": "brave",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "a skateboard",
+              "text": "smoothly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -1036,10 +1128,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 10
+      "order": 11
     },
     {
-      "id": "st_year4_hobbies_014",
+      "id": "st_year4_hobbies_017",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img719",
@@ -1087,14 +1179,14 @@
           ],
           "wrong": [
             {
-              "text": "a black chess piece",
+              "text": "clever",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "after lunch",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -1127,10 +1219,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 11
+      "order": 12
     },
     {
-      "id": "st_year4_hobbies_008",
+      "id": "st_year4_hobbies_011",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img717",
@@ -1182,14 +1274,14 @@
           ],
           "wrong": [
             {
-              "text": "because she works very hard",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "during training",
+              "text": "with a focused expression",
               "reason": "question",
-              "answers": "when"
+              "answers": "withwhat"
             }
           ]
         },
@@ -1213,9 +1305,9 @@
           ],
           "wrong": [
             {
-              "text": "because she works very hard",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "with a focused expression",
@@ -1250,10 +1342,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 13
     },
     {
-      "id": "st_year4_hobbies_015",
+      "id": "st_year4_hobbies_018",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img719",
@@ -1310,9 +1402,8 @@
               "answers": "how"
             },
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the chessboard",
+              "reason": "question"
             }
           ]
         },
@@ -1341,9 +1432,9 @@
               "answers": "what"
             },
             {
-              "text": "a black chess piece",
+              "text": "because he wants to win",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -1380,10 +1471,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 14
     },
     {
-      "id": "st_year4_hobbies_028",
+      "id": "st_year4_hobbies_031",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img722",
@@ -1461,14 +1552,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "at sunset",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because they enjoy skating together",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1497,10 +1588,10 @@
       "warnings": [
         "copula source: 'fun' pinned as the complement"
       ],
-      "order": 14
+      "order": 15
     },
     {
-      "id": "st_year4_hobbies_012",
+      "id": "st_year4_hobbies_015",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img718",
@@ -1561,8 +1652,9 @@
               "answers": "when"
             },
             {
-              "text": "around the community rink",
-              "reason": "question"
+              "text": "on this chilly day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -1586,14 +1678,14 @@
           ],
           "wrong": [
             {
-              "text": "the smooth ice",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because she loves skating outdoors",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the smooth ice",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1622,10 +1714,10 @@
       "warnings": [
         "copula source: 'hobby' pinned as the complement"
       ],
-      "order": 15
+      "order": 16
     },
     {
-      "id": "st_year4_hobbies_026",
+      "id": "st_year4_hobbies_029",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img722",
@@ -1686,9 +1778,9 @@
               "answers": "where"
             },
             {
-              "text": "at sunset",
+              "text": "because they enjoy skating together",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -1712,14 +1804,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "cheerful",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "because they enjoy skating together",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1746,10 +1838,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 17
     },
     {
-      "id": "st_year4_hobbies_023",
+      "id": "st_year4_hobbies_026",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img721",
@@ -1807,12 +1899,12 @@
           ],
           "wrong": [
             {
-              "text": "a bike",
+              "text": "a red bicycle",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "a red bicycle",
+              "text": "a bike",
               "reason": "question",
               "answers": "what"
             }
@@ -1849,9 +1941,9 @@
               "answers": "how"
             },
             {
-              "text": "a bike",
+              "text": "quickly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -1885,10 +1977,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 18
     },
     {
-      "id": "st_year4_hobbies_003",
+      "id": "st_year4_hobbies_006",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img716",
@@ -1946,14 +2038,14 @@
           ],
           "wrong": [
             {
-              "text": "a colourful game",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the game is exciting",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a colourful game",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -2018,10 +2110,139 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 19
     },
     {
-      "id": "st_year4_hobbies_010",
+      "id": "st_year4_hobbies_001",
+      "level": "year4",
+      "topic": "hobbies",
+      "imageId": "img1086",
+      "image": "koleksigambar/basic_year4_hobbies_glitter.png",
+      "sourceSentenceId": "s001",
+      "original": "The child sprinkles gold glitter on the paper plane.",
+      "translation": {
+        "ms": "Kanak-kanak itu menabur serbuk kilat emas pada kapal terbang kertas.",
+        "zh": "孩子在纸飞机上撒金色的亮粉。",
+        "iba": "Anak mit nya nabur serbuk bekilat emas ba kapal terebai kertas."
+      },
+      "kernel": "The child sprinkles.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child sprinkles"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "gold glitter",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the paper plane",
+              "reason": "question"
+            },
+            {
+              "text": "because it spreads everywhere",
+              "reason": "question",
+              "answers": "why"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the paper plane",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "her crafts",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "because it spreads everywhere",
+              "reason": "question",
+              "answers": "why"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "glitter"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.5,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 20
+    },
+    {
+      "id": "st_year4_hobbies_013",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img718",
@@ -2079,14 +2300,14 @@
           ],
           "wrong": [
             {
-              "text": "because she loves skating outdoors",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the smooth ice",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because she loves skating outdoors",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2115,9 +2336,9 @@
               "answers": "how"
             },
             {
-              "text": "on this chilly day",
+              "text": "quickly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -2151,10 +2372,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year4_hobbies_018",
+      "id": "st_year4_hobbies_021",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img720",
@@ -2246,8 +2467,9 @@
               "answers": "where"
             },
             {
-              "text": "on the slide and swings after the game",
-              "reason": "question"
+              "text": "because the game is popular",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2276,7 +2498,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "loudly",
+              "text": "happily",
               "reason": "question",
               "answers": "how"
             }
@@ -2306,10 +2528,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year4_hobbies_011",
+      "id": "st_year4_hobbies_014",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img718",
@@ -2366,9 +2588,9 @@
               "answers": "when"
             },
             {
-              "text": "because she loves skating outdoors",
+              "text": "quickly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -2392,14 +2614,14 @@
           ],
           "wrong": [
             {
-              "text": "because she loves skating outdoors",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the smooth ice",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because she loves skating outdoors",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2436,10 +2658,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 23
     },
     {
-      "id": "st_year4_hobbies_020",
+      "id": "st_year4_hobbies_023",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img720",
@@ -2528,9 +2750,9 @@
               "answers": "how"
             },
             {
-              "text": "loudly",
+              "text": "because the game is popular",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -2566,10 +2788,10 @@
       "warnings": [
         "very long where slot: 'on the slide and swings after the game'"
       ],
-      "order": 22
+      "order": 24
     },
     {
-      "id": "st_year4_hobbies_005",
+      "id": "st_year4_hobbies_008",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img717",
@@ -2657,9 +2879,9 @@
               "answers": "what"
             },
             {
-              "text": "because she works very hard",
+              "text": "her karate skills",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2696,10 +2918,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 25
     },
     {
-      "id": "st_year4_hobbies_022",
+      "id": "st_year4_hobbies_025",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img721",
@@ -2868,10 +3090,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 26
     },
     {
-      "id": "st_year4_hobbies_025",
+      "id": "st_year4_hobbies_028",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img721",
@@ -2939,12 +3161,12 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "quickly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "steadily",
+              "text": "happily",
               "reason": "question",
               "answers": "how"
             }
@@ -2975,9 +3197,9 @@
               "answers": "how"
             },
             {
-              "text": "to the park",
+              "text": "steadily",
               "reason": "question",
-              "answers": "whereto"
+              "answers": "how"
             }
           ]
         },
@@ -3006,9 +3228,9 @@
               "answers": "how"
             },
             {
-              "text": "steadily",
+              "text": "along the path",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -3037,9 +3259,9 @@
               "answers": "how"
             },
             {
-              "text": "to the park",
+              "text": "steadily",
               "reason": "question",
-              "answers": "whereto"
+              "answers": "how"
             }
           ]
         },
@@ -3110,10 +3332,98 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 27
     },
     {
-      "id": "st_year4_hobbies_027",
+      "id": "st_year4_hobbies_002",
+      "level": "year4",
+      "topic": "hobbies",
+      "imageId": "img1086",
+      "image": "koleksigambar/basic_year4_hobbies_glitter.png",
+      "sourceSentenceId": "s003",
+      "original": "Glitter is like germs because it spreads everywhere.",
+      "translation": {
+        "ms": "Serbuk kilat sama seperti kuman kerana ia merebak ke mana-mana.",
+        "zh": "亮粉就像细菌一样，因为它会到处散开。",
+        "iba": "Serbuk bekilat baka kuman laban iya nyebar ngagai semua endur."
+      },
+      "kernel": "Glitter is like germs.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Glitter is like germs"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "why",
+          "shape": "clause",
+          "stage": 8,
+          "question": {
+            "en": "Why?",
+            "ms": "Mengapa?",
+            "zh": "为什么？",
+            "iba": "Nama kebuah?"
+          },
+          "options": [
+            {
+              "text": "because it spreads everywhere",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "her crafts",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "glitter",
+        "determiner": null,
+        "rest": "glitter",
+        "headLemma": "glitter",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "why"
+      ],
+      "stage": 8,
+      "difficulty": 8.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 4.6,
+        "shapes": 2.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "copula source: 'like' pinned as the complement"
+      ],
+      "order": 28
+    },
+    {
+      "id": "st_year4_hobbies_030",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img722",
@@ -3161,14 +3471,14 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "cheerful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -3201,10 +3511,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 29
     },
     {
-      "id": "st_year4_hobbies_009",
+      "id": "st_year4_hobbies_012",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img717",
@@ -3280,9 +3590,9 @@
           ],
           "wrong": [
             {
-              "text": "because she works very hard",
+              "text": "a black belt",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "her karate skills",
@@ -3311,9 +3621,9 @@
           ],
           "wrong": [
             {
-              "text": "because she works very hard",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "with a focused expression",
@@ -3342,9 +3652,9 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "because she works very hard",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "with a focused expression",
@@ -3373,9 +3683,9 @@
           ],
           "wrong": [
             {
-              "text": "a black belt",
+              "text": "because she works very hard",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a kick",
@@ -3404,9 +3714,9 @@
           ],
           "wrong": [
             {
-              "text": "because she works very hard",
+              "text": "during training",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "with a focused expression",
@@ -3435,9 +3745,9 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "a black belt",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "her karate skills",
@@ -3477,10 +3787,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 27
+      "order": 30
     },
     {
-      "id": "st_year4_hobbies_004",
+      "id": "st_year4_hobbies_007",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img716",
@@ -3556,9 +3866,9 @@
           ],
           "wrong": [
             {
-              "text": "because the game is exciting",
+              "text": "a black controller",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a colourful game",
@@ -3587,9 +3897,9 @@
           ],
           "wrong": [
             {
-              "text": "because the game is exciting",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "closely",
@@ -3685,8 +3995,9 @@
               "answers": "why"
             },
             {
-              "text": "on the screen",
-              "reason": "question"
+              "text": "closely",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3710,14 +4021,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "quietly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "a colourful game",
+              "text": "popular",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3752,10 +4063,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 28
+      "order": 31
     },
     {
-      "id": "st_year4_hobbies_013",
+      "id": "st_year4_hobbies_016",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img718",
@@ -3831,14 +4142,14 @@
           ],
           "wrong": [
             {
-              "text": "the smooth ice",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because she loves skating outdoors",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the smooth ice",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3862,13 +4173,14 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "in winter",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "around the community rink",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3892,9 +4204,9 @@
           ],
           "wrong": [
             {
-              "text": "because she loves skating outdoors",
+              "text": "quickly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "after school",
@@ -3929,14 +4241,14 @@
           ],
           "wrong": [
             {
-              "text": "the smooth ice",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because she loves skating outdoors",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the smooth ice",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3960,14 +4272,13 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "because she loves skating outdoors",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
+              "text": "around the community rink",
+              "reason": "question"
             }
           ]
         },
@@ -3991,14 +4302,14 @@
           ],
           "wrong": [
             {
-              "text": "the smooth ice",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
-              "text": "happily",
+              "text": "quickly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "favourite",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -4033,10 +4344,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 29
+      "order": 32
     },
     {
-      "id": "st_year4_hobbies_021",
+      "id": "st_year4_hobbies_024",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img720",
@@ -4138,14 +4449,14 @@
           ],
           "wrong": [
             {
-              "text": "because the game is popular",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "around the playground",
+              "text": "loudly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -4174,8 +4485,9 @@
               "answers": "how"
             },
             {
-              "text": "on the slide and swings after the game",
-              "reason": "question"
+              "text": "around the playground",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4225,9 +4537,9 @@
           ],
           "wrong": [
             {
-              "text": "at recess",
+              "text": "because the game is popular",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "on the slide and swings after the game",
@@ -4255,9 +4567,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "loudly",
@@ -4297,10 +4609,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 30
+      "order": 33
     },
     {
-      "id": "st_year4_hobbies_017",
+      "id": "st_year4_hobbies_020",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img719",
@@ -4376,9 +4688,9 @@
           ],
           "wrong": [
             {
-              "text": "because he wants to win",
+              "text": "a black chess piece",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a chess piece",
@@ -4407,9 +4719,9 @@
           ],
           "wrong": [
             {
-              "text": "because he wants to win",
+              "text": "after lunch",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "carefully",
@@ -4438,9 +4750,9 @@
           ],
           "wrong": [
             {
-              "text": "after lunch",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "on the chessboard",
@@ -4468,9 +4780,9 @@
           ],
           "wrong": [
             {
-              "text": "because he wants to win",
+              "text": "a black chess piece",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a chess piece",
@@ -4499,9 +4811,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "after lunch",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "carefully",
@@ -4530,14 +4842,14 @@
           ],
           "wrong": [
             {
-              "text": "clever",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "a chess piece",
+              "text": "carefully",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -4572,10 +4884,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 31
+      "order": 34
     },
     {
-      "id": "st_year4_hobbies_033",
+      "id": "st_year4_hobbies_036",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img723",
@@ -4712,9 +5024,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because he loves the park",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "on its wheels",
@@ -4773,9 +5085,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "smoothly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "on its wheels",
@@ -4803,9 +5115,9 @@
           ],
           "wrong": [
             {
-              "text": "smoothly",
+              "text": "a long black skateboard",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "a skateboard",
@@ -4845,10 +5157,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 32
+      "order": 35
     },
     {
-      "id": "st_year4_hobbies_029",
+      "id": "st_year4_hobbies_032",
       "level": "year4",
       "topic": "hobbies",
       "imageId": "img722",
@@ -4950,9 +5262,9 @@
           ],
           "wrong": [
             {
-              "text": "because they enjoy skating together",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "along the park path",
@@ -5069,14 +5381,14 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "cheerful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -5112,7 +5424,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 33
+      "order": 36
     }
   ]
 }

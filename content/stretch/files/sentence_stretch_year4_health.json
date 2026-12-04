@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_health.json",
   "tasks": [
     {
-      "id": "st_year4_health_039",
+      "id": "st_year4_health_052",
       "level": "year4",
       "topic": "health",
       "imageId": "img705",
@@ -190,9 +190,9 @@
               "answers": "why"
             },
             {
-              "text": "at the beach",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "where"
+              "answers": "when"
             }
           ]
         }
@@ -233,7 +233,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_health_036",
+      "id": "st_year4_health_049",
       "level": "year4",
       "topic": "health",
       "imageId": "img704",
@@ -281,14 +281,14 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "at the beach",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             },
             {
-              "text": "proudly",
+              "text": "because her shoulder feels sore",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -327,7 +327,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_health_047",
+      "id": "st_year4_health_060",
       "level": "year4",
       "topic": "health",
       "imageId": "img707",
@@ -375,14 +375,12 @@
           ],
           "wrong": [
             {
-              "text": "during the lesson",
-              "reason": "question",
-              "answers": "when"
+              "text": "from the toothache",
+              "reason": "question"
             },
             {
-              "text": "gently",
-              "reason": "question",
-              "answers": "how"
+              "text": "against a swollen cheek",
+              "reason": "question"
             }
           ]
         }
@@ -421,7 +419,7 @@
       "order": 3
     },
     {
-      "id": "st_year4_health_033",
+      "id": "st_year4_health_046",
       "level": "year4",
       "topic": "health",
       "imageId": "img704",
@@ -474,9 +472,9 @@
               "answers": "how"
             },
             {
-              "text": "because her shoulder feels sore",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -515,7 +513,89 @@
       "order": 4
     },
     {
-      "id": "st_year4_health_013",
+      "id": "st_year4_health_001",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1080",
+      "image": "koleksigambar/basic_year4_health_brain.png",
+      "sourceSentenceId": "s002",
+      "original": "We use our brain to think and remember.",
+      "translation": {
+        "ms": "Kita menggunakan otak untuk berfikir dan mengingat.",
+        "zh": "我们用大脑思考和记忆。",
+        "iba": "Kitai ngena utak kitai ngambi ka berunding enggau ingat."
+      },
+      "kernel": "We use to think and remember.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We use"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "to think and remember."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "our brain",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "brain"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year4_health_026",
       "level": "year4",
       "topic": "health",
       "imageId": "img699",
@@ -563,13 +643,14 @@
           ],
           "wrong": [
             {
-              "text": "because tiny germs cause illness",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "on the unwashed hands",
-              "reason": "question"
+              "text": "before every meal",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -607,10 +688,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'wash' as a noun"
       ],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year4_health_007",
+      "id": "st_year4_health_020",
       "level": "year4",
       "topic": "health",
       "imageId": "img697",
@@ -658,13 +739,14 @@
           ],
           "wrong": [
             {
-              "text": "over one ear",
-              "reason": "question"
+              "text": "during playtime",
+              "reason": "question",
+              "answers": "when"
             },
             {
-              "text": "because it hurts badly",
+              "text": "gently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -700,10 +782,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year4_health_030",
+      "id": "st_year4_health_043",
       "level": "year4",
       "topic": "health",
       "imageId": "img703",
@@ -755,7 +837,7 @@
               "reason": "question"
             },
             {
-              "text": "carefully",
+              "text": "quickly",
               "reason": "question",
               "answers": "how"
             }
@@ -793,10 +875,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year4_health_043",
+      "id": "st_year4_health_007",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1082",
+      "image": "koleksigambar/basic_year4_health_cough.png",
+      "sourceSentenceId": "s004",
+      "original": "You should drink warm water when you have a cough.",
+      "translation": {
+        "ms": "Kamu patut minum air suam apabila kamu batuk.",
+        "zh": "咳嗽的时候，你应该喝温水。",
+        "iba": "Nuan patut ngirup ai suam lebuh nuan batuk."
+      },
+      "kernel": "You should drink when you have a cough.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "You should drink"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "when you have a cough."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "warm water",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "you",
+        "determiner": null,
+        "rest": "you",
+        "headLemma": "you",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "water"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.7,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 9
+    },
+    {
+      "id": "st_year4_health_056",
       "level": "year4",
       "topic": "health",
       "imageId": "img706",
@@ -844,14 +1008,14 @@
           ],
           "wrong": [
             {
-              "text": "gently",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because her child feels sick",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -887,10 +1051,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year4_health_050",
+      "id": "st_year4_health_006",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1082",
+      "image": "koleksigambar/basic_year4_health_cough.png",
+      "sourceSentenceId": "s003",
+      "original": "I have a bad cough and a sore throat.",
+      "translation": {
+        "ms": "Saya mengalami batuk teruk dan sakit tekak.",
+        "zh": "我咳得很厉害，喉咙也痛。",
+        "iba": "Aku bisi batuk ti teruk enggau sakit rekung."
+      },
+      "kernel": "I have.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a bad cough and a sore throat",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "cough"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year4_health_063",
       "level": "year4",
       "topic": "health",
       "imageId": "img708",
@@ -938,13 +1184,13 @@
           ],
           "wrong": [
             {
+              "text": "at a sink",
+              "reason": "question"
+            },
+            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "at a sink",
-              "reason": "question"
             }
           ]
         }
@@ -980,10 +1226,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year4_health_001",
+      "id": "st_year4_health_014",
       "level": "year4",
       "topic": "health",
       "imageId": "img696",
@@ -1031,12 +1277,12 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "carefully",
               "reason": "question",
               "answers": "how"
             },
             {
-              "text": "carefully",
+              "text": "happily",
               "reason": "question",
               "answers": "how"
             }
@@ -1074,10 +1320,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 13
     },
     {
-      "id": "st_year4_health_042",
+      "id": "st_year4_health_055",
       "level": "year4",
       "topic": "health",
       "imageId": "img706",
@@ -1165,10 +1411,10 @@
       "warnings": [
         "very long what slot: 'a spoonful of medicine held by a parent'"
       ],
-      "order": 11
+      "order": 14
     },
     {
-      "id": "st_year4_health_035",
+      "id": "st_year4_health_048",
       "level": "year4",
       "topic": "health",
       "imageId": "img704",
@@ -1218,14 +1464,14 @@
           ],
           "wrong": [
             {
-              "text": "because her shoulder feels sore",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "at the beach",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "where"
+              "answers": "when"
             }
           ]
         }
@@ -1251,10 +1497,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 15
     },
     {
-      "id": "st_year4_health_051",
+      "id": "st_year4_health_064",
       "level": "year4",
       "topic": "health",
       "imageId": "img708",
@@ -1302,14 +1548,13 @@
           ],
           "wrong": [
             {
-              "text": "because clean hands stop germs",
-              "reason": "question",
-              "answers": "why"
+              "text": "at a sink",
+              "reason": "question"
             },
             {
-              "text": "before lunch",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -1337,10 +1582,10 @@
       "warnings": [
         "copula source: 'habit' pinned as the complement"
       ],
-      "order": 13
+      "order": 16
     },
     {
-      "id": "st_year4_health_019",
+      "id": "st_year4_health_032",
       "level": "year4",
       "topic": "health",
       "imageId": "img700",
@@ -1388,14 +1633,14 @@
           ],
           "wrong": [
             {
-              "text": "during the maths lesson",
+              "text": "during math class",
               "reason": "question",
               "answers": "when"
             },
             {
-              "text": "tightly",
+              "text": "during the maths lesson",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -1421,10 +1666,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 14
+      "order": 17
     },
     {
-      "id": "st_year4_health_002",
+      "id": "st_year4_health_015",
       "level": "year4",
       "topic": "health",
       "imageId": "img696",
@@ -1472,14 +1717,14 @@
           ],
           "wrong": [
             {
-              "text": "a white sling",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because her broken arm needs rest",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a white sling",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1512,10 +1757,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 15
+      "order": 18
     },
     {
-      "id": "st_year4_health_031",
+      "id": "st_year4_health_044",
       "level": "year4",
       "topic": "health",
       "imageId": "img703",
@@ -1602,10 +1847,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 16
+      "order": 19
     },
     {
-      "id": "st_year4_health_024",
+      "id": "st_year4_health_037",
       "level": "year4",
       "topic": "health",
       "imageId": "img701",
@@ -1653,12 +1898,12 @@
           ],
           "wrong": [
             {
-              "text": "a yellow spoon",
+              "text": "the label",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "the label",
+              "text": "a yellow spoon",
               "reason": "question",
               "answers": "what"
             }
@@ -1693,10 +1938,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 17
+      "order": 20
     },
     {
-      "id": "st_year4_health_026",
+      "id": "st_year4_health_039",
       "level": "year4",
       "topic": "health",
       "imageId": "img702",
@@ -1744,9 +1989,9 @@
           ],
           "wrong": [
             {
-              "text": "during science class",
+              "text": "a white microscope",
               "reason": "question",
-              "answers": "when"
+              "answers": "what"
             },
             {
               "text": "curious",
@@ -1784,10 +2029,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 18
+      "order": 21
     },
     {
-      "id": "st_year4_health_040",
+      "id": "st_year4_health_053",
       "level": "year4",
       "topic": "health",
       "imageId": "img705",
@@ -1879,9 +2124,9 @@
               "answers": "why"
             },
             {
-              "text": "at the beach",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "where"
+              "answers": "when"
             }
           ]
         }
@@ -1918,10 +2163,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 22
     },
     {
-      "id": "st_year4_health_027",
+      "id": "st_year4_health_040",
       "level": "year4",
       "topic": "health",
       "imageId": "img702",
@@ -1977,13 +2222,13 @@
           ],
           "wrong": [
             {
-              "text": "through a microscope on the science table",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "because tiny things look bigger",
-              "reason": "question",
-              "answers": "why"
+              "text": "through a microscope on the science table",
+              "reason": "question"
             }
           ]
         },
@@ -2007,13 +2252,13 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "through a microscope on the science table",
               "reason": "question"
+            },
+            {
+              "text": "because tiny things look bigger",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2049,10 +2294,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 23
     },
     {
-      "id": "st_year4_health_014",
+      "id": "st_year4_health_027",
       "level": "year4",
       "topic": "health",
       "imageId": "img699",
@@ -2108,7 +2353,7 @@
           ],
           "wrong": [
             {
-              "text": "their hands",
+              "text": "the germs",
               "reason": "question",
               "answers": "what"
             },
@@ -2139,13 +2384,14 @@
           ],
           "wrong": [
             {
-              "text": "on the unwashed hands",
-              "reason": "question"
-            },
-            {
               "text": "before every meal",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because tiny germs cause illness",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2184,10 +2430,218 @@
       "warnings": [
         "gerund subject parsed as an adjective: 'Washing' - not offered as a chip"
       ],
-      "order": 21
+      "order": 24
     },
     {
-      "id": "st_year4_health_003",
+      "id": "st_year4_health_008",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1083",
+      "image": "koleksigambar/basic_year4_health_sore_throat.png",
+      "sourceSentenceId": "s002",
+      "original": "A soft scarf keeps the neck warm.",
+      "translation": {
+        "ms": "Skarf yang lembut memastikan leher kekal hangat.",
+        "zh": "柔软的围巾让脖子保持温暖。",
+        "iba": "Skarf ti lembut ngasuh rekung angat."
+      },
+      "kernel": "A scarf keeps warm.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "scarf keeps"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "warm."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "soft",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the neck",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "neck"
+      },
+      "skills": [
+        "what",
+        "whatkind"
+      ],
+      "stage": 7,
+      "difficulty": 4.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 1.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 25
+    },
+    {
+      "id": "st_year4_health_009",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1083",
+      "image": "koleksigambar/basic_year4_health_sore_throat.png",
+      "sourceSentenceId": "s004",
+      "original": "Sipping warm water can help a sore throat.",
+      "translation": {
+        "ms": "Menghirup air suam boleh membantu melegakan sakit tekak.",
+        "zh": "小口喝温水可以缓解喉咙痛。",
+        "iba": "Nyirup ai suam ulih nulung sakit rekung."
+      },
+      "kernel": "Sipping water can help.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Sipping"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "water can help"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "warm",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a sore throat",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "throat"
+      },
+      "skills": [
+        "what",
+        "whatkind"
+      ],
+      "stage": 7,
+      "difficulty": 4.5,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 1.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "gerund subject parsed as an adjective: 'Sipping' - not offered as a chip"
+      ],
+      "order": 26
+    },
+    {
+      "id": "st_year4_health_016",
       "level": "year4",
       "topic": "health",
       "imageId": "img696",
@@ -2243,7 +2697,7 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "carefully",
               "reason": "question",
               "answers": "how"
             },
@@ -2311,10 +2765,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 27
     },
     {
-      "id": "st_year4_health_022",
+      "id": "st_year4_health_035",
       "level": "year4",
       "topic": "health",
       "imageId": "img701",
@@ -2375,7 +2829,7 @@
               "answers": "withwhat"
             },
             {
-              "text": "quickly",
+              "text": "slowly",
               "reason": "question",
               "answers": "how"
             }
@@ -2401,14 +2855,14 @@
           ],
           "wrong": [
             {
-              "text": "because the medicine needs the right amount",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
-              "text": "quickly",
+              "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "with a glass of water",
+              "reason": "question",
+              "answers": "withwhat"
             }
           ]
         }
@@ -2444,10 +2898,258 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 28
     },
     {
-      "id": "st_year4_health_023",
+      "id": "st_year4_health_012",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1084",
+      "image": "koleksigambar/basic_year4_health_stomach_ache.png",
+      "sourceSentenceId": "s003",
+      "original": "The sick child rests on the sofa.",
+      "translation": {
+        "ms": "Kanak-kanak yang sakit itu berehat di atas sofa.",
+        "zh": "生病的孩子在沙发上休息。",
+        "iba": "Anak mit ti sakit nya rehat ba sofa."
+      },
+      "kernel": "The child rests.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "child rests"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "sick",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sofa",
+              "reason": "question"
+            },
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the sofa",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "sick",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "a sore tummy",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 29
+    },
+    {
+      "id": "st_year4_health_003",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1081",
+      "image": "koleksigambar/basic_year4_health_burn.png",
+      "sourceSentenceId": "s002",
+      "original": "Cool running water helps a burn feel better.",
+      "translation": {
+        "ms": "Air sejuk yang mengalir membantu melegakan luka terbakar.",
+        "zh": "流动的凉水能让烧伤感觉好一些。",
+        "iba": "Ai chelap ti ngalir nulung luka angus asai manah agi."
+      },
+      "kernel": "Cool water helps feel better.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Cool"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "water helps"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "feel better."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "clause",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "running",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            },
+            {
+              "text": "on the back of the hand",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a burn",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the back of the hand",
+              "reason": "question"
+            },
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "burn"
+      },
+      "skills": [
+        "what",
+        "whatkind"
+      ],
+      "stage": 7,
+      "difficulty": 6.4,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 1.5,
+        "shapes": 3.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "participial describer 'running' - check it is not half of a compound noun (running water)"
+      ],
+      "order": 30
+    },
+    {
+      "id": "st_year4_health_036",
       "level": "year4",
       "topic": "health",
       "imageId": "img701",
@@ -2512,9 +3214,9 @@
               "answers": "how"
             },
             {
-              "text": "quickly",
+              "text": "with a glass of water",
               "reason": "question",
-              "answers": "how"
+              "answers": "withwhat"
             }
           ]
         },
@@ -2543,9 +3245,9 @@
               "answers": "how"
             },
             {
-              "text": "with a glass of water",
+              "text": "quickly",
               "reason": "question",
-              "answers": "withwhat"
+              "answers": "how"
             }
           ]
         },
@@ -2574,9 +3276,9 @@
               "answers": "what"
             },
             {
-              "text": "the label",
+              "text": "because the medicine needs the right amount",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -2607,10 +3309,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 31
     },
     {
-      "id": "st_year4_health_012",
+      "id": "st_year4_health_025",
       "level": "year4",
       "topic": "health",
       "imageId": "img699",
@@ -2697,7 +3399,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "both dirty hands",
+              "text": "their hands",
               "reason": "question",
               "answers": "what"
             }
@@ -2726,10 +3428,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 32
     },
     {
-      "id": "st_year4_health_005",
+      "id": "st_year4_health_018",
       "level": "year4",
       "topic": "health",
       "imageId": "img697",
@@ -2815,9 +3517,9 @@
               "answers": "what"
             },
             {
-              "text": "her sore ear",
+              "text": "gently",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -2854,10 +3556,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 33
     },
     {
-      "id": "st_year4_health_006",
+      "id": "st_year4_health_019",
       "level": "year4",
       "topic": "health",
       "imageId": "img697",
@@ -2983,10 +3685,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 34
     },
     {
-      "id": "st_year4_health_034",
+      "id": "st_year4_health_047",
       "level": "year4",
       "topic": "health",
       "imageId": "img704",
@@ -3043,9 +3745,9 @@
               "answers": "where"
             },
             {
-              "text": "on a sunny day",
+              "text": "because her shoulder feels sore",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -3113,10 +3815,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 35
     },
     {
-      "id": "st_year4_health_045",
+      "id": "st_year4_health_058",
       "level": "year4",
       "topic": "health",
       "imageId": "img707",
@@ -3203,7 +3905,7 @@
               "answers": "what"
             },
             {
-              "text": "a pained expression",
+              "text": "her swollen cheek",
               "reason": "question",
               "answers": "what"
             }
@@ -3242,10 +3944,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 36
     },
     {
-      "id": "st_year4_health_009",
+      "id": "st_year4_health_022",
       "level": "year4",
       "topic": "health",
       "imageId": "img698",
@@ -3332,9 +4034,9 @@
               "answers": "what"
             },
             {
-              "text": "a small thermometer",
+              "text": "young",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3371,10 +4073,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 37
     },
     {
-      "id": "st_year4_health_017",
+      "id": "st_year4_health_030",
       "level": "year4",
       "topic": "health",
       "imageId": "img700",
@@ -3431,9 +4133,9 @@
               "answers": "when"
             },
             {
-              "text": "tightly",
+              "text": "during the maths lesson",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -3501,10 +4203,138 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 38
     },
     {
-      "id": "st_year4_health_052",
+      "id": "st_year4_health_004",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1081",
+      "image": "koleksigambar/basic_year4_health_burn.png",
+      "sourceSentenceId": "s003",
+      "original": "The parent comforts the child at the kitchen sink.",
+      "translation": {
+        "ms": "Ibu bapa itu memujuk kanak-kanak itu di sinki dapur.",
+        "zh": "家长在厨房水槽边安慰孩子。",
+        "iba": "Apai indai nya ngelantangka ati anak mit nya ba sinki dapur."
+      },
+      "kernel": "The parent comforts.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The parent comforts"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whom",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "Whom?",
+            "ms": "Siapa?",
+            "zh": "谁？",
+            "iba": "Sapa?"
+          },
+          "options": [
+            {
+              "text": "the child",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            },
+            {
+              "text": "on the back of the hand",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the kitchen sink",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the child",
+              "reason": "question",
+              "answers": "whom"
+            },
+            {
+              "text": "a small burn",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the parent",
+        "determiner": "the",
+        "rest": "parent",
+        "headLemma": "parent",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "child"
+      },
+      "skills": [
+        "whom",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.6,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.2,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 39
+    },
+    {
+      "id": "st_year4_health_065",
       "level": "year4",
       "topic": "health",
       "imageId": "img708",
@@ -3561,8 +4391,9 @@
               "answers": "when"
             },
             {
-              "text": "with soap and water",
-              "reason": "question"
+              "text": "because clean hands stop germs",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3630,10 +4461,127 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 40
     },
     {
-      "id": "st_year4_health_015",
+      "id": "st_year4_health_013",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1084",
+      "image": "koleksigambar/basic_year4_health_stomach_ache.png",
+      "sourceSentenceId": "s004",
+      "original": "Mother gives me plain porridge when I have a stomach ache.",
+      "translation": {
+        "ms": "Ibu memberi saya bubur kosong apabila saya sakit perut.",
+        "zh": "我肚子痛的时候，妈妈给我吃白粥。",
+        "iba": "Indai meri aku bubur puang lebuh aku sakit perut."
+      },
+      "kernel": "Mother gives when I have a stomach ache.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mother gives"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "when I have a stomach ache."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "towhom",
+          "shape": "word",
+          "stage": 6,
+          "question": {
+            "en": "To whom?",
+            "ms": "Kepada siapa?",
+            "zh": "给谁？",
+            "iba": "Ngagai sapa?"
+          },
+          "options": [
+            {
+              "text": "me",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "plain porridge",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sofa",
+              "reason": "question"
+            },
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "mother",
+        "determiner": null,
+        "rest": "mother",
+        "headLemma": "mother",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "porridge"
+      },
+      "skills": [
+        "what",
+        "towhom"
+      ],
+      "stage": 7,
+      "difficulty": 7.7,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 4.2,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 41
+    },
+    {
+      "id": "st_year4_health_028",
       "level": "year4",
       "topic": "health",
       "imageId": "img699",
@@ -3685,13 +4633,14 @@
           ],
           "wrong": [
             {
+              "text": "because tiny germs cause illness",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "before every meal",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "on the unwashed hands",
-              "reason": "question"
             }
           ]
         },
@@ -3759,10 +4708,267 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 42
     },
     {
-      "id": "st_year4_health_038",
+      "id": "st_year4_health_002",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1081",
+      "image": "koleksigambar/basic_year4_health_burn.png",
+      "sourceSentenceId": "s001",
+      "original": "The child has a small burn on the back of the hand.",
+      "translation": {
+        "ms": "Kanak-kanak itu mempunyai luka terbakar yang kecil di belakang tangannya.",
+        "zh": "孩子的手背上有一处小烧伤。",
+        "iba": "Anak mit nya bisi luka angus ti mit ba belakang jari iya."
+      },
+      "kernel": "The child has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a small burn",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the back of the hand",
+              "reason": "question"
+            },
+            {
+              "text": "at the kitchen sink",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the back of the hand",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a small burn",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a burn",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "burn"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 8.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 2.7
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 43
+    },
+    {
+      "id": "st_year4_health_010",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1084",
+      "image": "koleksigambar/basic_year4_health_stomach_ache.png",
+      "sourceSentenceId": "s001",
+      "original": "The child holds a sore tummy with both hands.",
+      "translation": {
+        "ms": "Kanak-kanak itu memegang perutnya yang sakit dengan kedua-dua belah tangan.",
+        "zh": "孩子用双手捂着疼痛的肚子。",
+        "iba": "Anak mit nya megai perut ti pedis enggau dua iti jari."
+      },
+      "kernel": "The child holds.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child holds"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a sore tummy",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
+            },
+            {
+              "text": "on the sofa",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "withwhat",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "With what?",
+            "ms": "Dengan apa?",
+            "zh": "用什么？",
+            "iba": "Ngena nama?"
+          },
+          "options": [
+            {
+              "text": "with both hands",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a sore tummy",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a stomach",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "tummy"
+      },
+      "skills": [
+        "what",
+        "withwhat"
+      ],
+      "stage": 7,
+      "difficulty": 8.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 4.0,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 44
+    },
+    {
+      "id": "st_year4_health_051",
       "level": "year4",
       "topic": "health",
       "imageId": "img705",
@@ -3827,9 +5033,9 @@
               "answers": "where"
             },
             {
-              "text": "on a sunny day",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -3858,9 +5064,9 @@
               "answers": "where"
             },
             {
-              "text": "because strong sunlight burns the skin",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -3889,9 +5095,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "because strong sunlight burns the skin",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -3922,10 +5128,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 45
     },
     {
-      "id": "st_year4_health_046",
+      "id": "st_year4_health_059",
       "level": "year4",
       "topic": "health",
       "imageId": "img707",
@@ -3981,8 +5187,9 @@
               "reason": "question"
             },
             {
-              "text": "against a swollen cheek",
-              "reason": "question"
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -4050,10 +5257,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 46
     },
     {
-      "id": "st_year4_health_021",
+      "id": "st_year4_health_034",
       "level": "year4",
       "topic": "health",
       "imageId": "img701",
@@ -4147,7 +5354,7 @@
               "answers": "what"
             },
             {
-              "text": "the correct dose",
+              "text": "a yellow spoon",
               "reason": "question",
               "answers": "what"
             }
@@ -4186,10 +5393,143 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 47
     },
     {
-      "id": "st_year4_health_029",
+      "id": "st_year4_health_011",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1084",
+      "image": "koleksigambar/basic_year4_health_stomach_ache.png",
+      "sourceSentenceId": "s002",
+      "original": "I have a stomach ache after eating too much.",
+      "translation": {
+        "ms": "Saya sakit perut selepas makan terlalu banyak.",
+        "zh": "我吃太多后肚子痛。",
+        "iba": "Aku sakit perut udah makai mayuh bendar."
+      },
+      "kernel": "I have ache.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "ache"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a stomach",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sofa",
+              "reason": "question"
+            },
+            {
+              "text": "with both hands",
+              "reason": "question",
+              "answers": "withwhat"
+            }
+          ]
+        },
+        {
+          "kind": "when",
+          "shape": "clause",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "after eating too much",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a stomach",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a sore tummy",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "stomach"
+      },
+      "skills": [
+        "what",
+        "when"
+      ],
+      "stage": 7,
+      "difficulty": 8.9,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.5,
+        "shapes": 3.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 48
+    },
+    {
+      "id": "st_year4_health_042",
       "level": "year4",
       "topic": "health",
       "imageId": "img703",
@@ -4272,12 +5612,12 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "a wound",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "gentle",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -4316,10 +5656,109 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 37
+      "order": 49
     },
     {
-      "id": "st_year4_health_010",
+      "id": "st_year4_health_005",
+      "level": "year4",
+      "topic": "health",
+      "imageId": "img1082",
+      "image": "koleksigambar/basic_year4_health_cough.png",
+      "sourceSentenceId": "s002",
+      "original": "Coughing into your elbow stops germs from spreading.",
+      "translation": {
+        "ms": "Batuk ke dalam siku menghalang kuman daripada merebak.",
+        "zh": "对着手肘咳嗽可以阻止细菌传播。",
+        "iba": "Batuk ngagai siku nagang kuman ari nyebar."
+      },
+      "kernel": "Coughing into your elbow stops.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Coughing into your elbow stops"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "clause",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "germs",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        },
+        {
+          "kind": "fromwhere",
+          "shape": "clause",
+          "stage": 6,
+          "question": {
+            "en": "From where?",
+            "ms": "Dari mana?",
+            "zh": "从哪里？",
+            "iba": "Ari dini?"
+          },
+          "options": [
+            {
+              "text": "from spreading",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "germ"
+      },
+      "skills": [
+        "what",
+        "fromwhere"
+      ],
+      "stage": 7,
+      "difficulty": 10.4,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 4.5,
+        "shapes": 4.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 50
+    },
+    {
+      "id": "st_year4_health_023",
       "level": "year4",
       "topic": "health",
       "imageId": "img698",
@@ -4377,14 +5816,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "a cool compress",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "tired",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         },
@@ -4449,10 +5888,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 51
     },
     {
-      "id": "st_year4_health_049",
+      "id": "st_year4_health_062",
       "level": "year4",
       "topic": "health",
       "imageId": "img708",
@@ -4508,13 +5947,13 @@
           ],
           "wrong": [
             {
-              "text": "at a sink",
+              "text": "with soap and water",
               "reason": "question"
             },
             {
-              "text": "because clean hands stop germs",
+              "text": "before lunch",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -4538,14 +5977,14 @@
           ],
           "wrong": [
             {
-              "text": "their hands",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because clean hands stop germs",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "their hands",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4569,14 +6008,14 @@
           ],
           "wrong": [
             {
-              "text": "because clean hands stop germs",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "before every meal",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "young",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -4614,10 +6053,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 52
     },
     {
-      "id": "st_year4_health_032",
+      "id": "st_year4_health_045",
       "level": "year4",
       "topic": "health",
       "imageId": "img703",
@@ -4848,10 +6287,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 40
+      "order": 53
     },
     {
-      "id": "st_year4_health_018",
+      "id": "st_year4_health_031",
       "level": "year4",
       "topic": "health",
       "imageId": "img700",
@@ -4908,9 +6347,9 @@
               "answers": "why"
             },
             {
-              "text": "during the maths lesson",
+              "text": "tightly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -4939,9 +6378,9 @@
               "answers": "what"
             },
             {
-              "text": "a headache",
+              "text": "uncomfortable",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -4978,10 +6417,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 54
     },
     {
-      "id": "st_year4_health_016",
+      "id": "st_year4_health_029",
       "level": "year4",
       "topic": "health",
       "imageId": "img699",
@@ -5045,12 +6484,12 @@
           ],
           "wrong": [
             {
-              "text": "because tiny germs cause illness",
+              "text": "both dirty hands",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "the germs",
+              "text": "their hands",
               "reason": "question",
               "answers": "what"
             }
@@ -5081,7 +6520,7 @@
               "answers": "what"
             },
             {
-              "text": "their hands",
+              "text": "the germs",
               "reason": "question",
               "answers": "what"
             }
@@ -5107,9 +6546,9 @@
           ],
           "wrong": [
             {
-              "text": "before every meal",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "on the unwashed hands",
@@ -5142,9 +6581,9 @@
               "answers": "what"
             },
             {
-              "text": "the germs",
+              "text": "small",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -5185,10 +6624,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 42
+      "order": 55
     },
     {
-      "id": "st_year4_health_044",
+      "id": "st_year4_health_057",
       "level": "year4",
       "topic": "health",
       "imageId": "img706",
@@ -5260,14 +6699,14 @@
           ],
           "wrong": [
             {
-              "text": "because her child feels sick",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "a spoonful of medicine",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because her child feels sick",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5353,14 +6792,14 @@
           ],
           "wrong": [
             {
-              "text": "because her child feels sick",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "gently",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because her child feels sick",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5426,10 +6865,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 43
+      "order": 56
     },
     {
-      "id": "st_year4_health_025",
+      "id": "st_year4_health_038",
       "level": "year4",
       "topic": "health",
       "imageId": "img701",
@@ -5506,7 +6945,7 @@
               "answers": "why"
             },
             {
-              "text": "the correct dose",
+              "text": "the label",
               "reason": "question",
               "answers": "what"
             }
@@ -5532,12 +6971,12 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because the medicine needs the right amount",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "carefully",
+              "text": "quickly",
               "reason": "question",
               "answers": "how"
             }
@@ -5563,12 +7002,12 @@
           ],
           "wrong": [
             {
-              "text": "a yellow spoon",
+              "text": "because the medicine needs the right amount",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "the doctor's instructions",
+              "text": "the label",
               "reason": "question",
               "answers": "what"
             }
@@ -5625,14 +7064,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "a yellow spoon",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "obedient",
+              "text": "the doctor's instructions",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -5667,10 +7106,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 44
+      "order": 57
     },
     {
-      "id": "st_year4_health_011",
+      "id": "st_year4_health_024",
       "level": "year4",
       "topic": "health",
       "imageId": "img698",
@@ -5746,9 +7185,9 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because a high fever makes her weak",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "under a warm blanket",
@@ -5776,12 +7215,12 @@
           ],
           "wrong": [
             {
-              "text": "because a high fever makes her weak",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "on her forehead",
+              "text": "under a warm blanket",
               "reason": "question"
             }
           ]
@@ -5806,9 +7245,9 @@
           ],
           "wrong": [
             {
-              "text": "because a high fever makes her weak",
+              "text": "a small thermometer",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a cool compress",
@@ -5842,7 +7281,7 @@
               "answers": "why"
             },
             {
-              "text": "on her forehead",
+              "text": "under a warm blanket",
               "reason": "question"
             }
           ]
@@ -5867,9 +7306,9 @@
           ],
           "wrong": [
             {
-              "text": "a small thermometer",
+              "text": "because a high fever makes her weak",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a cool compress",
@@ -5898,9 +7337,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "a small thermometer",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
               "text": "a cool compress",
@@ -5940,10 +7379,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 45
+      "order": 58
     },
     {
-      "id": "st_year4_health_048",
+      "id": "st_year4_health_061",
       "level": "year4",
       "topic": "health",
       "imageId": "img707",
@@ -6024,7 +7463,7 @@
               "answers": "what"
             },
             {
-              "text": "a pained expression",
+              "text": "a hand",
               "reason": "question",
               "answers": "what"
             }
@@ -6050,9 +7489,9 @@
           ],
           "wrong": [
             {
-              "text": "gently",
+              "text": "during the lesson",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "from the toothache",
@@ -6080,9 +7519,9 @@
           ],
           "wrong": [
             {
-              "text": "during the lesson",
+              "text": "gently",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "against a swollen cheek",
@@ -6115,7 +7554,7 @@
               "answers": "what"
             },
             {
-              "text": "a hand",
+              "text": "a painful toothache",
               "reason": "question",
               "answers": "what"
             }
@@ -6141,12 +7580,12 @@
           ],
           "wrong": [
             {
-              "text": "gently",
+              "text": "during the lesson",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "against a swollen cheek",
+              "text": "from the toothache",
               "reason": "question"
             }
           ]
@@ -6171,12 +7610,12 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "sad",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "a pained expression",
+              "text": "a hand",
               "reason": "question",
               "answers": "what"
             }
@@ -6213,10 +7652,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 46
+      "order": 59
     },
     {
-      "id": "st_year4_health_041",
+      "id": "st_year4_health_054",
       "level": "year4",
       "topic": "health",
       "imageId": "img705",
@@ -6319,9 +7758,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "at the beach",
@@ -6454,10 +7893,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 47
+      "order": 60
     },
     {
-      "id": "st_year4_health_004",
+      "id": "st_year4_health_017",
       "level": "year4",
       "topic": "health",
       "imageId": "img696",
@@ -6533,14 +7972,14 @@
           ],
           "wrong": [
             {
-              "text": "because her broken arm needs rest",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "a white sling",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because her broken arm needs rest",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -6595,9 +8034,9 @@
           ],
           "wrong": [
             {
-              "text": "because her broken arm needs rest",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "happily",
@@ -6657,9 +8096,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because her broken arm needs rest",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "happily",
@@ -6688,9 +8127,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "young",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
               "text": "broken",
@@ -6730,10 +8169,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 48
+      "order": 61
     },
     {
-      "id": "st_year4_health_008",
+      "id": "st_year4_health_021",
       "level": "year4",
       "topic": "health",
       "imageId": "img697",
@@ -6809,12 +8248,12 @@
           ],
           "wrong": [
             {
-              "text": "her sore ear",
+              "text": "because it hurts badly",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "a hand",
+              "text": "a pained expression",
               "reason": "question",
               "answers": "what"
             }
@@ -6840,12 +8279,12 @@
           ],
           "wrong": [
             {
-              "text": "during playtime",
+              "text": "because it hurts badly",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "on her face",
+              "text": "over one ear",
               "reason": "question"
             }
           ]
@@ -6900,12 +8339,12 @@
           ],
           "wrong": [
             {
-              "text": "because it hurts badly",
+              "text": "her sore ear",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "a painful earache",
+              "text": "a hand",
               "reason": "question",
               "answers": "what"
             }
@@ -6936,7 +8375,7 @@
               "answers": "how"
             },
             {
-              "text": "on her face",
+              "text": "over one ear",
               "reason": "question"
             }
           ]
@@ -6961,12 +8400,12 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "her sore ear",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
-              "text": "a hand",
+              "text": "a painful earache",
               "reason": "question",
               "answers": "what"
             }
@@ -7003,10 +8442,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 49
+      "order": 62
     },
     {
-      "id": "st_year4_health_053",
+      "id": "st_year4_health_066",
       "level": "year4",
       "topic": "health",
       "imageId": "img708",
@@ -7118,7 +8557,7 @@
               "answers": "when"
             },
             {
-              "text": "with soap and water",
+              "text": "at a sink",
               "reason": "question"
             }
           ]
@@ -7209,9 +8648,8 @@
               "answers": "why"
             },
             {
-              "text": "before every meal",
-              "reason": "question",
-              "answers": "when"
+              "text": "with soap and water",
+              "reason": "question"
             }
           ]
         },
@@ -7235,9 +8673,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "carefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "their hands",
@@ -7277,10 +8715,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 50
+      "order": 63
     },
     {
-      "id": "st_year4_health_020",
+      "id": "st_year4_health_033",
       "level": "year4",
       "topic": "health",
       "imageId": "img700",
@@ -7387,9 +8825,9 @@
           ],
           "wrong": [
             {
-              "text": "because it aches badly",
+              "text": "tightly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "during math class",
@@ -7418,9 +8856,9 @@
           ],
           "wrong": [
             {
-              "text": "during the maths lesson",
+              "text": "tightly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "during math class",
@@ -7449,9 +8887,9 @@
           ],
           "wrong": [
             {
-              "text": "his head",
+              "text": "because it aches badly",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a headache",
@@ -7516,9 +8954,9 @@
               "answers": "how"
             },
             {
-              "text": "a headache",
+              "text": "uncomfortable",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -7553,10 +8991,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 51
+      "order": 64
     },
     {
-      "id": "st_year4_health_028",
+      "id": "st_year4_health_041",
       "level": "year4",
       "topic": "health",
       "imageId": "img702",
@@ -7632,14 +9070,14 @@
           ],
           "wrong": [
             {
-              "text": "a white microscope",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because tiny things look bigger",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a white microscope",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -7663,9 +9101,9 @@
           ],
           "wrong": [
             {
-              "text": "during science class",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "through a microscope on the science table",
@@ -7693,9 +9131,9 @@
           ],
           "wrong": [
             {
-              "text": "during science class",
+              "text": "because tiny things look bigger",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "through a microscope on the science table",
@@ -7723,14 +9161,14 @@
           ],
           "wrong": [
             {
-              "text": "a white microscope",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because tiny things look bigger",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a white microscope",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -7754,9 +9192,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "during science class",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "through a microscope on the science table",
@@ -7826,10 +9264,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 52
+      "order": 65
     },
     {
-      "id": "st_year4_health_037",
+      "id": "st_year4_health_050",
       "level": "year4",
       "topic": "health",
       "imageId": "img704",
@@ -7905,9 +9343,9 @@
           ],
           "wrong": [
             {
-              "text": "because her shoulder feels sore",
+              "text": "an orange sunscreen bottle",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a sunscreen bottle",
@@ -7967,9 +9405,9 @@
           ],
           "wrong": [
             {
-              "text": "because her shoulder feels sore",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "at the beach",
@@ -7998,9 +9436,9 @@
           ],
           "wrong": [
             {
-              "text": "an orange sunscreen bottle",
+              "text": "because her shoulder feels sore",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a red, sunburnt shoulder",
@@ -8029,9 +9467,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because her shoulder feels sore",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "at the beach",
@@ -8065,7 +9503,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "a red, sunburnt shoulder",
+              "text": "a sunscreen bottle",
               "reason": "question",
               "answers": "what"
             }
@@ -8103,7 +9541,7 @@
         "participial describer 'smiling' - check it is not half of a compound noun (smiling child)",
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 53
+      "order": 66
     }
   ]
 }

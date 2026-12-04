@@ -137,7 +137,185 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_safety.json",
   "tasks": [
     {
+      "id": "st_year4_safety_002",
+      "level": "year4",
+      "topic": "safety",
+      "imageId": "img1088",
+      "image": "koleksigambar/basic_year4_safety_matches.png",
+      "sourceSentenceId": "s003",
+      "original": "Adults keep matches out of reach of small children.",
+      "translation": {
+        "ms": "Orang dewasa menyimpan mancis jauh dari capaian kanak-kanak kecil.",
+        "zh": "大人把火柴放在小孩子够不着的地方。",
+        "iba": "Orang besai nyimpan mancis ba endur ti enda ulih dicapai anak mit."
+      },
+      "kernel": "Adults keep out of reach of small children.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Adults keep"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "out of reach of small children."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "matches",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with matches",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "adults",
+        "determiner": null,
+        "rest": "adults",
+        "headLemma": "adult",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "match"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.4,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 0.5,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "possible phrasal-verb particle: 'out'"
+      ],
+      "order": 1
+    },
+    {
       "id": "st_year4_safety_003",
+      "level": "year4",
+      "topic": "safety",
+      "imageId": "img1088",
+      "image": "koleksigambar/basic_year4_safety_matches.png",
+      "sourceSentenceId": "s004",
+      "original": "A match can start a dangerous fire.",
+      "translation": {
+        "ms": "Sebatang mancis boleh menyebabkan kebakaran yang berbahaya.",
+        "zh": "一根火柴就能引起危险的火灾。",
+        "iba": "Siti mancis ulih ngasuh api ti bebahaya."
+      },
+      "kernel": "A match can start.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A match can start"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a dangerous fire",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with matches",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a match",
+        "determiner": "a",
+        "rest": "match",
+        "headLemma": "match",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "fire"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year4_safety_006",
       "level": "year4",
       "topic": "safety",
       "imageId": "img746",
@@ -185,7 +363,7 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "happily",
               "reason": "question",
               "answers": "how"
             },
@@ -228,10 +406,96 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 3
     },
     {
-      "id": "st_year4_safety_006",
+      "id": "st_year4_safety_001",
+      "level": "year4",
+      "topic": "safety",
+      "imageId": "img1088",
+      "image": "koleksigambar/basic_year4_safety_matches.png",
+      "sourceSentenceId": "s002",
+      "original": "Children should never play with matches.",
+      "translation": {
+        "ms": "Kanak-kanak tidak boleh bermain dengan mancis.",
+        "zh": "孩子绝对不可以玩火柴。",
+        "iba": "Anak mit enda tau main mancis."
+      },
+      "kernel": "Children should never play.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Children should never play"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "withwhat",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "With what?",
+            "ms": "Dengan apa?",
+            "zh": "用什么？",
+            "iba": "Ngena nama?"
+          },
+          "options": [
+            {
+              "text": "with matches",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a dangerous fire",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "children",
+        "determiner": null,
+        "rest": "children",
+        "headLemma": "child",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "withwhat"
+      ],
+      "stage": 6,
+      "difficulty": 5.9,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year4_safety_009",
       "level": "year4",
       "topic": "safety",
       "imageId": "img747",
@@ -287,14 +551,14 @@
           ],
           "wrong": [
             {
-              "text": "because he feels lost",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "after the long walk",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -318,14 +582,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because he feels lost",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "after the long walk",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -361,10 +625,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 2
+      "order": 5
     },
     {
-      "id": "st_year4_safety_001",
+      "id": "st_year4_safety_004",
       "level": "year4",
       "topic": "safety",
       "imageId": "img746",
@@ -425,7 +689,7 @@
               "answers": "what"
             },
             {
-              "text": "a small bicycle",
+              "text": "his head",
               "reason": "question",
               "answers": "what"
             }
@@ -451,13 +715,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "quickly",
               "reason": "question",
               "answers": "how"
             },
             {
-              "text": "on the white page",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -494,10 +759,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 3
+      "order": 6
     },
     {
-      "id": "st_year4_safety_009",
+      "id": "st_year4_safety_012",
       "level": "year4",
       "topic": "safety",
       "imageId": "img748",
@@ -624,10 +889,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 4
+      "order": 7
     },
     {
-      "id": "st_year4_safety_008",
+      "id": "st_year4_safety_011",
       "level": "year4",
       "topic": "safety",
       "imageId": "img748",
@@ -684,9 +949,9 @@
               "answers": "when"
             },
             {
-              "text": "before every journey",
+              "text": "because a strong belt saves lives",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -715,9 +980,9 @@
               "answers": "what"
             },
             {
-              "text": "because a strong belt saves lives",
+              "text": "every passenger",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -754,10 +1019,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 5
+      "order": 8
     },
     {
-      "id": "st_year4_safety_002",
+      "id": "st_year4_safety_005",
       "level": "year4",
       "topic": "safety",
       "imageId": "img746",
@@ -813,8 +1078,9 @@
           ],
           "wrong": [
             {
-              "text": "under his chin",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "happily",
@@ -925,10 +1191,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 6
+      "order": 9
     },
     {
-      "id": "st_year4_safety_005",
+      "id": "st_year4_safety_008",
       "level": "year4",
       "topic": "safety",
       "imageId": "img746",
@@ -996,12 +1262,12 @@
           ],
           "wrong": [
             {
-              "text": "a small bicycle",
+              "text": "quickly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "a helmet",
+              "text": "his head",
               "reason": "question",
               "answers": "what"
             }
@@ -1027,8 +1293,9 @@
           ],
           "wrong": [
             {
-              "text": "on the white page",
-              "reason": "question"
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "carefully",
@@ -1057,12 +1324,14 @@
           ],
           "wrong": [
             {
-              "text": "on the white page",
-              "reason": "question"
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "under his chin",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -1086,13 +1355,13 @@
           ],
           "wrong": [
             {
-              "text": "on the white page",
-              "reason": "question"
-            },
-            {
-              "text": "carefully",
+              "text": "quickly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "under his chin",
+              "reason": "question"
             }
           ]
         },
@@ -1121,7 +1390,7 @@
               "answers": "what"
             },
             {
-              "text": "a helmet",
+              "text": "his head",
               "reason": "question",
               "answers": "what"
             }
@@ -1157,10 +1426,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 7
+      "order": 10
     },
     {
-      "id": "st_year4_safety_004",
+      "id": "st_year4_safety_007",
       "level": "year4",
       "topic": "safety",
       "imageId": "img746",
@@ -1212,7 +1481,7 @@
           ],
           "wrong": [
             {
-              "text": "his head",
+              "text": "a small bicycle",
               "reason": "question",
               "answers": "what"
             },
@@ -1248,9 +1517,9 @@
               "answers": "how"
             },
             {
-              "text": "quickly",
+              "text": "careful",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -1286,10 +1555,10 @@
       "warnings": [
         "very long why slot: 'as he pedals along the road with his helmet on'"
       ],
-      "order": 8
+      "order": 11
     },
     {
-      "id": "st_year4_safety_007",
+      "id": "st_year4_safety_010",
       "level": "year4",
       "topic": "safety",
       "imageId": "img747",
@@ -1365,12 +1634,12 @@
           ],
           "wrong": [
             {
-              "text": "his head",
+              "text": "because he feels lost",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "his way",
+              "text": "the right path",
               "reason": "question",
               "answers": "what"
             }
@@ -1401,9 +1670,9 @@
               "answers": "why"
             },
             {
-              "text": "after the long walk",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -1427,14 +1696,14 @@
           ],
           "wrong": [
             {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because he feels lost",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "after the long walk",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -1458,12 +1727,12 @@
           ],
           "wrong": [
             {
-              "text": "because he feels lost",
+              "text": "his head",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "his way",
+              "text": "the right path",
               "reason": "question",
               "answers": "what"
             }
@@ -1525,7 +1794,7 @@
               "answers": "how"
             },
             {
-              "text": "his way",
+              "text": "the right path",
               "reason": "question",
               "answers": "what"
             }
@@ -1562,10 +1831,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year4_safety_010",
+      "id": "st_year4_safety_013",
       "level": "year4",
       "topic": "safety",
       "imageId": "img748",
@@ -1705,12 +1974,12 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "because a strong belt saves lives",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "before the car moves",
+              "text": "during the journey",
               "reason": "question",
               "answers": "when"
             }
@@ -1736,9 +2005,9 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "before every journey",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "during the journey",
@@ -1810,9 +2079,9 @@
           ],
           "wrong": [
             {
-              "text": "his seat belt",
+              "text": "young",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "every passenger",
@@ -1852,7 +2121,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 10
+      "order": 13
     }
   ]
 }
