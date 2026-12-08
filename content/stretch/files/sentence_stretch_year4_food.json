@@ -137,7 +137,100 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_food.json",
   "tasks": [
     {
-      "id": "st_year4_food_038",
+      "id": "st_year4_food_008",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1104",
+      "image": "koleksigambar/basic_year4_food_olive.png",
+      "sourceSentenceId": "s004",
+      "original": "Olives taste a little salty.",
+      "translation": {
+        "ms": "Buah zaitun rasanya agak masin.",
+        "zh": "橄榄吃起来有点咸。",
+        "iba": "Buah zaitun asai iya masin mimit."
+      },
+      "kernel": "Olives taste.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Olives taste"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a little salty",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "from olives",
+              "reason": "question"
+            },
+            {
+              "text": "on trees with silver-green leaves",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "olives",
+        "determiner": null,
+        "rest": "olives",
+        "headLemma": "olive",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "salty"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 2.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 1
+    },
+    {
+      "id": "st_year4_food_046",
       "level": "year4",
       "topic": "food",
       "imageId": "img683",
@@ -190,9 +283,9 @@
               "answers": "where"
             },
             {
-              "text": "because its thin prongs are sharp",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -228,10 +321,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 1
+      "order": 2
     },
     {
-      "id": "st_year4_food_044",
+      "id": "st_year4_food_052",
       "level": "year4",
       "topic": "food",
       "imageId": "img684",
@@ -279,9 +372,9 @@
           ],
           "wrong": [
             {
-              "text": "because the green flesh tastes sweet",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "after lunch",
@@ -322,7 +415,7 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
       "id": "st_year4_food_001",
@@ -404,10 +497,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year4_food_058",
+      "id": "st_year4_food_066",
       "level": "year4",
       "topic": "food",
       "imageId": "img688",
@@ -455,14 +548,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after lunch",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -498,10 +591,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year4_food_057",
+      "id": "st_year4_food_065",
       "level": "year4",
       "topic": "food",
       "imageId": "img688",
@@ -592,10 +685,98 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year4_food_013",
+      "id": "st_year4_food_009",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1105",
+      "image": "koleksigambar/basic_year4_food_pie.png",
+      "sourceSentenceId": "s001",
+      "original": "The pie has a golden crisscross top.",
+      "translation": {
+        "ms": "Pai itu mempunyai bahagian atas bersilang yang keemasan.",
+        "zh": "馅饼的顶部是金黄色的格子花纹。",
+        "iba": "Pai nya bisi bagi atas ti besilang kuning mas."
+      },
+      "kernel": "The pie has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The pie has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a golden crisscross top",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the oven",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the pie",
+        "determiner": "the",
+        "rest": "pie",
+        "headLemma": "pie",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "top"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 7
+    },
+    {
+      "id": "st_year4_food_021",
       "level": "year4",
       "topic": "food",
       "imageId": "img677",
@@ -643,13 +824,14 @@
           ],
           "wrong": [
             {
-              "text": "from the hot coffee",
-              "reason": "question"
-            },
-            {
               "text": "because fresh coffee holds much heat",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "in the morning",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -685,10 +867,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 8
     },
     {
-      "id": "st_year4_food_026",
+      "id": "st_year4_food_034",
       "level": "year4",
       "topic": "food",
       "imageId": "img680",
@@ -736,9 +918,9 @@
           ],
           "wrong": [
             {
-              "text": "because milk keeps bones strong",
+              "text": "at the dinner table",
               "reason": "question",
-              "answers": "why"
+              "answers": "where"
             },
             {
               "text": "slowly",
@@ -781,10 +963,10 @@
       "warnings": [
         "gerund subject parsed as an adjective: 'Growing' - not offered as a chip"
       ],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year4_food_064",
+      "id": "st_year4_food_072",
       "level": "year4",
       "topic": "food",
       "imageId": "img689",
@@ -832,9 +1014,8 @@
           ],
           "wrong": [
             {
-              "text": "on the table",
-              "reason": "question",
-              "answers": "where"
+              "text": "in their shells",
+              "reason": "question"
             },
             {
               "text": "after school",
@@ -875,10 +1056,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year4_food_029",
+      "id": "st_year4_food_037",
       "level": "year4",
       "topic": "food",
       "imageId": "img681",
@@ -931,9 +1112,9 @@
               "answers": "when"
             },
             {
-              "text": "because vegetables keep the body healthy",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -969,10 +1150,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year4_food_021",
+      "id": "st_year4_food_029",
       "level": "year4",
       "topic": "food",
       "imageId": "img679",
@@ -1025,9 +1206,9 @@
               "answers": "how"
             },
             {
-              "text": "slowly",
+              "text": "at the wooden table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         }
@@ -1063,10 +1244,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year4_food_024",
+      "id": "st_year4_food_032",
       "level": "year4",
       "topic": "food",
       "imageId": "img680",
@@ -1114,14 +1295,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "at the dinner table",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1157,10 +1338,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year4_food_063",
+      "id": "st_year4_food_071",
       "level": "year4",
       "topic": "food",
       "imageId": "img689",
@@ -1210,14 +1391,13 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after school",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "in their shells",
+              "reason": "question"
             }
           ]
         }
@@ -1245,10 +1425,10 @@
       "warnings": [
         "copula source: 'crunchy' pinned as the complement"
       ],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year4_food_007",
+      "id": "st_year4_food_015",
       "level": "year4",
       "topic": "food",
       "imageId": "img676",
@@ -1296,9 +1476,9 @@
               "reason": "question"
             },
             {
-              "text": "quickly",
+              "text": "after dinner",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -1324,10 +1504,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year4_food_045",
+      "id": "st_year4_food_053",
       "level": "year4",
       "topic": "food",
       "imageId": "img684",
@@ -1387,14 +1567,14 @@
           ],
           "wrong": [
             {
+              "text": "because the green flesh tastes sweet",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "after lunch",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -1420,10 +1600,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year4_food_040",
+      "id": "st_year4_food_048",
       "level": "year4",
       "topic": "food",
       "imageId": "img683",
@@ -1476,9 +1656,9 @@
               "answers": "where"
             },
             {
-              "text": "because its thin prongs are sharp",
+              "text": "at dinner",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -1506,10 +1686,10 @@
       "warnings": [
         "copula source: 'piece' pinned as the complement"
       ],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year4_food_025",
+      "id": "st_year4_food_033",
       "level": "year4",
       "topic": "food",
       "imageId": "img680",
@@ -1557,9 +1737,9 @@
           ],
           "wrong": [
             {
-              "text": "because milk keeps bones strong",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "at the dinner table",
@@ -1592,10 +1772,10 @@
       "warnings": [
         "copula source: 'habit' pinned as the complement"
       ],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year4_food_059",
+      "id": "st_year4_food_067",
       "level": "year4",
       "topic": "food",
       "imageId": "img688",
@@ -1688,10 +1868,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year4_food_005",
+      "id": "st_year4_food_013",
       "level": "year4",
       "topic": "food",
       "imageId": "img675",
@@ -1739,11 +1919,11 @@
           ],
           "wrong": [
             {
-              "text": "at different flavours",
+              "text": "at a grocery store shelf",
               "reason": "question"
             },
             {
-              "text": "at a grocery store shelf",
+              "text": "at different flavours",
               "reason": "question"
             }
           ]
@@ -1772,10 +1952,10 @@
       "warnings": [
         "copula source: 'drink' pinned as the complement"
       ],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year4_food_052",
+      "id": "st_year4_food_060",
       "level": "year4",
       "topic": "food",
       "imageId": "img686",
@@ -1829,14 +2009,13 @@
           ],
           "wrong": [
             {
-              "text": "on hot days",
-              "reason": "question",
-              "answers": "when"
+              "text": "through a straw",
+              "reason": "question"
             },
             {
-              "text": "slowly",
+              "text": "on the table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         }
@@ -1864,10 +2043,10 @@
       "warnings": [
         "copula source: 'drink' pinned as the complement"
       ],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year4_food_042",
+      "id": "st_year4_food_050",
       "level": "year4",
       "topic": "food",
       "imageId": "img684",
@@ -1915,14 +2094,14 @@
           ],
           "wrong": [
             {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because the green flesh tastes sweet",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "after lunch",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -1948,10 +2127,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year4_food_030",
+      "id": "st_year4_food_038",
       "level": "year4",
       "topic": "food",
       "imageId": "img681",
@@ -1999,14 +2178,14 @@
           ],
           "wrong": [
             {
+              "text": "at lunch",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because vegetables keep the body healthy",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -2034,10 +2213,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 21
+      "order": 23
     },
     {
-      "id": "st_year4_food_011",
+      "id": "st_year4_food_019",
       "level": "year4",
       "topic": "food",
       "imageId": "img677",
@@ -2127,10 +2306,10 @@
         "participial describer 'steaming' - check it is not half of a compound noun (steaming white)",
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'cup' as a noun"
       ],
-      "order": 22
+      "order": 24
     },
     {
-      "id": "st_year4_food_033",
+      "id": "st_year4_food_041",
       "level": "year4",
       "topic": "food",
       "imageId": "img682",
@@ -2224,10 +2403,101 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 23
+      "order": 25
     },
     {
-      "id": "st_year4_food_037",
+      "id": "st_year4_food_003",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1103",
+      "image": "koleksigambar/basic_year4_food_dates.png",
+      "sourceSentenceId": "s002",
+      "original": "Dates grow on tall date palms.",
+      "translation": {
+        "ms": "Kurma tumbuh pada pokok kurma yang tinggi.",
+        "zh": "椰枣长在高高的椰枣树上。",
+        "iba": "Kurma tumbuh ba kayu kurma ti tinggi."
+      },
+      "kernel": "Dates grow.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Dates grow"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on tall date palms",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a long seed inside",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "their fast",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "dates",
+        "determiner": null,
+        "rest": "dates",
+        "headLemma": "date",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.2,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 26
+    },
+    {
+      "id": "st_year4_food_045",
       "level": "year4",
       "topic": "food",
       "imageId": "img683",
@@ -2275,14 +2545,14 @@
           ],
           "wrong": [
             {
-              "text": "the shiny silver fork",
+              "text": "four thin prongs",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "because its thin prongs are sharp",
+              "text": "the shiny silver fork",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2315,10 +2585,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 24
+      "order": 27
     },
     {
-      "id": "st_year4_food_050",
+      "id": "st_year4_food_058",
       "level": "year4",
       "topic": "food",
       "imageId": "img686",
@@ -2366,12 +2636,12 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "the fizzy lemonade",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "cold",
+              "text": "tall",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -2406,10 +2676,96 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 25
+      "order": 28
     },
     {
-      "id": "st_year4_food_047",
+      "id": "st_year4_food_006",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1104",
+      "image": "koleksigambar/basic_year4_food_olive.png",
+      "sourceSentenceId": "s002",
+      "original": "Olives grow on trees with silver-green leaves.",
+      "translation": {
+        "ms": "Buah zaitun tumbuh pada pokok yang berdaun hijau keperakan.",
+        "zh": "橄榄长在有银绿色叶子的树上。",
+        "iba": "Buah zaitun tumbuh ba kayu ti bedaun ijau perak."
+      },
+      "kernel": "Olives grow.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Olives grow"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on trees with silver-green leaves",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a little salty",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "olives",
+        "determiner": null,
+        "rest": "olives",
+        "headLemma": "olive",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.5,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 29
+    },
+    {
+      "id": "st_year4_food_055",
       "level": "year4",
       "topic": "food",
       "imageId": "img685",
@@ -2457,14 +2813,14 @@
           ],
           "wrong": [
             {
-              "text": "because its short blade is blunt",
+              "text": "young",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             },
             {
-              "text": "safely",
+              "text": "at dinner",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -2497,10 +2853,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 26
+      "order": 30
     },
     {
-      "id": "st_year4_food_016",
+      "id": "st_year4_food_024",
       "level": "year4",
       "topic": "food",
       "imageId": "img678",
@@ -2548,14 +2904,14 @@
           ],
           "wrong": [
             {
-              "text": "golden",
+              "text": "because the bag is open",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             },
             {
-              "text": "after school",
+              "text": "quickly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -2588,10 +2944,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 27
+      "order": 31
     },
     {
-      "id": "st_year4_food_017",
+      "id": "st_year4_food_025",
       "level": "year4",
       "topic": "food",
       "imageId": "img678",
@@ -2643,8 +2999,9 @@
           ],
           "wrong": [
             {
-              "text": "on a plate on the table",
-              "reason": "question"
+              "text": "because the bag is open",
+              "reason": "question",
+              "answers": "why"
             },
             {
               "text": "after school",
@@ -2673,9 +3030,8 @@
           ],
           "wrong": [
             {
-              "text": "after school",
-              "reason": "question",
-              "answers": "when"
+              "text": "on a plate on the table",
+              "reason": "question"
             },
             {
               "text": "because the bag is open",
@@ -2710,10 +3066,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 32
     },
     {
-      "id": "st_year4_food_009",
+      "id": "st_year4_food_017",
       "level": "year4",
       "topic": "food",
       "imageId": "img676",
@@ -2765,14 +3121,13 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it has many small squares",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "after dinner",
-              "reason": "question",
-              "answers": "when"
+              "text": "in warm weather",
+              "reason": "question"
             }
           ]
         },
@@ -2796,13 +3151,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "after dinner",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "in warm weather",
-              "reason": "question"
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -2830,10 +3186,129 @@
       "warnings": [
         "copula source: 'treat' pinned as the complement"
       ],
-      "order": 29
+      "order": 33
     },
     {
-      "id": "st_year4_food_043",
+      "id": "st_year4_food_004",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1103",
+      "image": "koleksigambar/basic_year4_food_dates.png",
+      "sourceSentenceId": "s003",
+      "original": "Each date has a long seed inside.",
+      "translation": {
+        "ms": "Setiap kurma ada biji yang panjang di dalamnya.",
+        "zh": "每颗椰枣里面都有一颗长长的核。",
+        "iba": "Tiap iti kurma bisi leka ti panjai ba dalam."
+      },
+      "kernel": "Date has.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "date has"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howmany",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "How many?",
+            "ms": "Berapa banyak?",
+            "zh": "多少？",
+            "iba": "Berapa iku?"
+          },
+          "options": [
+            {
+              "text": "each",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with dates in Ramadan",
+              "reason": "question"
+            },
+            {
+              "text": "on tall date palms",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a long seed inside",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on tall date palms",
+              "reason": "question"
+            },
+            {
+              "text": "with dates in Ramadan",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "seed"
+      },
+      "skills": [
+        "what",
+        "howmany"
+      ],
+      "stage": 7,
+      "difficulty": 4.5,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 1.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 34
+    },
+    {
+      "id": "st_year4_food_051",
       "level": "year4",
       "topic": "food",
       "imageId": "img684",
@@ -2889,14 +3364,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after lunch",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2920,14 +3395,14 @@
           ],
           "wrong": [
             {
-              "text": "because the green flesh tastes sweet",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because the green flesh tastes sweet",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2957,10 +3432,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 35
     },
     {
-      "id": "st_year4_food_035",
+      "id": "st_year4_food_043",
       "level": "year4",
       "topic": "food",
       "imageId": "img682",
@@ -3047,9 +3522,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because exercise gives the body energy",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "on a sunny day",
@@ -3084,10 +3559,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 36
     },
     {
-      "id": "st_year4_food_039",
+      "id": "st_year4_food_047",
       "level": "year4",
       "topic": "food",
       "imageId": "img683",
@@ -3143,14 +3618,14 @@
           ],
           "wrong": [
             {
+              "text": "because its thin prongs are sharp",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "at dinner",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -3217,7 +3692,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 37
     },
     {
       "id": "st_year4_food_002",
@@ -3316,10 +3791,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 38
     },
     {
-      "id": "st_year4_food_020",
+      "id": "st_year4_food_028",
       "level": "year4",
       "topic": "food",
       "imageId": "img679",
@@ -3380,7 +3855,7 @@
               "answers": "what"
             },
             {
-              "text": "the yellow cheese",
+              "text": "a tasty snack",
               "reason": "question",
               "answers": "what"
             }
@@ -3450,10 +3925,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 39
     },
     {
-      "id": "st_year4_food_028",
+      "id": "st_year4_food_036",
       "level": "year4",
       "topic": "food",
       "imageId": "img681",
@@ -3509,14 +3984,14 @@
           ],
           "wrong": [
             {
-              "text": "many vitamins",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because vegetables keep the body healthy",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "many vitamins",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3545,9 +4020,9 @@
               "answers": "how"
             },
             {
-              "text": "at lunch",
+              "text": "because vegetables keep the body healthy",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         }
@@ -3584,10 +4059,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 40
     },
     {
-      "id": "st_year4_food_031",
+      "id": "st_year4_food_039",
       "level": "year4",
       "topic": "food",
       "imageId": "img681",
@@ -3653,14 +4128,14 @@
           ],
           "wrong": [
             {
-              "text": "because vegetables keep the body healthy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because vegetables keep the body healthy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3715,14 +4190,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because vegetables keep the body healthy",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "at lunch",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -3753,10 +4228,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 41
     },
     {
-      "id": "st_year4_food_062",
+      "id": "st_year4_food_070",
       "level": "year4",
       "topic": "food",
       "imageId": "img689",
@@ -3838,14 +4313,14 @@
           ],
           "wrong": [
             {
-              "text": "after school",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "the rough brown shells",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "shelled",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -3874,10 +4349,10 @@
       "warnings": [
         "copula source: 'still' pinned as the complement"
       ],
-      "order": 37
+      "order": 42
     },
     {
-      "id": "st_year4_food_019",
+      "id": "st_year4_food_027",
       "level": "year4",
       "topic": "food",
       "imageId": "img679",
@@ -3933,14 +4408,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "at the wooden table",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3964,7 +4439,7 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "slowly",
               "reason": "question",
               "answers": "how"
             },
@@ -4007,10 +4482,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 43
     },
     {
-      "id": "st_year4_food_061",
+      "id": "st_year4_food_069",
       "level": "year4",
       "topic": "food",
       "imageId": "img689",
@@ -4071,9 +4546,9 @@
               "answers": "where"
             },
             {
-              "text": "because tasty peanuts hide inside",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -4102,9 +4577,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "shelled",
+              "text": "because tasty peanuts hide inside",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -4131,10 +4606,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 44
     },
     {
-      "id": "st_year4_food_051",
+      "id": "st_year4_food_059",
       "level": "year4",
       "topic": "food",
       "imageId": "img686",
@@ -4190,9 +4665,9 @@
               "reason": "question"
             },
             {
-              "text": "on hot days",
+              "text": "on the table",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             }
           ]
         },
@@ -4221,9 +4696,9 @@
               "answers": "what"
             },
             {
-              "text": "slowly",
+              "text": "on hot days",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -4260,10 +4735,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 45
     },
     {
-      "id": "st_year4_food_067",
+      "id": "st_year4_food_075",
       "level": "year4",
       "topic": "food",
       "imageId": "img690",
@@ -4360,9 +4835,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "a fresh green pear",
+              "text": "green",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -4389,10 +4864,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 46
     },
     {
-      "id": "st_year4_food_049",
+      "id": "st_year4_food_057",
       "level": "year4",
       "topic": "food",
       "imageId": "img686",
@@ -4459,9 +4934,9 @@
               "answers": "where"
             },
             {
-              "text": "slowly",
+              "text": "because the ice is very cold",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -4490,9 +4965,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "refreshing",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -4519,10 +4994,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 42
+      "order": 47
     },
     {
-      "id": "st_year4_food_008",
+      "id": "st_year4_food_016",
       "level": "year4",
       "topic": "food",
       "imageId": "img676",
@@ -4616,9 +5091,9 @@
               "answers": "how"
             },
             {
-              "text": "sweet",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -4652,10 +5127,134 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 43
+      "order": 48
     },
     {
-      "id": "st_year4_food_066",
+      "id": "st_year4_food_010",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1105",
+      "image": "koleksigambar/basic_year4_food_pie.png",
+      "sourceSentenceId": "s004",
+      "original": "Mum bakes a pie in the oven for dessert.",
+      "translation": {
+        "ms": "Emak membakar pai di dalam ketuhar untuk pencuci mulut.",
+        "zh": "妈妈用烤箱烤了一个馅饼当甜点。",
+        "iba": "Indai manggang pai dalam ketuhar kena pemakai lepas makai."
+      },
+      "kernel": "Mum bakes for dessert.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Mum bakes"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "for dessert."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a pie",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the oven",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the oven",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a pie",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a golden crisscross top",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "mum",
+        "determiner": null,
+        "rest": "mum",
+        "headLemma": "mum",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "pie"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.4,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 49
+    },
+    {
+      "id": "st_year4_food_074",
       "level": "year4",
       "topic": "food",
       "imageId": "img690",
@@ -4763,8 +5362,9 @@
               "answers": "where"
             },
             {
-              "text": "on top of the pear",
-              "reason": "question"
+              "text": "because it tastes sweet and juicy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4793,9 +5393,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "small",
+              "text": "a fresh green pear",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -4823,10 +5423,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 44
+      "order": 50
     },
     {
-      "id": "st_year4_food_034",
+      "id": "st_year4_food_042",
       "level": "year4",
       "topic": "food",
       "imageId": "img682",
@@ -4897,14 +5497,14 @@
           ],
           "wrong": [
             {
-              "text": "because exercise gives the body energy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -4941,10 +5541,134 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 45
+      "order": 51
     },
     {
-      "id": "st_year4_food_023",
+      "id": "st_year4_food_007",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1104",
+      "image": "koleksigambar/basic_year4_food_olive.png",
+      "sourceSentenceId": "s003",
+      "original": "People make olive oil from olives.",
+      "translation": {
+        "ms": "Orang membuat minyak zaitun daripada buah zaitun.",
+        "zh": "人们用橄榄制作橄榄油。",
+        "iba": "Orang ngaga minyak zaitun ari buah zaitun."
+      },
+      "kernel": "People make.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "People make"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "olive oil",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "from olives",
+              "reason": "question"
+            },
+            {
+              "text": "on trees with silver-green leaves",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "fromwhere",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "From where?",
+            "ms": "Dari mana?",
+            "zh": "从哪里？",
+            "iba": "Ari dini?"
+          },
+          "options": [
+            {
+              "text": "from olives",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a little salty",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "people",
+        "determiner": null,
+        "rest": "people",
+        "headLemma": "people",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "oil"
+      },
+      "skills": [
+        "what",
+        "fromwhere"
+      ],
+      "stage": 7,
+      "difficulty": 8.1,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 4.5,
+        "shapes": 2.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 52
+    },
+    {
+      "id": "st_year4_food_031",
       "level": "year4",
       "topic": "food",
       "imageId": "img680",
@@ -5001,9 +5725,9 @@
               "answers": "where"
             },
             {
-              "text": "because milk keeps bones strong",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -5032,9 +5756,9 @@
               "answers": "what"
             },
             {
-              "text": "slowly",
+              "text": "thirsty",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -5071,10 +5795,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 46
+      "order": 53
     },
     {
-      "id": "st_year4_food_003",
+      "id": "st_year4_food_011",
       "level": "year4",
       "topic": "food",
       "imageId": "img675",
@@ -5160,9 +5884,9 @@
               "answers": "what"
             },
             {
-              "text": "young",
+              "text": "because fruit juice makes a healthy drink",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -5199,10 +5923,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 47
+      "order": 54
     },
     {
-      "id": "st_year4_food_012",
+      "id": "st_year4_food_020",
       "level": "year4",
       "topic": "food",
       "imageId": "img677",
@@ -5254,9 +5978,9 @@
           ],
           "wrong": [
             {
-              "text": "a pleasant, warm aroma",
+              "text": "because fresh coffee holds much heat",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "her coffee",
@@ -5290,9 +6014,9 @@
               "answers": "how"
             },
             {
-              "text": "dark",
+              "text": "because fresh coffee holds much heat",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -5326,10 +6050,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 48
+      "order": 55
     },
     {
-      "id": "st_year4_food_056",
+      "id": "st_year4_food_064",
       "level": "year4",
       "topic": "food",
       "imageId": "img688",
@@ -5394,9 +6118,9 @@
               "answers": "when"
             },
             {
-              "text": "carefully",
+              "text": "because its big stone sits inside",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -5468,7 +6192,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "a fuzzy orange skin",
+              "text": "the ripe pink peach",
               "reason": "question",
               "answers": "what"
             }
@@ -5498,10 +6222,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 49
+      "order": 56
     },
     {
-      "id": "st_year4_food_054",
+      "id": "st_year4_food_062",
       "level": "year4",
       "topic": "food",
       "imageId": "img687",
@@ -5636,9 +6360,9 @@
               "answers": "what"
             },
             {
-              "text": "gently",
+              "text": "young",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -5676,10 +6400,165 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 50
+      "order": 57
     },
     {
-      "id": "st_year4_food_014",
+      "id": "st_year4_food_005",
+      "level": "year4",
+      "topic": "food",
+      "imageId": "img1103",
+      "image": "koleksigambar/basic_year4_food_dates.png",
+      "sourceSentenceId": "s004",
+      "original": "Many people break their fast with dates in Ramadan.",
+      "translation": {
+        "ms": "Ramai orang berbuka puasa dengan kurma pada bulan Ramadan.",
+        "zh": "许多人在斋月用椰枣开斋。",
+        "iba": "Mayuh orang buka puasa enggau kurma dalam bulan Ramadan."
+      },
+      "kernel": "People break.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "people break"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howmany",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "How many?",
+            "ms": "Berapa banyak?",
+            "zh": "多少？",
+            "iba": "Berapa iku?"
+          },
+          "options": [
+            {
+              "text": "many",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with dates in Ramadan",
+              "reason": "question"
+            },
+            {
+              "text": "on tall date palms",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "their fast",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with dates in Ramadan",
+              "reason": "question"
+            },
+            {
+              "text": "on tall date palms",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "withwhat",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "With what?",
+            "ms": "Dengan apa?",
+            "zh": "用什么？",
+            "iba": "Ngena nama?"
+          },
+          "options": [
+            {
+              "text": "with dates in Ramadan",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "their fast",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a long seed inside",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "fast"
+      },
+      "skills": [
+        "what",
+        "howmany",
+        "withwhat"
+      ],
+      "stage": 7,
+      "difficulty": 9.6,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 5.1,
+        "shapes": 2.0,
+        "length": 2.1
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 58
+    },
+    {
+      "id": "st_year4_food_022",
       "level": "year4",
       "topic": "food",
       "imageId": "img677",
@@ -5735,13 +6614,14 @@
           ],
           "wrong": [
             {
-              "text": "in the morning",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "from the hot coffee",
-              "reason": "question"
+              "text": "because fresh coffee holds much heat",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5776,9 +6656,9 @@
               "answers": "what"
             },
             {
-              "text": "because fresh coffee holds much heat",
+              "text": "a pleasant, warm aroma",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         },
@@ -5807,9 +6687,9 @@
               "answers": "what"
             },
             {
-              "text": "because fresh coffee holds much heat",
+              "text": "a pleasant, warm aroma",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -5847,10 +6727,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 51
+      "order": 59
     },
     {
-      "id": "st_year4_food_004",
+      "id": "st_year4_food_012",
       "level": "year4",
       "topic": "food",
       "imageId": "img675",
@@ -5907,9 +6787,9 @@
               "answers": "how"
             },
             {
-              "text": "because fruit juice makes a healthy drink",
+              "text": "a carton of juice",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         },
@@ -5974,10 +6854,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 52
+      "order": 60
     },
     {
-      "id": "st_year4_food_022",
+      "id": "st_year4_food_030",
       "level": "year4",
       "topic": "food",
       "imageId": "img679",
@@ -6045,12 +6925,12 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "the yellow cheese",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "a piece of cheese",
+              "text": "an even slice",
               "reason": "question",
               "answers": "what"
             }
@@ -6076,9 +6956,9 @@
           ],
           "wrong": [
             {
-              "text": "at the wooden table",
+              "text": "slowly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             },
             {
               "text": "carefully",
@@ -6107,9 +6987,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "at the wooden table",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
               "text": "carefully",
@@ -6180,7 +7060,7 @@
               "answers": "what"
             },
             {
-              "text": "an even slice",
+              "text": "a piece of cheese",
               "reason": "question",
               "answers": "what"
             }
@@ -6216,10 +7096,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 53
+      "order": 61
     },
     {
-      "id": "st_year4_food_068",
+      "id": "st_year4_food_076",
       "level": "year4",
       "topic": "food",
       "imageId": "img690",
@@ -6345,14 +7225,13 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it tastes sweet and juicy",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "on the table",
-              "reason": "question",
-              "answers": "where"
+              "text": "on top of the pear",
+              "reason": "question"
             }
           ]
         },
@@ -6376,9 +7255,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "a fresh green pear",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "small",
@@ -6424,10 +7303,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 54
+      "order": 62
     },
     {
-      "id": "st_year4_food_065",
+      "id": "st_year4_food_073",
       "level": "year4",
       "topic": "food",
       "imageId": "img689",
@@ -6491,14 +7370,14 @@
           ],
           "wrong": [
             {
-              "text": "the rough brown shells",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because tasty peanuts hide inside",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the rough brown shells",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -6553,14 +7432,13 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because tasty peanuts hide inside",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "on the table",
-              "reason": "question",
-              "answers": "where"
+              "text": "in their shells",
+              "reason": "question"
             }
           ]
         },
@@ -6584,12 +7462,12 @@
           ],
           "wrong": [
             {
-              "text": "the rough brown shells",
+              "text": "slowly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "shelled",
+              "text": "small",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -6632,10 +7510,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 55
+      "order": 63
     },
     {
-      "id": "st_year4_food_046",
+      "id": "st_year4_food_054",
       "level": "year4",
       "topic": "food",
       "imageId": "img684",
@@ -6730,9 +7608,9 @@
           ],
           "wrong": [
             {
-              "text": "because the green flesh tastes sweet",
+              "text": "the brown fuzzy kiwi",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a brown, fuzzy skin",
@@ -6766,9 +7644,9 @@
               "answers": "why"
             },
             {
-              "text": "after lunch",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -6840,10 +7718,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 56
+      "order": 64
     },
     {
-      "id": "st_year4_food_060",
+      "id": "st_year4_food_068",
       "level": "year4",
       "topic": "food",
       "imageId": "img688",
@@ -6907,9 +7785,9 @@
           ],
           "wrong": [
             {
-              "text": "because its big stone sits inside",
+              "text": "the ripe pink peach",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a fuzzy orange skin",
@@ -6938,12 +7816,12 @@
           ],
           "wrong": [
             {
-              "text": "the ripe pink peach",
+              "text": "because its big stone sits inside",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "a fuzzy orange skin",
+              "text": "the stone",
               "reason": "question",
               "answers": "what"
             }
@@ -6969,14 +7847,14 @@
           ],
           "wrong": [
             {
-              "text": "because its big stone sits inside",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "after lunch",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -7005,9 +7883,9 @@
               "answers": "how"
             },
             {
-              "text": "a fuzzy orange skin",
+              "text": "ripe",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -7048,10 +7926,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 57
+      "order": 65
     },
     {
-      "id": "st_year4_food_041",
+      "id": "st_year4_food_049",
       "level": "year4",
       "topic": "food",
       "imageId": "img683",
@@ -7115,12 +7993,12 @@
           ],
           "wrong": [
             {
-              "text": "the shiny silver fork",
+              "text": "because its thin prongs are sharp",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "four thin prongs",
+              "text": "a fork",
               "reason": "question",
               "answers": "what"
             }
@@ -7146,12 +8024,12 @@
           ],
           "wrong": [
             {
-              "text": "because its thin prongs are sharp",
+              "text": "the shiny silver fork",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "a fork",
+              "text": "four thin prongs",
               "reason": "question",
               "answers": "what"
             }
@@ -7208,9 +8086,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "the shiny silver fork",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "a fork",
@@ -7256,10 +8134,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 58
+      "order": 66
     },
     {
-      "id": "st_year4_food_010",
+      "id": "st_year4_food_018",
       "level": "year4",
       "topic": "food",
       "imageId": "img676",
@@ -7354,14 +8232,14 @@
           ],
           "wrong": [
             {
-              "text": "the dark chocolate bar",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it has many small squares",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the dark chocolate bar",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -7385,9 +8263,9 @@
           ],
           "wrong": [
             {
-              "text": "because it has many small squares",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "quickly",
@@ -7464,10 +8342,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 59
+      "order": 67
     },
     {
-      "id": "st_year4_food_018",
+      "id": "st_year4_food_026",
       "level": "year4",
       "topic": "food",
       "imageId": "img678",
@@ -7539,14 +8417,14 @@
           ],
           "wrong": [
             {
-              "text": "the white plate",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the bag is open",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the white plate",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -7570,9 +8448,9 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "because the bag is open",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "on a plate on the table",
@@ -7600,14 +8478,14 @@
           ],
           "wrong": [
             {
-              "text": "the white plate",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the bag is open",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the white plate",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -7631,9 +8509,9 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "after school",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "on a plate on the table",
@@ -7661,14 +8539,14 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "golden",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -7703,10 +8581,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 60
+      "order": 68
     },
     {
-      "id": "st_year4_food_048",
+      "id": "st_year4_food_056",
       "level": "year4",
       "topic": "food",
       "imageId": "img685",
@@ -7778,14 +8656,14 @@
           ],
           "wrong": [
             {
-              "text": "because its short blade is blunt",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the small orange knife",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because its short blade is blunt",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -7870,9 +8748,9 @@
           ],
           "wrong": [
             {
-              "text": "at dinner",
+              "text": "safely",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "on a plain background",
@@ -7900,14 +8778,14 @@
           ],
           "wrong": [
             {
-              "text": "the small orange knife",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "safely",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "the small orange knife",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -7942,10 +8820,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 61
+      "order": 69
     },
     {
-      "id": "st_year4_food_015",
+      "id": "st_year4_food_023",
       "level": "year4",
       "topic": "food",
       "imageId": "img677",
@@ -8021,12 +8899,12 @@
           ],
           "wrong": [
             {
-              "text": "because fresh coffee holds much heat",
+              "text": "the white cup",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "her coffee",
+              "text": "a pleasant, warm aroma",
               "reason": "question",
               "answers": "what"
             }
@@ -8052,14 +8930,14 @@
           ],
           "wrong": [
             {
-              "text": "because fresh coffee holds much heat",
+              "text": "gently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "in the morning",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -8083,13 +8961,14 @@
           ],
           "wrong": [
             {
-              "text": "gently",
+              "text": "because fresh coffee holds much heat",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "from the hot coffee",
-              "reason": "question"
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -8113,12 +8992,12 @@
           ],
           "wrong": [
             {
-              "text": "because fresh coffee holds much heat",
+              "text": "the white cup",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "her coffee",
+              "text": "a pleasant, warm aroma",
               "reason": "question",
               "answers": "what"
             }
@@ -8144,14 +9023,13 @@
           ],
           "wrong": [
             {
-              "text": "because fresh coffee holds much heat",
+              "text": "gently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "in the morning",
-              "reason": "question",
-              "answers": "when"
+              "text": "from the hot coffee",
+              "reason": "question"
             }
           ]
         },
@@ -8175,12 +9053,12 @@
           ],
           "wrong": [
             {
-              "text": "gently",
+              "text": "dark",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "a pleasant, warm aroma",
+              "text": "her coffee",
               "reason": "question",
               "answers": "what"
             }
@@ -8217,10 +9095,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 62
+      "order": 70
     },
     {
-      "id": "st_year4_food_055",
+      "id": "st_year4_food_063",
       "level": "year4",
       "topic": "food",
       "imageId": "img687",
@@ -8327,9 +9205,9 @@
           ],
           "wrong": [
             {
-              "text": "gently",
+              "text": "because he wants an omelette for breakfast",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in the kitchen",
@@ -8363,9 +9241,9 @@
               "answers": "how"
             },
             {
-              "text": "carefully",
+              "text": "in the kitchen",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -8389,9 +9267,9 @@
           ],
           "wrong": [
             {
-              "text": "because he wants an omelette for breakfast",
+              "text": "a fresh egg",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the egg",
@@ -8456,9 +9334,9 @@
               "answers": "what"
             },
             {
-              "text": "carefully",
+              "text": "the egg",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -8493,10 +9371,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 63
+      "order": 71
     },
     {
-      "id": "st_year4_food_027",
+      "id": "st_year4_food_035",
       "level": "year4",
       "topic": "food",
       "imageId": "img680",
@@ -8603,9 +9481,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because milk keeps bones strong",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "at the dinner table",
@@ -8696,9 +9574,9 @@
           ],
           "wrong": [
             {
-              "text": "because milk keeps bones strong",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "at the dinner table",
@@ -8727,14 +9605,14 @@
           ],
           "wrong": [
             {
-              "text": "thirsty",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "healthy",
+              "text": "a glass of milk",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -8769,10 +9647,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 64
+      "order": 72
     },
     {
-      "id": "st_year4_food_006",
+      "id": "st_year4_food_014",
       "level": "year4",
       "topic": "food",
       "imageId": "img675",
@@ -8844,9 +9722,9 @@
           ],
           "wrong": [
             {
-              "text": "a green juice carton",
+              "text": "because fruit juice makes a healthy drink",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a carton of juice",
@@ -8875,12 +9753,12 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because fruit juice makes a healthy drink",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "at different flavours",
+              "text": "at a grocery store shelf",
               "reason": "question"
             }
           ]
@@ -8905,9 +9783,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because fruit juice makes a healthy drink",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "at a grocery store shelf",
@@ -8935,9 +9813,9 @@
           ],
           "wrong": [
             {
-              "text": "because fruit juice makes a healthy drink",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "at different flavours",
@@ -8971,9 +9849,9 @@
           ],
           "wrong": [
             {
-              "text": "because fruit juice makes a healthy drink",
+              "text": "a green juice carton",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a carton of juice",
@@ -9002,14 +9880,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "young",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "a carton of juice",
+              "text": "popular",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -9044,10 +9922,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 65
+      "order": 73
     },
     {
-      "id": "st_year4_food_032",
+      "id": "st_year4_food_040",
       "level": "year4",
       "topic": "food",
       "imageId": "img681",
@@ -9154,14 +10032,14 @@
           ],
           "wrong": [
             {
+              "text": "because vegetables keep the body healthy",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "at lunch",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -9185,14 +10063,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "at lunch",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because vegetables keep the body healthy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -9247,14 +10125,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "at lunch",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -9320,10 +10198,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 66
+      "order": 74
     },
     {
-      "id": "st_year4_food_036",
+      "id": "st_year4_food_044",
       "level": "year4",
       "topic": "food",
       "imageId": "img682",
@@ -9492,14 +10370,14 @@
           ],
           "wrong": [
             {
-              "text": "because exercise gives the body energy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "both arms",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because exercise gives the body energy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -9523,14 +10401,14 @@
           ],
           "wrong": [
             {
+              "text": "because exercise gives the body energy",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         },
@@ -9554,7 +10432,7 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "active",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -9596,10 +10474,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 67
+      "order": 75
     },
     {
-      "id": "st_year4_food_053",
+      "id": "st_year4_food_061",
       "level": "year4",
       "topic": "food",
       "imageId": "img686",
@@ -9706,14 +10584,13 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because the ice is very cold",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "on the table",
-              "reason": "question",
-              "answers": "where"
+              "text": "through a straw",
+              "reason": "question"
             }
           ]
         },
@@ -9737,14 +10614,13 @@
           ],
           "wrong": [
             {
-              "text": "because the ice is very cold",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "on the table",
-              "reason": "question",
-              "answers": "where"
+              "text": "through a straw",
+              "reason": "question"
             }
           ]
         },
@@ -9804,8 +10680,9 @@
               "answers": "how"
             },
             {
-              "text": "through a straw",
-              "reason": "question"
+              "text": "on the table",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -9834,9 +10711,9 @@
               "answers": "how"
             },
             {
-              "text": "the lemonade",
+              "text": "tall",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -9872,7 +10749,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 68
+      "order": 76
     }
   ]
 }

@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_ancient_egypt.json",
   "tasks": [
     {
-      "id": "st_year4_ancient_egypt_006",
+      "id": "st_year4_ancient_egypt_013",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img627",
@@ -185,14 +185,13 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because it stores fat for energy",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "across the sand",
+              "reason": "question"
             }
           ]
         }
@@ -231,7 +230,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_ancient_egypt_011",
+      "id": "st_year4_ancient_egypt_018",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img628",
@@ -279,9 +278,8 @@
           ],
           "wrong": [
             {
-              "text": "brightly",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the stone",
+              "reason": "question"
             },
             {
               "text": "safely",
@@ -325,7 +323,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_ancient_egypt_018",
+      "id": "st_year4_ancient_egypt_025",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img630",
@@ -373,13 +371,13 @@
           ],
           "wrong": [
             {
-              "text": "because the hot sand tires their feet",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "near the pyramids",
               "reason": "question"
+            },
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -418,7 +416,7 @@
       "order": 3
     },
     {
-      "id": "st_year4_ancient_egypt_022",
+      "id": "st_year4_ancient_egypt_029",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img631",
@@ -512,7 +510,95 @@
       "order": 4
     },
     {
-      "id": "st_year4_ancient_egypt_015",
+      "id": "st_year4_ancient_egypt_005",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1096",
+      "image": "koleksigambar/basic_year4_ancient_egypt_queen.png",
+      "sourceSentenceId": "s002",
+      "original": "She is wearing a gold headdress and a white dress.",
+      "translation": {
+        "ms": "Dia memakai hiasan kepala emas dan baju gaun putih.",
+        "zh": "她戴着金色的头饰，穿着白色的连衣裙。",
+        "iba": "Iya ngena hiasan pala mas enggau gaun burak."
+      },
+      "kernel": "She is wearing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "She is wearing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a gold headdress and a white dress",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in her stone palace",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "she",
+        "determiner": null,
+        "rest": "she",
+        "headLemma": "she",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "headdress"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.2,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year4_ancient_egypt_022",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img629",
@@ -565,9 +651,9 @@
               "answers": "how"
             },
             {
-              "text": "during the dig",
+              "text": "with a torch in hand",
               "reason": "question",
-              "answers": "when"
+              "answers": "withwhat"
             }
           ]
         }
@@ -596,10 +682,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year4_ancient_egypt_030",
+      "id": "st_year4_ancient_egypt_037",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img633",
@@ -659,9 +745,8 @@
           ],
           "wrong": [
             {
-              "text": "after the long search",
-              "reason": "question",
-              "answers": "when"
+              "text": "in the tomb",
+              "reason": "question"
             },
             {
               "text": "with gold coins",
@@ -693,10 +778,10 @@
       "warnings": [
         "copula source: 'full' pinned as the complement"
       ],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year4_ancient_egypt_019",
+      "id": "st_year4_ancient_egypt_026",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img630",
@@ -750,9 +835,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because the hot sand tires their feet",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "slowly",
@@ -785,10 +870,10 @@
       "warnings": [
         "copula source: 'wonders' pinned as the complement"
       ],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year4_ancient_egypt_020",
+      "id": "st_year4_ancient_egypt_027",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img630",
@@ -842,9 +927,9 @@
           ],
           "wrong": [
             {
-              "text": "because the hot sand tires their feet",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "slowly",
@@ -877,10 +962,10 @@
       "warnings": [
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year4_ancient_egypt_017",
+      "id": "st_year4_ancient_egypt_024",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img630",
@@ -934,14 +1019,14 @@
           ],
           "wrong": [
             {
-              "text": "popular",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "two tall camels",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "happy",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -976,10 +1061,347 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'camels' as a noun"
       ],
-      "order": 9
+      "order": 10
     },
     {
-      "id": "st_year4_ancient_egypt_028",
+      "id": "st_year4_ancient_egypt_010",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1097",
+      "image": "koleksigambar/basic_year4_ancient_egypt_river_nile.png",
+      "sourceSentenceId": "s004",
+      "original": "Lots of people lived near the River Nile.",
+      "translation": {
+        "ms": "Ramai orang tinggal berhampiran Sungai Nil.",
+        "zh": "很多人住在尼罗河附近。",
+        "iba": "Mayuh orang diau semak Sungai Nil."
+      },
+      "kernel": "Lots of people lived.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Lots of people lived"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "near the River Nile",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "lots",
+        "determiner": null,
+        "rest": "lots",
+        "headLemma": "lot",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year4_ancient_egypt_004",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1096",
+      "image": "koleksigambar/basic_year4_ancient_egypt_queen.png",
+      "sourceSentenceId": "s001",
+      "original": "The queen is standing in her stone palace.",
+      "translation": {
+        "ms": "Ratu itu sedang berdiri di dalam istana batunya.",
+        "zh": "女王站在她的石头宫殿里。",
+        "iba": "Ratu nya benung berdiri dalam astana batu iya."
+      },
+      "kernel": "The queen is standing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The queen is standing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in her stone palace",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the queen",
+        "determiner": "the",
+        "rest": "queen",
+        "headLemma": "queen",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 12
+    },
+    {
+      "id": "st_year4_ancient_egypt_008",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1097",
+      "image": "koleksigambar/basic_year4_ancient_egypt_river_nile.png",
+      "sourceSentenceId": "s002",
+      "original": "Palm trees and green fields grow along its banks.",
+      "translation": {
+        "ms": "Pokok palma dan ladang hijau tumbuh di sepanjang tebingnya.",
+        "zh": "河岸两旁长着棕榈树和绿色的田地。",
+        "iba": "Kayu palma enggau umai ijau tumbuh sepanjai tebing iya."
+      },
+      "kernel": "Palm trees and green fields grow.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Palm trees and green fields grow"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "along its banks",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "palm trees",
+        "determiner": null,
+        "rest": "palm trees",
+        "headLemma": "tree",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.7,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 13
+    },
+    {
+      "id": "st_year4_ancient_egypt_007",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1097",
+      "image": "koleksigambar/basic_year4_ancient_egypt_river_nile.png",
+      "sourceSentenceId": "s001",
+      "original": "The River Nile flows through the desert in Egypt.",
+      "translation": {
+        "ms": "Sungai Nil mengalir melalui gurun di Mesir.",
+        "zh": "尼罗河流经埃及的沙漠。",
+        "iba": "Sungai Nil ngalir nengah menua kerangkang di Mesir."
+      },
+      "kernel": "The River Nile flows.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The River Nile flows"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "through the desert in Egypt",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the River Nile",
+        "determiner": "the",
+        "rest": "river Nile",
+        "headLemma": "nile",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.9,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 14
+    },
+    {
+      "id": "st_year4_ancient_egypt_035",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img633",
@@ -1027,14 +1449,14 @@
           ],
           "wrong": [
             {
-              "text": "many shiny coins",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because its lid stays open",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the ancient treasure",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1062,10 +1484,10 @@
       "warnings": [
         "subject descriptor 'treasure chest' is not the head of the kernel - dropped"
       ],
-      "order": 10
+      "order": 15
     },
     {
-      "id": "st_year4_ancient_egypt_014",
+      "id": "st_year4_ancient_egypt_021",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img629",
@@ -1121,14 +1543,14 @@
           ],
           "wrong": [
             {
-              "text": "with a torch in hand",
-              "reason": "question",
-              "answers": "withwhat"
-            },
-            {
               "text": "during the dig",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because she wants to find treasure",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -1152,14 +1574,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because she wants to find treasure",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1195,10 +1617,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 16
     },
     {
-      "id": "st_year4_ancient_egypt_033",
+      "id": "st_year4_ancient_egypt_040",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img634",
@@ -1250,8 +1672,9 @@
           ],
           "wrong": [
             {
-              "text": "on the golden sand",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "in bandages",
@@ -1279,12 +1702,11 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the golden sand",
+              "reason": "question"
             },
             {
-              "text": "on the golden sand",
+              "text": "in bandages",
               "reason": "question"
             }
           ]
@@ -1313,7 +1735,7 @@
       "warnings": [
         "copula source: 'tradition' pinned as the complement"
       ],
-      "order": 12
+      "order": 17
     },
     {
       "id": "st_year4_ancient_egypt_003",
@@ -1432,10 +1854,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 18
     },
     {
-      "id": "st_year4_ancient_egypt_023",
+      "id": "st_year4_ancient_egypt_030",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img631",
@@ -1491,14 +1913,14 @@
           ],
           "wrong": [
             {
-              "text": "a golden ring",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because he feels very clever",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a golden ring",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -1522,14 +1944,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because he feels very clever",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1566,7 +1988,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 19
     },
     {
       "id": "st_year4_ancient_egypt_002",
@@ -1694,7 +2116,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 20
     },
     {
       "id": "st_year4_ancient_egypt_001",
@@ -1816,10 +2238,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 21
     },
     {
-      "id": "st_year4_ancient_egypt_004",
+      "id": "st_year4_ancient_egypt_011",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img627",
@@ -1915,9 +2337,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "its big hump",
+              "text": "friendly",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -1944,10 +2366,127 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 22
     },
     {
       "id": "st_year4_ancient_egypt_009",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1097",
+      "image": "koleksigambar/basic_year4_ancient_egypt_river_nile.png",
+      "sourceSentenceId": "s003",
+      "original": "A small sailing boat is moving on the water.",
+      "translation": {
+        "ms": "Sebuah perahu layar kecil sedang bergerak di atas air.",
+        "zh": "一艘小帆船正在水面上行驶。",
+        "iba": "Sebuah perau layar mit benung bejalai ba atas ai."
+      },
+      "kernel": "A sailing boat is moving.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "sailing boat is moving"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "small",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the water",
+              "reason": "question"
+            },
+            {
+              "text": "along its banks",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the water",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.8,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 23
+    },
+    {
+      "id": "st_year4_ancient_egypt_016",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img628",
@@ -2013,9 +2552,8 @@
               "reason": "question"
             },
             {
-              "text": "safely",
-              "reason": "question",
-              "answers": "how"
+              "text": "beside the coins",
+              "reason": "question"
             }
           ]
         },
@@ -2073,10 +2611,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 24
     },
     {
-      "id": "st_year4_ancient_egypt_005",
+      "id": "st_year4_ancient_egypt_012",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img627",
@@ -2132,9 +2670,9 @@
               "reason": "question"
             },
             {
-              "text": "because it stores fat for energy",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -2158,14 +2696,14 @@
           ],
           "wrong": [
             {
-              "text": "brown",
+              "text": "proudly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "because it stores fat for energy",
+              "text": "friendly",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         }
@@ -2202,10 +2740,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 25
     },
     {
-      "id": "st_year4_ancient_egypt_007",
+      "id": "st_year4_ancient_egypt_014",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img627",
@@ -2261,8 +2799,9 @@
               "reason": "question"
             },
             {
-              "text": "in the sandy desert",
-              "reason": "question"
+              "text": "because it stores fat for energy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2292,9 +2831,9 @@
           ],
           "wrong": [
             {
-              "text": "friendly",
+              "text": "because it stores fat for energy",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             },
             {
               "text": "its big hump",
@@ -2336,10 +2875,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 26
     },
     {
-      "id": "st_year4_ancient_egypt_029",
+      "id": "st_year4_ancient_egypt_036",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img633",
@@ -2395,9 +2934,9 @@
               "reason": "question"
             },
             {
-              "text": "after the long search",
+              "text": "brightly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -2426,9 +2965,9 @@
               "answers": "what"
             },
             {
-              "text": "many shiny coins",
+              "text": "because its lid stays open",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -2465,10 +3004,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 27
     },
     {
-      "id": "st_year4_ancient_egypt_025",
+      "id": "st_year4_ancient_egypt_032",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img632",
@@ -2568,9 +3107,9 @@
               "answers": "how"
             },
             {
-              "text": "the dark doorway",
+              "text": "because the tomb has no windows",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -2604,10 +3143,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 28
     },
     {
-      "id": "st_year4_ancient_egypt_010",
+      "id": "st_year4_ancient_egypt_017",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img628",
@@ -2659,14 +3198,14 @@
           ],
           "wrong": [
             {
-              "text": "because the treasure stays hidden",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the shiny gold coins",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because the treasure stays hidden",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2731,10 +3270,122 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 29
     },
     {
-      "id": "st_year4_ancient_egypt_026",
+      "id": "st_year4_ancient_egypt_006",
+      "level": "year4",
+      "topic": "ancient_egypt",
+      "imageId": "img1096",
+      "image": "koleksigambar/basic_year4_ancient_egypt_queen.png",
+      "sourceSentenceId": "s004",
+      "original": "The Egyptians built pyramids for their kings and queens.",
+      "translation": {
+        "ms": "Orang Mesir membina piramid untuk raja dan ratu mereka.",
+        "zh": "埃及人为他们的国王和王后建造金字塔。",
+        "iba": "Orang Mesir ngaga piramid kena raja enggau ratu sida."
+      },
+      "kernel": "The Egyptians built.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The Egyptians built"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "pyramids",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in her stone palace",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "forwhom",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "For whom?",
+            "ms": "Untuk siapa?",
+            "zh": "为了谁？",
+            "iba": "Ke sapa?"
+          },
+          "options": [
+            {
+              "text": "for their kings and queens",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the Egyptians",
+        "determiner": "the",
+        "rest": "egyptians",
+        "headLemma": "egyptians",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "pyramid"
+      },
+      "skills": [
+        "what",
+        "forwhom"
+      ],
+      "stage": 7,
+      "difficulty": 7.7,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 4.3,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 30
+    },
+    {
+      "id": "st_year4_ancient_egypt_033",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img632",
@@ -2786,12 +3437,12 @@
           ],
           "wrong": [
             {
-              "text": "because the tomb has no windows",
+              "text": "softly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "softly",
+              "text": "warmly",
               "reason": "question",
               "answers": "how"
             }
@@ -2849,10 +3500,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 31
     },
     {
-      "id": "st_year4_ancient_egypt_032",
+      "id": "st_year4_ancient_egypt_039",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img634",
@@ -2945,8 +3596,9 @@
               "reason": "question"
             },
             {
-              "text": "on the golden sand",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2974,9 +3626,8 @@
               "reason": "question"
             },
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the golden sand",
+              "reason": "question"
             }
           ]
         },
@@ -3000,14 +3651,14 @@
           ],
           "wrong": [
             {
-              "text": "a mummy figure",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
-              "text": "important",
+              "text": "Egyptian",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "a white mummy",
+              "reason": "question",
+              "answers": "whom"
             }
           ]
         }
@@ -3040,10 +3691,10 @@
       "warnings": [
         "4 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 32
     },
     {
-      "id": "st_year4_ancient_egypt_013",
+      "id": "st_year4_ancient_egypt_020",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img629",
@@ -3100,9 +3751,9 @@
               "answers": "withwhat"
             },
             {
-              "text": "slowly",
+              "text": "because she wants to find treasure",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3126,14 +3777,14 @@
           ],
           "wrong": [
             {
-              "text": "because she wants to find treasure",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the heavy stone door",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because she wants to find treasure",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -3170,10 +3821,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 33
     },
     {
-      "id": "st_year4_ancient_egypt_034",
+      "id": "st_year4_ancient_egypt_041",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img634",
@@ -3402,10 +4053,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 27
+      "order": 34
     },
     {
-      "id": "st_year4_ancient_egypt_024",
+      "id": "st_year4_ancient_egypt_031",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img631",
@@ -3477,14 +4128,14 @@
           ],
           "wrong": [
             {
-              "text": "because he feels very clever",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because he feels very clever",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3514,14 +4165,14 @@
           ],
           "wrong": [
             {
-              "text": "because he feels very clever",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "a golden ring",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because he feels very clever",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3545,14 +4196,14 @@
           ],
           "wrong": [
             {
-              "text": "because he feels very clever",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because he feels very clever",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3582,14 +4233,14 @@
           ],
           "wrong": [
             {
-              "text": "because he feels very clever",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "a golden ring",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because he feels very clever",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3613,14 +4264,14 @@
           ],
           "wrong": [
             {
-              "text": "sneaky",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "sneaky",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -3655,10 +4306,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 28
+      "order": 35
     },
     {
-      "id": "st_year4_ancient_egypt_012",
+      "id": "st_year4_ancient_egypt_019",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img628",
@@ -3765,9 +4416,9 @@
           ],
           "wrong": [
             {
-              "text": "because the treasure stays hidden",
+              "text": "safely",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "on the stone",
@@ -3795,13 +4446,14 @@
           ],
           "wrong": [
             {
-              "text": "safely",
+              "text": "because the treasure stays hidden",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "beside the coins",
-              "reason": "question"
+              "text": "brightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3825,14 +4477,14 @@
           ],
           "wrong": [
             {
-              "text": "because the treasure stays hidden",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the shiny gold coins",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because the treasure stays hidden",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3856,13 +4508,14 @@
           ],
           "wrong": [
             {
-              "text": "because the treasure stays hidden",
+              "text": "safely",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "beside the coins",
-              "reason": "question"
+              "text": "brightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3886,9 +4539,9 @@
           ],
           "wrong": [
             {
-              "text": "safely",
+              "text": "the shiny gold coins",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "small",
@@ -3928,10 +4581,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 29
+      "order": 36
     },
     {
-      "id": "st_year4_ancient_egypt_008",
+      "id": "st_year4_ancient_egypt_015",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img627",
@@ -4098,14 +4751,14 @@
           ],
           "wrong": [
             {
-              "text": "its big hump",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it stores fat for energy",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its big hump",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4129,12 +4782,12 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "because it stores fat for energy",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "in the sandy desert",
+              "text": "on its back",
               "reason": "question"
             }
           ]
@@ -4159,14 +4812,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
-              "text": "brown",
+              "text": "friendly",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "its big hump",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -4201,10 +4854,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 30
+      "order": 37
     },
     {
-      "id": "st_year4_ancient_egypt_031",
+      "id": "st_year4_ancient_egypt_038",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img633",
@@ -4280,9 +4933,9 @@
           ],
           "wrong": [
             {
-              "text": "because its lid stays open",
+              "text": "many shiny coins",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the ancient treasure",
@@ -4311,12 +4964,12 @@
           ],
           "wrong": [
             {
-              "text": "after the long search",
+              "text": "brightly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "with gold coins",
+              "text": "in the tomb",
               "reason": "question"
             }
           ]
@@ -4341,9 +4994,9 @@
           ],
           "wrong": [
             {
-              "text": "brightly",
+              "text": "because its lid stays open",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in the tomb",
@@ -4371,9 +5024,9 @@
           ],
           "wrong": [
             {
-              "text": "many shiny coins",
+              "text": "because its lid stays open",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the ancient treasure",
@@ -4402,12 +5055,12 @@
           ],
           "wrong": [
             {
-              "text": "brightly",
+              "text": "after the long search",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "in the tomb",
+              "text": "with gold coins",
               "reason": "question"
             }
           ]
@@ -4432,9 +5085,9 @@
           ],
           "wrong": [
             {
-              "text": "heavy",
+              "text": "brightly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "the ancient treasure",
@@ -4474,10 +5127,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 31
+      "order": 38
     },
     {
-      "id": "st_year4_ancient_egypt_016",
+      "id": "st_year4_ancient_egypt_023",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img629",
@@ -4553,14 +5206,14 @@
           ],
           "wrong": [
             {
-              "text": "because she wants to find treasure",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the heavy stone door",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because she wants to find treasure",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4615,9 +5268,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "during the dig",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "with a torch in hand",
@@ -4708,14 +5361,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "the heavy stone door",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "brave",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -4750,10 +5403,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 32
+      "order": 39
     },
     {
-      "id": "st_year4_ancient_egypt_021",
+      "id": "st_year4_ancient_egypt_028",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img630",
@@ -4829,9 +5482,9 @@
           ],
           "wrong": [
             {
-              "text": "two tall camels",
+              "text": "because the hot sand tires their feet",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a memorable desert adventure",
@@ -4860,9 +5513,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because the hot sand tires their feet",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "near the pyramids",
@@ -4890,9 +5543,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "near the pyramids",
@@ -4920,9 +5573,9 @@
           ],
           "wrong": [
             {
-              "text": "because the hot sand tires their feet",
+              "text": "two tall camels",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a memorable desert adventure",
@@ -4951,9 +5604,9 @@
           ],
           "wrong": [
             {
-              "text": "because the hot sand tires their feet",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "near the pyramids",
@@ -4981,12 +5634,12 @@
           ],
           "wrong": [
             {
-              "text": "happy",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "ancient",
+              "text": "popular",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5023,10 +5676,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 33
+      "order": 40
     },
     {
-      "id": "st_year4_ancient_egypt_027",
+      "id": "st_year4_ancient_egypt_034",
       "level": "year4",
       "topic": "ancient_egypt",
       "imageId": "img632",
@@ -5138,9 +5791,8 @@
               "answers": "how"
             },
             {
-              "text": "softly",
-              "reason": "question",
-              "answers": "how"
+              "text": "inside the burial chamber",
+              "reason": "question"
             }
           ]
         },
@@ -5301,7 +5953,7 @@
         "participial describer 'burning' - check it is not half of a compound noun (burning torches)",
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 34
+      "order": 41
     }
   ]
 }

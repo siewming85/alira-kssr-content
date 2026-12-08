@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_sports.json",
   "tasks": [
     {
-      "id": "st_year4_sports_021",
+      "id": "st_year4_sports_023",
       "level": "year4",
       "topic": "sports",
       "imageId": "img759",
@@ -185,13 +185,14 @@
           ],
           "wrong": [
             {
-              "text": "because the shuttlecock is coming",
+              "text": "after school",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
-              "text": "over the net",
-              "reason": "question"
+              "text": "on the court",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -230,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_sports_034",
+      "id": "st_year4_sports_036",
       "level": "year4",
       "topic": "sports",
       "imageId": "img762",
@@ -278,14 +279,14 @@
           ],
           "wrong": [
             {
+              "text": "during sports day",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "easily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because he trains very hard",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -495,7 +496,7 @@
       "order": 4
     },
     {
-      "id": "st_year4_sports_054",
+      "id": "st_year4_sports_056",
       "level": "year4",
       "topic": "sports",
       "imageId": "img767",
@@ -548,9 +549,9 @@
               "answers": "why"
             },
             {
-              "text": "on a sports field",
+              "text": "firmly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         }
@@ -672,7 +673,7 @@
       "order": 6
     },
     {
-      "id": "st_year4_sports_041",
+      "id": "st_year4_sports_043",
       "level": "year4",
       "topic": "sports",
       "imageId": "img764",
@@ -720,12 +721,12 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "bravely",
               "reason": "question",
               "answers": "how"
             },
             {
-              "text": "bravely",
+              "text": "carefully",
               "reason": "question",
               "answers": "how"
             }
@@ -764,6 +765,86 @@
       },
       "warnings": [],
       "order": 7
+    },
+    {
+      "id": "st_year4_sports_020",
+      "level": "year4",
+      "topic": "sports",
+      "imageId": "img1110",
+      "image": "koleksigambar/basic_year4_sports_zorbing.png",
+      "sourceSentenceId": "s003",
+      "original": "Zorbing is an exciting sport.",
+      "translation": {
+        "ms": "Zorbing ialah sukan yang mengujakan.",
+        "zh": "悠波球是一项令人兴奋的运动。",
+        "iba": "Zorbing tu sukan ti ngasuh ati gaga."
+      },
+      "kernel": "Zorbing is a sport.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Zorbing is a"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "sport."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "exciting",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "inside a giant ball",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'sport' pinned as the complement"
+      ],
+      "order": 8
     },
     {
       "id": "st_year4_sports_001",
@@ -843,7 +924,7 @@
       "warnings": [
         "copula source: 'sport' pinned as the complement"
       ],
-      "order": 8
+      "order": 9
     },
     {
       "id": "st_year4_sports_014",
@@ -922,7 +1003,7 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 10
     },
     {
       "id": "st_year4_sports_013",
@@ -1003,10 +1084,10 @@
       "warnings": [
         "copula source: 'player' pinned as the complement"
       ],
-      "order": 10
+      "order": 11
     },
     {
-      "id": "st_year4_sports_055",
+      "id": "st_year4_sports_057",
       "level": "year4",
       "topic": "sports",
       "imageId": "img767",
@@ -1060,9 +1141,9 @@
           ],
           "wrong": [
             {
-              "text": "during the sports meet",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "firmly",
@@ -1095,10 +1176,10 @@
       "warnings": [
         "copula source: 'event' pinned as the complement"
       ],
-      "order": 11
+      "order": 12
     },
     {
-      "id": "st_year4_sports_050",
+      "id": "st_year4_sports_052",
       "level": "year4",
       "topic": "sports",
       "imageId": "img766",
@@ -1187,7 +1268,7 @@
       "warnings": [
         "copula source: 'moment' pinned as the complement"
       ],
-      "order": 12
+      "order": 13
     },
     {
       "id": "st_year4_sports_016",
@@ -1271,10 +1352,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 14
     },
     {
-      "id": "st_year4_sports_042",
+      "id": "st_year4_sports_044",
       "level": "year4",
       "topic": "sports",
       "imageId": "img764",
@@ -1322,9 +1403,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "bravely",
@@ -1358,7 +1439,7 @@
         "participial describer 'shining' - check it is not half of a compound noun (shining trophy)",
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'waits' as a noun"
       ],
-      "order": 14
+      "order": 15
     },
     {
       "id": "st_year4_sports_004",
@@ -1451,10 +1532,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'races' as a noun"
       ],
-      "order": 15
+      "order": 16
     },
     {
-      "id": "st_year4_sports_024",
+      "id": "st_year4_sports_026",
       "level": "year4",
       "topic": "sports",
       "imageId": "img760",
@@ -1502,7 +1583,7 @@
           ],
           "wrong": [
             {
-              "text": "her trophy",
+              "text": "a golden trophy",
               "reason": "question",
               "answers": "what"
             },
@@ -1542,10 +1623,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 16
+      "order": 17
     },
     {
-      "id": "st_year4_sports_027",
+      "id": "st_year4_sports_029",
       "level": "year4",
       "topic": "sports",
       "imageId": "img761",
@@ -1593,14 +1674,14 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "the ropes",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "physical",
+              "text": "tightly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -1635,10 +1716,98 @@
       "warnings": [
         "possible phrasal-verb particle: 'up'"
       ],
-      "order": 17
+      "order": 18
     },
     {
-      "id": "st_year4_sports_031",
+      "id": "st_year4_sports_019",
+      "level": "year4",
+      "topic": "sports",
+      "imageId": "img1110",
+      "image": "koleksigambar/basic_year4_sports_zorbing.png",
+      "sourceSentenceId": "s001",
+      "original": "The child is rolling down the hill inside a giant ball.",
+      "translation": {
+        "ms": "Kanak-kanak itu sedang bergolek menuruni bukit di dalam bola gergasi.",
+        "zh": "孩子在一个巨大的球里从山坡上滚下来。",
+        "iba": "Anak mit nya benung beguling nurun bukit dalam bola ti besai amat."
+      },
+      "kernel": "The child is rolling down the hill.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child is rolling down the hill"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "inside a giant ball",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "exciting",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 6.2,
+      "difficultyParts": {
+        "kernel": 1.4,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [
+        "possible phrasal-verb particle: 'down'"
+      ],
+      "order": 19
+    },
+    {
+      "id": "st_year4_sports_033",
       "level": "year4",
       "topic": "sports",
       "imageId": "img762",
@@ -1686,14 +1855,14 @@
           ],
           "wrong": [
             {
-              "text": "brave",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "safely",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "brave",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1737,10 +1906,10 @@
         "slot dropped - would split the word at 'child jumps mid-air over th'",
         "slot dropped - answer has no word in it: '-'"
       ],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year4_sports_049",
+      "id": "st_year4_sports_051",
       "level": "year4",
       "topic": "sports",
       "imageId": "img766",
@@ -1823,7 +1992,7 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 19
+      "order": 21
     },
     {
       "id": "st_year4_sports_017",
@@ -1914,10 +2083,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year4_sports_047",
+      "id": "st_year4_sports_049",
       "level": "year4",
       "topic": "sports",
       "imageId": "img765",
@@ -1965,7 +2134,7 @@
           ],
           "wrong": [
             {
-              "text": "the white ribbon",
+              "text": "the race",
               "reason": "question",
               "answers": "what"
             },
@@ -2005,10 +2174,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 21
+      "order": 23
     },
     {
-      "id": "st_year4_sports_033",
+      "id": "st_year4_sports_035",
       "level": "year4",
       "topic": "sports",
       "imageId": "img762",
@@ -2065,9 +2234,8 @@
               "answers": "how"
             },
             {
-              "text": "during sports day",
-              "reason": "question",
-              "answers": "when"
+              "text": "on the soft mat",
+              "reason": "question"
             }
           ]
         },
@@ -2091,8 +2259,9 @@
           ],
           "wrong": [
             {
-              "text": "on the soft mat",
-              "reason": "question"
+              "text": "easily",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "during sports day",
@@ -2125,10 +2294,10 @@
       "warnings": [
         "copula source: 'event' pinned as the complement"
       ],
-      "order": 22
+      "order": 24
     },
     {
-      "id": "st_year4_sports_046",
+      "id": "st_year4_sports_048",
       "level": "year4",
       "topic": "sports",
       "imageId": "img765",
@@ -2189,8 +2358,9 @@
               "answers": "where"
             },
             {
-              "text": "with excitement and energy",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2214,13 +2384,14 @@
           ],
           "wrong": [
             {
-              "text": "with excitement and energy",
-              "reason": "question"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "during sports day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -2250,10 +2421,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 25
     },
     {
-      "id": "st_year4_sports_029",
+      "id": "st_year4_sports_031",
       "level": "year4",
       "topic": "sports",
       "imageId": "img761",
@@ -2305,12 +2476,11 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
-              "reason": "question",
-              "answers": "how"
+              "text": "above the green grass",
+              "reason": "question"
             },
             {
-              "text": "quickly",
+              "text": "tightly",
               "reason": "question",
               "answers": "how"
             }
@@ -2336,13 +2506,13 @@
           ],
           "wrong": [
             {
+              "text": "on a sports course",
+              "reason": "question"
+            },
+            {
               "text": "tightly",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "on a sports course",
-              "reason": "question"
             }
           ]
         }
@@ -2370,7 +2540,7 @@
       "warnings": [
         "copula source: 'challenge' pinned as the complement"
       ],
-      "order": 24
+      "order": 26
     },
     {
       "id": "st_year4_sports_003",
@@ -2481,7 +2651,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 27
     },
     {
       "id": "st_year4_sports_006",
@@ -2615,7 +2785,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 28
     },
     {
       "id": "st_year4_sports_007",
@@ -2739,7 +2909,7 @@
       "warnings": [
         "participial describer 'racing' - check it is not half of a compound noun (racing bicycle)"
       ],
-      "order": 27
+      "order": 29
     },
     {
       "id": "st_year4_sports_018",
@@ -2864,7 +3034,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 30
     },
     {
       "id": "st_year4_sports_008",
@@ -2984,10 +3154,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'kneepads' as a noun"
       ],
-      "order": 29
+      "order": 31
     },
     {
-      "id": "st_year4_sports_045",
+      "id": "st_year4_sports_047",
       "level": "year4",
       "topic": "sports",
       "imageId": "img765",
@@ -3044,8 +3214,9 @@
               "answers": "where"
             },
             {
-              "text": "with excitement and energy",
-              "reason": "question"
+              "text": "because he wins the race",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3074,7 +3245,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "the white ribbon",
+              "text": "the race",
               "reason": "question",
               "answers": "what"
             }
@@ -3103,10 +3274,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 32
     },
     {
-      "id": "st_year4_sports_020",
+      "id": "st_year4_sports_022",
       "level": "year4",
       "topic": "sports",
       "imageId": "img759",
@@ -3162,9 +3333,9 @@
               "reason": "question"
             },
             {
-              "text": "after school",
+              "text": "because the shuttlecock is coming",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -3193,9 +3364,9 @@
               "answers": "what"
             },
             {
-              "text": "quickly",
+              "text": "a red racket",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -3232,10 +3403,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 33
     },
     {
-      "id": "st_year4_sports_038",
+      "id": "st_year4_sports_040",
       "level": "year4",
       "topic": "sports",
       "imageId": "img763",
@@ -3287,12 +3458,12 @@
           ],
           "wrong": [
             {
-              "text": "a black puck",
+              "text": "the puck",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "the puck",
+              "text": "a black puck",
               "reason": "question",
               "answers": "what"
             }
@@ -3329,9 +3500,9 @@
               "answers": "how"
             },
             {
-              "text": "a black puck",
+              "text": "during the match",
               "reason": "question",
-              "answers": "what"
+              "answers": "when"
             }
           ]
         }
@@ -3365,10 +3536,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 34
     },
     {
-      "id": "st_year4_sports_019",
+      "id": "st_year4_sports_021",
       "level": "year4",
       "topic": "sports",
       "imageId": "img759",
@@ -3425,9 +3596,9 @@
               "answers": "where"
             },
             {
-              "text": "quickly",
+              "text": "because the shuttlecock is coming",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3495,10 +3666,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 35
     },
     {
-      "id": "st_year4_sports_032",
+      "id": "st_year4_sports_034",
       "level": "year4",
       "topic": "sports",
       "imageId": "img762",
@@ -3598,9 +3769,9 @@
               "answers": "how"
             },
             {
-              "text": "the yellow bar",
+              "text": "young",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3634,7 +3805,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 36
     },
     {
       "id": "st_year4_sports_012",
@@ -3759,10 +3930,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 37
     },
     {
-      "id": "st_year4_sports_036",
+      "id": "st_year4_sports_038",
       "level": "year4",
       "topic": "sports",
       "imageId": "img763",
@@ -3844,14 +4015,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "a black puck",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -3888,10 +4059,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 38
     },
     {
-      "id": "st_year4_sports_052",
+      "id": "st_year4_sports_054",
       "level": "year4",
       "topic": "sports",
       "imageId": "img767",
@@ -3948,9 +4119,9 @@
               "answers": "where"
             },
             {
-              "text": "carefully",
+              "text": "because a good throw needs steady hands",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -4024,7 +4195,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 37
+      "order": 39
     },
     {
       "id": "st_year4_sports_002",
@@ -4168,7 +4339,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 40
     },
     {
       "id": "st_year4_sports_015",
@@ -4297,10 +4468,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 41
     },
     {
-      "id": "st_year4_sports_037",
+      "id": "st_year4_sports_039",
       "level": "year4",
       "topic": "sports",
       "imageId": "img763",
@@ -4357,7 +4528,7 @@
               "answers": "withwhat"
             },
             {
-              "text": "across the ice",
+              "text": "on the rink",
               "reason": "question"
             }
           ]
@@ -4426,10 +4597,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 42
     },
     {
-      "id": "st_year4_sports_025",
+      "id": "st_year4_sports_027",
       "level": "year4",
       "topic": "sports",
       "imageId": "img760",
@@ -4486,9 +4657,9 @@
               "answers": "when"
             },
             {
-              "text": "proudly",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -4517,7 +4688,7 @@
               "answers": "what"
             },
             {
-              "text": "her trophy",
+              "text": "a golden trophy",
               "reason": "question",
               "answers": "what"
             }
@@ -4556,10 +4727,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 43
     },
     {
-      "id": "st_year4_sports_040",
+      "id": "st_year4_sports_042",
       "level": "year4",
       "topic": "sports",
       "imageId": "img764",
@@ -4611,7 +4782,7 @@
           ],
           "wrong": [
             {
-              "text": "a long yellow javelin",
+              "text": "all her strength",
               "reason": "question",
               "answers": "what"
             },
@@ -4642,12 +4813,12 @@
           ],
           "wrong": [
             {
-              "text": "all her strength",
+              "text": "a long yellow javelin",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "a long yellow javelin",
+              "text": "all her strength",
               "reason": "question",
               "answers": "what"
             }
@@ -4683,10 +4854,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 42
+      "order": 44
     },
     {
-      "id": "st_year4_sports_053",
+      "id": "st_year4_sports_055",
       "level": "year4",
       "topic": "sports",
       "imageId": "img767",
@@ -4810,10 +4981,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 43
+      "order": 45
     },
     {
-      "id": "st_year4_sports_023",
+      "id": "st_year4_sports_025",
       "level": "year4",
       "topic": "sports",
       "imageId": "img760",
@@ -4910,12 +5081,14 @@
           ],
           "wrong": [
             {
-              "text": "above her head",
-              "reason": "question"
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "on the podium",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -4939,14 +5112,14 @@
           ],
           "wrong": [
             {
-              "text": "her trophy",
+              "text": "proudly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "proud",
+              "text": "this victory",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -4984,10 +5157,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 44
+      "order": 46
     },
     {
-      "id": "st_year4_sports_043",
+      "id": "st_year4_sports_045",
       "level": "year4",
       "topic": "sports",
       "imageId": "img764",
@@ -5052,9 +5225,9 @@
               "answers": "where"
             },
             {
-              "text": "bravely",
+              "text": "because she wants to win",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -5083,9 +5256,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "on a sunny day",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -5114,7 +5287,7 @@
               "answers": "why"
             },
             {
-              "text": "all her strength",
+              "text": "a long yellow javelin",
               "reason": "question",
               "answers": "what"
             }
@@ -5146,10 +5319,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'practises' as a noun"
       ],
-      "order": 45
+      "order": 47
     },
     {
-      "id": "st_year4_sports_030",
+      "id": "st_year4_sports_032",
       "level": "year4",
       "topic": "sports",
       "imageId": "img761",
@@ -5222,7 +5395,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "fun",
+              "text": "physical",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5277,8 +5450,9 @@
           ],
           "wrong": [
             {
-              "text": "above the green grass",
-              "reason": "question"
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "on a sports course",
@@ -5306,13 +5480,13 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
-              "reason": "question",
-              "answers": "how"
+              "text": "above the green grass",
+              "reason": "question"
             },
             {
-              "text": "on a sports course",
-              "reason": "question"
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -5383,7 +5557,7 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 46
+      "order": 48
     },
     {
       "id": "st_year4_sports_005",
@@ -5503,10 +5677,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 47
+      "order": 49
     },
     {
-      "id": "st_year4_sports_028",
+      "id": "st_year4_sports_030",
       "level": "year4",
       "topic": "sports",
       "imageId": "img761",
@@ -5680,10 +5854,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 48
+      "order": 50
     },
     {
-      "id": "st_year4_sports_022",
+      "id": "st_year4_sports_024",
       "level": "year4",
       "topic": "sports",
       "imageId": "img759",
@@ -5759,9 +5933,9 @@
           ],
           "wrong": [
             {
-              "text": "because the shuttlecock is coming",
+              "text": "a red racket",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a shuttlecock",
@@ -5790,9 +5964,9 @@
           ],
           "wrong": [
             {
-              "text": "after school",
+              "text": "because the shuttlecock is coming",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "on the court",
@@ -5821,9 +5995,9 @@
           ],
           "wrong": [
             {
-              "text": "because the shuttlecock is coming",
+              "text": "after school",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "on the court",
@@ -5857,7 +6031,7 @@
               "answers": "why"
             },
             {
-              "text": "a shuttlecock",
+              "text": "his racket",
               "reason": "question",
               "answers": "what"
             }
@@ -5883,9 +6057,9 @@
           ],
           "wrong": [
             {
-              "text": "quickly",
+              "text": "because the shuttlecock is coming",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "over the net",
@@ -5913,12 +6087,12 @@
           ],
           "wrong": [
             {
-              "text": "a red racket",
+              "text": "active",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "his racket",
+              "text": "a shuttlecock",
               "reason": "question",
               "answers": "what"
             }
@@ -5955,10 +6129,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 49
+      "order": 51
     },
     {
-      "id": "st_year4_sports_051",
+      "id": "st_year4_sports_053",
       "level": "year4",
       "topic": "sports",
       "imageId": "img766",
@@ -6034,14 +6208,14 @@
           ],
           "wrong": [
             {
-              "text": "both fists",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because he scores a goal",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "both fists",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -6065,9 +6239,9 @@
           ],
           "wrong": [
             {
-              "text": "because he scores a goal",
+              "text": "during the match",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "happily",
@@ -6096,14 +6270,14 @@
           ],
           "wrong": [
             {
-              "text": "during the match",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "because he scores a goal",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -6158,14 +6332,14 @@
           ],
           "wrong": [
             {
-              "text": "during the match",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "because he scores a goal",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "during the match",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -6231,10 +6405,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 50
+      "order": 52
     },
     {
-      "id": "st_year4_sports_039",
+      "id": "st_year4_sports_041",
       "level": "year4",
       "topic": "sports",
       "imageId": "img763",
@@ -6346,8 +6520,9 @@
               "answers": "how"
             },
             {
-              "text": "across the ice",
-              "reason": "question"
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -6376,8 +6551,9 @@
               "answers": "why"
             },
             {
-              "text": "on the rink",
-              "reason": "question"
+              "text": "quickly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -6401,9 +6577,9 @@
           ],
           "wrong": [
             {
-              "text": "because he wants to score",
+              "text": "a black puck",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the puck",
@@ -6437,9 +6613,9 @@
               "answers": "how"
             },
             {
-              "text": "with his hockey stick",
+              "text": "quickly",
               "reason": "question",
-              "answers": "withwhat"
+              "answers": "how"
             }
           ]
         },
@@ -6463,7 +6639,7 @@
           ],
           "wrong": [
             {
-              "text": "careful",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -6505,10 +6681,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 51
+      "order": 53
     },
     {
-      "id": "st_year4_sports_035",
+      "id": "st_year4_sports_037",
       "level": "year4",
       "topic": "sports",
       "imageId": "img762",
@@ -6615,9 +6791,9 @@
           ],
           "wrong": [
             {
-              "text": "easily",
+              "text": "during sports day",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "on the soft mat",
@@ -6645,9 +6821,9 @@
           ],
           "wrong": [
             {
-              "text": "during sports day",
+              "text": "because he trains very hard",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "safely",
@@ -6737,14 +6913,14 @@
           ],
           "wrong": [
             {
-              "text": "brave",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
-              "text": "the bar",
+              "text": "the yellow bar",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "high",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -6779,10 +6955,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 52
+      "order": 54
     },
     {
-      "id": "st_year4_sports_048",
+      "id": "st_year4_sports_050",
       "level": "year4",
       "topic": "sports",
       "imageId": "img765",
@@ -6858,9 +7034,9 @@
           ],
           "wrong": [
             {
-              "text": "the white ribbon",
+              "text": "because he wins the race",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the race",
@@ -6920,9 +7096,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because he wins the race",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "on the track",
@@ -6987,9 +7163,8 @@
               "answers": "why"
             },
             {
-              "text": "on the track",
-              "reason": "question",
-              "answers": "where"
+              "text": "with excitement and energy",
+              "reason": "question"
             }
           ]
         },
@@ -7013,9 +7188,9 @@
           ],
           "wrong": [
             {
-              "text": "fast",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "fastest",
@@ -7055,10 +7230,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 53
+      "order": 55
     },
     {
-      "id": "st_year4_sports_026",
+      "id": "st_year4_sports_028",
       "level": "year4",
       "topic": "sports",
       "imageId": "img760",
@@ -7134,12 +7309,12 @@
           ],
           "wrong": [
             {
-              "text": "a golden trophy",
+              "text": "because she is the champion",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "this victory",
+              "text": "her trophy",
               "reason": "question",
               "answers": "what"
             }
@@ -7257,9 +7432,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because she is the champion",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "above her head",
@@ -7287,12 +7462,12 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "proud",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "her trophy",
+              "text": "this victory",
               "reason": "question",
               "answers": "what"
             }
@@ -7329,10 +7504,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 54
+      "order": 56
     },
     {
-      "id": "st_year4_sports_044",
+      "id": "st_year4_sports_046",
       "level": "year4",
       "topic": "sports",
       "imageId": "img764",
@@ -7408,9 +7583,9 @@
           ],
           "wrong": [
             {
-              "text": "because she wants to win",
+              "text": "a long yellow javelin",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "all her strength",
@@ -7501,9 +7676,9 @@
           ],
           "wrong": [
             {
-              "text": "because she wants to win",
+              "text": "a long yellow javelin",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "all her strength",
@@ -7532,9 +7707,9 @@
           ],
           "wrong": [
             {
-              "text": "bravely",
+              "text": "because she wants to win",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "on the track",
@@ -7563,7 +7738,7 @@
           ],
           "wrong": [
             {
-              "text": "strong",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -7605,10 +7780,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 55
+      "order": 57
     },
     {
-      "id": "st_year4_sports_056",
+      "id": "st_year4_sports_058",
       "level": "year4",
       "topic": "sports",
       "imageId": "img767",
@@ -7751,9 +7926,9 @@
               "answers": "when"
             },
             {
-              "text": "on a sports field",
+              "text": "carefully",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -7783,9 +7958,9 @@
           ],
           "wrong": [
             {
-              "text": "because a good throw needs steady hands",
+              "text": "a long javelin",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a javelin",
@@ -7819,9 +7994,9 @@
               "answers": "how"
             },
             {
-              "text": "on a sports field",
+              "text": "carefully",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -7850,9 +8025,9 @@
               "answers": "what"
             },
             {
-              "text": "a javelin",
+              "text": "carefully",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -7887,7 +8062,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 56
+      "order": 58
     }
   ]
 }

@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_celebrations.json",
   "tasks": [
     {
-      "id": "st_year4_celebrations_008",
+      "id": "st_year4_celebrations_012",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img659",
@@ -185,11 +185,11 @@
           ],
           "wrong": [
             {
-              "text": "from the grill",
+              "text": "around the smoking grill",
               "reason": "question"
             },
             {
-              "text": "around the smoking grill",
+              "text": "on the barbecue",
               "reason": "question"
             }
           ]
@@ -229,7 +229,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_celebrations_044",
+      "id": "st_year4_celebrations_048",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img668",
@@ -277,14 +277,14 @@
           ],
           "wrong": [
             {
-              "text": "because her friends are scouts too",
+              "text": "at school",
               "reason": "question",
-              "answers": "why"
+              "answers": "where"
             },
             {
-              "text": "during the school parade",
+              "text": "neatly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -323,7 +323,101 @@
       "order": 2
     },
     {
-      "id": "st_year4_celebrations_043",
+      "id": "st_year4_celebrations_001",
+      "level": "year4",
+      "topic": "celebrations",
+      "imageId": "img1102",
+      "image": "koleksigambar/basic_year4_celebrations_lunar_new_year.png",
+      "sourceSentenceId": "s001",
+      "original": "The family is having a reunion dinner together.",
+      "translation": {
+        "ms": "Keluarga itu sedang menikmati makan malam besar bersama-sama.",
+        "zh": "一家人正在一起吃团圆饭。",
+        "iba": "Kaban belayan nya benung makai lemai bekaban."
+      },
+      "kernel": "The family is having together.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The family is having"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "together."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a reunion dinner",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "above the table",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the table",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the family",
+        "determiner": "the",
+        "rest": "family",
+        "headLemma": "family",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "dinner"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.4,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year4_celebrations_047",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img668",
@@ -371,9 +465,9 @@
           ],
           "wrong": [
             {
-              "text": "because her friends are scouts too",
+              "text": "at school",
               "reason": "question",
-              "answers": "why"
+              "answers": "where"
             },
             {
               "text": "during the school parade",
@@ -414,10 +508,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year4_celebrations_040",
+      "id": "st_year4_celebrations_044",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img667",
@@ -470,9 +564,8 @@
               "answers": "how"
             },
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
+              "text": "at the crowd",
+              "reason": "question"
             }
           ]
         }
@@ -508,10 +601,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year4_celebrations_011",
+      "id": "st_year4_celebrations_015",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img660",
@@ -559,14 +652,14 @@
           ],
           "wrong": [
             {
+              "text": "because the guests will arrive soon",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "before the party",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -602,10 +695,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year4_celebrations_014",
+      "id": "st_year4_celebrations_018",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img661",
@@ -653,14 +746,14 @@
           ],
           "wrong": [
             {
-              "text": "because the show has started",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "during the school concert",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because the show has started",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -696,10 +789,104 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year4_celebrations_021",
+      "id": "st_year4_celebrations_004",
+      "level": "year4",
+      "topic": "celebrations",
+      "imageId": "img1102",
+      "image": "koleksigambar/basic_year4_celebrations_lunar_new_year.png",
+      "sourceSentenceId": "s004",
+      "original": "We are going to decorate the house for Lunar New Year.",
+      "translation": {
+        "ms": "Kami akan menghias rumah untuk Tahun Baharu Cina.",
+        "zh": "我们要为农历新年装饰房子。",
+        "iba": "Kami deka ngias rumah kena Taun Baru Cina."
+      },
+      "kernel": "We are going to decorate.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We are going to decorate"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the house for Lunar New Year",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "above the table",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the table",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": null
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.3,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 8
+    },
+    {
+      "id": "st_year4_celebrations_025",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img662",
@@ -753,13 +940,13 @@
           ],
           "wrong": [
             {
-              "text": "with colourful light",
-              "reason": "question"
-            },
-            {
-              "text": "happily",
+              "text": "excitedly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "with colourful light",
+              "reason": "question"
             }
           ]
         }
@@ -787,10 +974,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 7
+      "order": 9
     },
     {
-      "id": "st_year4_celebrations_038",
+      "id": "st_year4_celebrations_042",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img666",
@@ -834,13 +1021,14 @@
           ],
           "wrong": [
             {
-              "text": "during the costume parade",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "at the parade",
-              "reason": "question"
+              "text": "brightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -866,10 +1054,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 10
     },
     {
-      "id": "st_year4_celebrations_016",
+      "id": "st_year4_celebrations_020",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img661",
@@ -918,7 +1106,7 @@
               "answers": "why"
             },
             {
-              "text": "during celebrations",
+              "text": "during the school concert",
               "reason": "question",
               "answers": "when"
             }
@@ -946,10 +1134,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 11
     },
     {
-      "id": "st_year4_celebrations_049",
+      "id": "st_year4_celebrations_053",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img670",
@@ -1032,10 +1220,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year4_celebrations_028",
+      "id": "st_year4_celebrations_032",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img664",
@@ -1089,13 +1277,14 @@
           ],
           "wrong": [
             {
-              "text": "because they must cook evenly",
+              "text": "during special celebrations",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
-              "text": "from the grill",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1123,10 +1312,10 @@
       "warnings": [
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year4_celebrations_012",
+      "id": "st_year4_celebrations_016",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img660",
@@ -1180,14 +1369,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because the guests will arrive soon",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "before the party",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -1215,10 +1404,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year4_celebrations_033",
+      "id": "st_year4_celebrations_037",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img665",
@@ -1272,13 +1461,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "before the party",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "on top",
-              "reason": "question"
             }
           ]
         }
@@ -1306,10 +1496,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year4_celebrations_023",
+      "id": "st_year4_celebrations_027",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img663",
@@ -1393,10 +1583,10 @@
       "warnings": [
         "copula source: 'tradition' pinned as the complement"
       ],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year4_celebrations_047",
+      "id": "st_year4_celebrations_051",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img669",
@@ -1444,14 +1634,14 @@
           ],
           "wrong": [
             {
-              "text": "because her family celebrates tonight",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the red clock",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because her family celebrates tonight",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1484,10 +1674,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year4_celebrations_007",
+      "id": "st_year4_celebrations_011",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img659",
@@ -1547,12 +1737,12 @@
           ],
           "wrong": [
             {
-              "text": "happy",
+              "text": "at the weekend",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "when"
             },
             {
-              "text": "hungry",
+              "text": "happy",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1587,10 +1777,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year4_celebrations_006",
+      "id": "st_year4_celebrations_010",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img659",
@@ -1638,14 +1828,14 @@
           ],
           "wrong": [
             {
-              "text": "happy",
+              "text": "hungry",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "at the weekend",
+              "text": "an outdoor barbecue",
               "reason": "question",
-              "answers": "when"
+              "answers": "what"
             }
           ]
         }
@@ -1678,10 +1868,101 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year4_celebrations_026",
+      "id": "st_year4_celebrations_003",
+      "level": "year4",
+      "topic": "celebrations",
+      "imageId": "img1102",
+      "image": "koleksigambar/basic_year4_celebrations_lunar_new_year.png",
+      "sourceSentenceId": "s003",
+      "original": "A bowl of mandarin oranges sits on the table.",
+      "translation": {
+        "ms": "Semangkuk limau mandarin terletak di atas meja.",
+        "zh": "桌上放着一碗柑橘。",
+        "iba": "Semangkuk limau mandarin bisi ba atas mija."
+      },
+      "kernel": "A bowl of mandarin oranges sits.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A bowl of mandarin oranges sits"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the table",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a reunion dinner",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "red",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a bowl",
+        "determiner": "a",
+        "rest": "bowl",
+        "headLemma": "bowl",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.7,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 20
+    },
+    {
+      "id": "st_year4_celebrations_030",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img664",
@@ -1729,14 +2010,14 @@
           ],
           "wrong": [
             {
-              "text": "fun",
+              "text": "during special celebrations",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "when"
             },
             {
-              "text": "the juicy sausages",
+              "text": "because they must cook evenly",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -1769,10 +2050,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 18
+      "order": 21
     },
     {
-      "id": "st_year4_celebrations_015",
+      "id": "st_year4_celebrations_019",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img661",
@@ -1820,14 +2101,14 @@
           ],
           "wrong": [
             {
-              "text": "a small drum",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the show has started",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a small drum",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1855,10 +2136,10 @@
       "warnings": [
         "copula source: 'fun' pinned as the complement"
       ],
-      "order": 19
+      "order": 22
     },
     {
-      "id": "st_year4_celebrations_019",
+      "id": "st_year4_celebrations_023",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img662",
@@ -1941,10 +2222,10 @@
       "warnings": [
         "subject descriptor 'sky' is not the head of the kernel - dropped"
       ],
-      "order": 20
+      "order": 23
     },
     {
-      "id": "st_year4_celebrations_027",
+      "id": "st_year4_celebrations_031",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img664",
@@ -1992,14 +2273,14 @@
           ],
           "wrong": [
             {
-              "text": "the juicy sausages",
+              "text": "fun",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "carefully",
+              "text": "during special celebrations",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -2032,10 +2313,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 21
+      "order": 24
     },
     {
-      "id": "st_year4_celebrations_036",
+      "id": "st_year4_celebrations_040",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img666",
@@ -2091,14 +2372,13 @@
           ],
           "wrong": [
             {
-              "text": "during the costume parade",
+              "text": "because she enjoys dressing up",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "brightly",
-              "reason": "question",
-              "answers": "how"
+              "text": "at the parade",
+              "reason": "question"
             }
           ]
         },
@@ -2122,14 +2402,14 @@
           ],
           "wrong": [
             {
-              "text": "because she enjoys dressing up",
+              "text": "brightly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "during the costume parade",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -2159,10 +2439,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 25
     },
     {
-      "id": "st_year4_celebrations_024",
+      "id": "st_year4_celebrations_028",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img663",
@@ -2272,10 +2552,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 26
     },
     {
-      "id": "st_year4_celebrations_020",
+      "id": "st_year4_celebrations_024",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img662",
@@ -2332,9 +2612,9 @@
               "answers": "how"
             },
             {
-              "text": "excitedly",
+              "text": "at night",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -2363,9 +2643,9 @@
               "answers": "what"
             },
             {
-              "text": "because the festival has begun",
+              "text": "the colourful fireworks",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2402,10 +2682,130 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 27
     },
     {
-      "id": "st_year4_celebrations_041",
+      "id": "st_year4_celebrations_002",
+      "level": "year4",
+      "topic": "celebrations",
+      "imageId": "img1102",
+      "image": "koleksigambar/basic_year4_celebrations_lunar_new_year.png",
+      "sourceSentenceId": "s002",
+      "original": "Red lanterns are hanging above the table.",
+      "translation": {
+        "ms": "Tanglung merah tergantung di atas meja.",
+        "zh": "红灯笼挂在餐桌上方。",
+        "iba": "Tanglung mansau begantung ba atas mija."
+      },
+      "kernel": "Lanterns are hanging.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "lanterns are hanging"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "red",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "above the table",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the table",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "above the table",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "red",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "a reunion dinner",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.4,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 28
+    },
+    {
+      "id": "st_year4_celebrations_045",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img667",
@@ -2457,14 +2857,14 @@
           ],
           "wrong": [
             {
-              "text": "a shiny gold badge",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because she admires police officers",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a shiny gold badge",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -2529,10 +2929,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 29
     },
     {
-      "id": "st_year4_celebrations_018",
+      "id": "st_year4_celebrations_022",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img662",
@@ -2584,12 +2984,12 @@
           ],
           "wrong": [
             {
-              "text": "the colourful fireworks",
+              "text": "the fireworks",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "the fireworks",
+              "text": "the colourful fireworks",
               "reason": "question",
               "answers": "what"
             }
@@ -2626,9 +3026,9 @@
               "answers": "how"
             },
             {
-              "text": "because the festival has begun",
+              "text": "the colourful fireworks",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2662,10 +3062,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 30
     },
     {
-      "id": "st_year4_celebrations_029",
+      "id": "st_year4_celebrations_033",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img664",
@@ -2821,10 +3221,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 31
     },
     {
-      "id": "st_year4_celebrations_035",
+      "id": "st_year4_celebrations_039",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img666",
@@ -2950,10 +3350,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 32
     },
     {
-      "id": "st_year4_celebrations_037",
+      "id": "st_year4_celebrations_041",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img666",
@@ -3011,12 +3411,12 @@
           ],
           "wrong": [
             {
-              "text": "a red-cross cap",
+              "text": "because she enjoys dressing up",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "her hand",
+              "text": "a red-cross cap",
               "reason": "question",
               "answers": "what"
             }
@@ -3042,9 +3442,9 @@
           ],
           "wrong": [
             {
-              "text": "because she enjoys dressing up",
+              "text": "her hand",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a nurse costume",
@@ -3083,10 +3483,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 33
     },
     {
-      "id": "st_year4_celebrations_003",
+      "id": "st_year4_celebrations_007",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img658",
@@ -3210,10 +3610,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 34
     },
     {
-      "id": "st_year4_celebrations_009",
+      "id": "st_year4_celebrations_013",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img659",
@@ -3325,9 +3725,9 @@
               "answers": "how"
             },
             {
-              "text": "at the weekend",
+              "text": "happy",
               "reason": "question",
-              "answers": "when"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3361,10 +3761,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 35
     },
     {
-      "id": "st_year4_celebrations_031",
+      "id": "st_year4_celebrations_035",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img665",
@@ -3420,8 +3820,9 @@
               "reason": "question"
             },
             {
-              "text": "on top",
-              "reason": "question"
+              "text": "because her friend has a birthday",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3489,10 +3890,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 36
     },
     {
-      "id": "st_year4_celebrations_032",
+      "id": "st_year4_celebrations_036",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img665",
@@ -3557,9 +3958,9 @@
               "answers": "what"
             },
             {
-              "text": "a birthday cake",
+              "text": "because her friend has a birthday",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         },
@@ -3583,8 +3984,9 @@
           ],
           "wrong": [
             {
-              "text": "on top",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "with icing and candles",
@@ -3623,9 +4025,9 @@
               "answers": "how"
             },
             {
-              "text": "exciting",
+              "text": "a birthday cake",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -3663,10 +4065,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 37
     },
     {
-      "id": "st_year4_celebrations_045",
+      "id": "st_year4_celebrations_049",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img668",
@@ -3731,9 +4133,9 @@
               "answers": "what"
             },
             {
-              "text": "because her friends are scouts too",
+              "text": "a khaki uniform",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         },
@@ -3757,14 +4159,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "at school",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
-              "text": "because her friends are scouts too",
+              "text": "neatly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -3793,9 +4195,9 @@
               "answers": "how"
             },
             {
-              "text": "young",
+              "text": "many outdoor skills",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -3833,10 +4235,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 38
     },
     {
-      "id": "st_year4_celebrations_002",
+      "id": "st_year4_celebrations_006",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img658",
@@ -3902,14 +4304,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "loudly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3933,14 +4335,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because everyone loves festival music",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -3970,14 +4372,14 @@
           ],
           "wrong": [
             {
-              "text": "the colourful parade",
+              "text": "cheerful",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "proudly",
+              "text": "during this lively festival",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -4010,10 +4412,10 @@
       "warnings": [
         "participial describer 'marching' - check it is not half of a compound noun (marching band)"
       ],
-      "order": 35
+      "order": 39
     },
     {
-      "id": "st_year4_celebrations_025",
+      "id": "st_year4_celebrations_029",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img663",
@@ -4226,10 +4628,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 36
+      "order": 40
     },
     {
-      "id": "st_year4_celebrations_004",
+      "id": "st_year4_celebrations_008",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img658",
@@ -4282,9 +4684,9 @@
               "answers": "what"
             },
             {
-              "text": "loudly",
+              "text": "the colourful parade",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -4317,10 +4719,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 37
+      "order": 41
     },
     {
-      "id": "st_year4_celebrations_001",
+      "id": "st_year4_celebrations_005",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img658",
@@ -4372,14 +4774,14 @@
           ],
           "wrong": [
             {
-              "text": "because everyone loves festival music",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because everyone loves festival music",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4447,10 +4849,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 42
     },
     {
-      "id": "st_year4_celebrations_030",
+      "id": "st_year4_celebrations_034",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img664",
@@ -4553,12 +4955,12 @@
           ],
           "wrong": [
             {
-              "text": "because they must cook evenly",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "from the grill",
+              "text": "around a barbecue grill cooking food",
               "reason": "question"
             }
           ]
@@ -4614,13 +5016,14 @@
           ],
           "wrong": [
             {
-              "text": "because they must cook evenly",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "around a barbecue grill cooking food",
-              "reason": "question"
+              "text": "during special celebrations",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -4644,9 +5047,9 @@
           ],
           "wrong": [
             {
-              "text": "busy",
+              "text": "carefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "fun",
@@ -4686,10 +5089,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 39
+      "order": 43
     },
     {
-      "id": "st_year4_celebrations_048",
+      "id": "st_year4_celebrations_052",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img669",
@@ -4761,14 +5164,14 @@
           ],
           "wrong": [
             {
-              "text": "the red clock",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because her family celebrates tonight",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the red clock",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4854,14 +5257,14 @@
           ],
           "wrong": [
             {
-              "text": "because her family celebrates tonight",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "at midnight",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -4916,12 +5319,12 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "excited",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "excited",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -4958,10 +5361,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 40
+      "order": 44
     },
     {
-      "id": "st_year4_celebrations_022",
+      "id": "st_year4_celebrations_026",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img662",
@@ -5037,9 +5440,9 @@
           ],
           "wrong": [
             {
-              "text": "the colourful fireworks",
+              "text": "because the festival has begun",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the fireworks",
@@ -5073,8 +5476,9 @@
               "answers": "when"
             },
             {
-              "text": "with colourful light",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -5098,9 +5502,9 @@
           ],
           "wrong": [
             {
-              "text": "excitedly",
+              "text": "because the festival has begun",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "above the rooftops",
@@ -5160,13 +5564,14 @@
           ],
           "wrong": [
             {
-              "text": "because the festival has begun",
+              "text": "excitedly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "with colourful light",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -5195,9 +5600,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "the fireworks",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -5232,10 +5637,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 41
+      "order": 45
     },
     {
-      "id": "st_year4_celebrations_050",
+      "id": "st_year4_celebrations_054",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img670",
@@ -5342,14 +5747,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because the fireworks look amazing",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "at night",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -5378,9 +5783,9 @@
               "answers": "why"
             },
             {
-              "text": "at night",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -5435,14 +5840,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "at night",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "because the fireworks look amazing",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         },
@@ -5508,10 +5913,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 42
+      "order": 46
     },
     {
-      "id": "st_year4_celebrations_039",
+      "id": "st_year4_celebrations_043",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img666",
@@ -5587,12 +5992,12 @@
           ],
           "wrong": [
             {
-              "text": "because she enjoys dressing up",
+              "text": "her hand",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "a nurse costume",
+              "text": "a red-cross cap",
               "reason": "question",
               "answers": "what"
             }
@@ -5623,8 +6028,9 @@
               "answers": "why"
             },
             {
-              "text": "at the parade",
-              "reason": "question"
+              "text": "brightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -5648,13 +6054,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "during the costume parade",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "at the parade",
-              "reason": "question"
+              "text": "brightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -5678,12 +6085,12 @@
           ],
           "wrong": [
             {
-              "text": "because she enjoys dressing up",
+              "text": "her hand",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "a nurse costume",
+              "text": "a red-cross cap",
               "reason": "question",
               "answers": "what"
             }
@@ -5709,9 +6116,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because she enjoys dressing up",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "brightly",
@@ -5740,14 +6147,14 @@
           ],
           "wrong": [
             {
-              "text": "friendly",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "a red-cross cap",
+              "text": "brightly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -5782,10 +6189,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 43
+      "order": 47
     },
     {
-      "id": "st_year4_celebrations_010",
+      "id": "st_year4_celebrations_014",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img659",
@@ -5892,12 +6299,12 @@
           ],
           "wrong": [
             {
-              "text": "at the weekend",
+              "text": "because the grill is very hot",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "from the grill",
+              "text": "on the barbecue",
               "reason": "question"
             }
           ]
@@ -5927,9 +6334,8 @@
               "answers": "when"
             },
             {
-              "text": "gently",
-              "reason": "question",
-              "answers": "how"
+              "text": "on the barbecue",
+              "reason": "question"
             }
           ]
         },
@@ -5984,9 +6390,9 @@
           ],
           "wrong": [
             {
-              "text": "at the weekend",
+              "text": "because the grill is very hot",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "around the smoking grill",
@@ -6056,10 +6462,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 44
+      "order": 48
     },
     {
-      "id": "st_year4_celebrations_017",
+      "id": "st_year4_celebrations_021",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img661",
@@ -6166,9 +6572,9 @@
           ],
           "wrong": [
             {
-              "text": "during the school concert",
+              "text": "loudly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "during celebrations",
@@ -6197,9 +6603,9 @@
           ],
           "wrong": [
             {
-              "text": "during the school concert",
+              "text": "because the show has started",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "during celebrations",
@@ -6259,9 +6665,9 @@
           ],
           "wrong": [
             {
-              "text": "because the show has started",
+              "text": "loudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "during celebrations",
@@ -6295,7 +6701,7 @@
               "answers": "what"
             },
             {
-              "text": "young",
+              "text": "proud",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -6332,10 +6738,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 45
+      "order": 49
     },
     {
-      "id": "st_year4_celebrations_042",
+      "id": "st_year4_celebrations_046",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img667",
@@ -6411,14 +6817,14 @@
           ],
           "wrong": [
             {
-              "text": "because she admires police officers",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "a shiny gold badge",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because she admires police officers",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -6442,14 +6848,13 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "because she admires police officers",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "cheerfully",
-              "reason": "question",
-              "answers": "how"
+              "text": "at the crowd",
+              "reason": "question"
             }
           ]
         },
@@ -6535,9 +6940,9 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "during the parade",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "at the crowd",
@@ -6565,9 +6970,9 @@
           ],
           "wrong": [
             {
-              "text": "a shiny gold badge",
+              "text": "happy",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "cheerfully",
@@ -6607,10 +7012,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 46
+      "order": 50
     },
     {
-      "id": "st_year4_celebrations_013",
+      "id": "st_year4_celebrations_017",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img660",
@@ -6717,14 +7122,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "before the party",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "because the guests will arrive soon",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         },
@@ -6748,14 +7153,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because the guests will arrive soon",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "before the party",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -6810,14 +7215,14 @@
           ],
           "wrong": [
             {
-              "text": "because the guests will arrive soon",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "carefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "before the party",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -6883,10 +7288,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 47
+      "order": 51
     },
     {
-      "id": "st_year4_celebrations_046",
+      "id": "st_year4_celebrations_050",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img668",
@@ -6962,12 +7367,12 @@
           ],
           "wrong": [
             {
-              "text": "a khaki uniform",
+              "text": "because her friends are scouts too",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "the costume parade",
+              "text": "many outdoor skills",
               "reason": "question",
               "answers": "what"
             }
@@ -6993,9 +7398,9 @@
           ],
           "wrong": [
             {
-              "text": "because her friends are scouts too",
+              "text": "neatly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "at school",
@@ -7024,14 +7429,14 @@
           ],
           "wrong": [
             {
-              "text": "neatly",
+              "text": "during the school parade",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "proudly",
+              "text": "at school",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -7055,9 +7460,9 @@
           ],
           "wrong": [
             {
-              "text": "a khaki uniform",
+              "text": "because her friends are scouts too",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the costume parade",
@@ -7117,12 +7522,12 @@
           ],
           "wrong": [
             {
-              "text": "neatly",
+              "text": "a khaki uniform",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "the costume parade",
+              "text": "many outdoor skills",
               "reason": "question",
               "answers": "what"
             }
@@ -7159,10 +7564,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 48
+      "order": 52
     },
     {
-      "id": "st_year4_celebrations_034",
+      "id": "st_year4_celebrations_038",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img665",
@@ -7238,9 +7643,9 @@
           ],
           "wrong": [
             {
-              "text": "a round pink cake",
+              "text": "because her friend has a birthday",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the icing",
@@ -7299,9 +7704,9 @@
           ],
           "wrong": [
             {
-              "text": "because her friend has a birthday",
+              "text": "before the party",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "with icing and candles",
@@ -7334,7 +7739,7 @@
               "answers": "why"
             },
             {
-              "text": "the icing",
+              "text": "a birthday cake",
               "reason": "question",
               "answers": "what"
             }
@@ -7360,9 +7765,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "before the party",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "on top",
@@ -7390,9 +7795,9 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "carefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "exciting",
@@ -7432,10 +7837,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 49
+      "order": 53
     },
     {
-      "id": "st_year4_celebrations_005",
+      "id": "st_year4_celebrations_009",
       "level": "year4",
       "topic": "celebrations",
       "imageId": "img658",
@@ -7511,9 +7916,9 @@
           ],
           "wrong": [
             {
-              "text": "the colourful parade",
+              "text": "because everyone loves festival music",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "her flag",
@@ -7666,9 +8071,9 @@
           ],
           "wrong": [
             {
-              "text": "the colourful parade",
+              "text": "proudly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
               "text": "her flag",
@@ -7709,7 +8114,7 @@
         "participial describer 'marching' - check it is not half of a compound noun (marching band)",
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 50
+      "order": 54
     }
   ]
 }

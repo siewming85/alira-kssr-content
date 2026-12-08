@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_animals.json",
   "tasks": [
     {
-      "id": "st_year4_animals_005",
+      "id": "st_year4_animals_017",
       "level": "year4",
       "topic": "animals",
       "imageId": "img635",
@@ -185,13 +185,13 @@
           ],
           "wrong": [
             {
-              "text": "on green grass",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "because it hears a sound",
-              "reason": "question",
-              "answers": "why"
+              "text": "on green grass",
+              "reason": "question"
             }
           ]
         }
@@ -230,7 +230,7 @@
       "order": 1
     },
     {
-      "id": "st_year4_animals_031",
+      "id": "st_year4_animals_043",
       "level": "year4",
       "topic": "animals",
       "imageId": "img642",
@@ -278,14 +278,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "from a tall tree",
               "reason": "question",
               "answers": "fromwhere"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -324,7 +324,7 @@
       "order": 2
     },
     {
-      "id": "st_year4_animals_007",
+      "id": "st_year4_animals_019",
       "level": "year4",
       "topic": "animals",
       "imageId": "img636",
@@ -372,14 +372,14 @@
           ],
           "wrong": [
             {
+              "text": "before the hunt",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "because it wants to scare others",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "loudly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -416,6 +416,359 @@
       },
       "warnings": [],
       "order": 3
+    },
+    {
+      "id": "st_year4_animals_009",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1099",
+      "image": "koleksigambar/basic_year4_animals_hippo.png",
+      "sourceSentenceId": "s002",
+      "original": "It opens its huge mouth very wide.",
+      "translation": {
+        "ms": "Ia membuka mulutnya yang sangat besar luas-luas.",
+        "zh": "它把巨大的嘴巴张得很大。",
+        "iba": "Iya muka mulut iya ti besai amat luas-luas."
+      },
+      "kernel": "It opens very wide.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It opens"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "very wide."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "its huge mouth",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the river",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "mouth"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year4_animals_015",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1101",
+      "image": "koleksigambar/basic_year4_animals_tyrannosaurus_rex.png",
+      "sourceSentenceId": "s004",
+      "original": "Tyrannosaurus rex lived millions of years ago.",
+      "translation": {
+        "ms": "Tyrannosaurus rex hidup berjuta-juta tahun dahulu.",
+        "zh": "霸王龙生活在数百万年前。",
+        "iba": "Tyrannosaurus rex idup berjuta-juta taun dulu."
+      },
+      "kernel": "Tyrannosaurus rex lived ago.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Tyrannosaurus rex lived"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "ago."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "millions of years",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on two strong legs",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "tyrannosaurus rex",
+        "determiner": null,
+        "rest": "tyrannosaurus rex",
+        "headLemma": "rex",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "million"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 5
+    },
+    {
+      "id": "st_year4_animals_014",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1101",
+      "image": "koleksigambar/basic_year4_animals_tyrannosaurus_rex.png",
+      "sourceSentenceId": "s003",
+      "original": "Tyrannosaurus rex had very short front arms.",
+      "translation": {
+        "ms": "Tyrannosaurus rex mempunyai lengan depan yang sangat pendek.",
+        "zh": "霸王龙的前臂非常短。",
+        "iba": "Tyrannosaurus rex bisi lengan ari mua ti pandak amat."
+      },
+      "kernel": "Tyrannosaurus rex had.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Tyrannosaurus rex had"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "very short front arms",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on two strong legs",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "tyrannosaurus rex",
+        "determiner": null,
+        "rest": "tyrannosaurus rex",
+        "headLemma": "rex",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "arm"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 6
+    },
+    {
+      "id": "st_year4_animals_007",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1098",
+      "image": "koleksigambar/basic_year4_animals_cheetah.png",
+      "sourceSentenceId": "s004",
+      "original": "Cheetahs use their long tails to turn quickly.",
+      "translation": {
+        "ms": "Cheetah menggunakan ekornya yang panjang untuk membelok dengan cepat.",
+        "zh": "猎豹用长长的尾巴来快速转弯。",
+        "iba": "Cheetah ngena ikui sida ti panjai ngambika ulih belok enggau jampat."
+      },
+      "kernel": "Cheetahs use to turn quickly.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Cheetahs use"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "to turn quickly."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "their long tails",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "across the dry grass",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "cheetahs",
+        "determiner": null,
+        "rest": "cheetahs",
+        "headLemma": "cheetah",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "tail"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.4,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 7
     },
     {
       "id": "st_year4_animals_002",
@@ -508,10 +861,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 8
     },
     {
-      "id": "st_year4_animals_046",
+      "id": "st_year4_animals_058",
       "level": "year4",
       "topic": "animals",
       "imageId": "img646",
@@ -559,14 +912,13 @@
           ],
           "wrong": [
             {
+              "text": "on the grassland",
+              "reason": "question"
+            },
+            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because it watches for danger",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -602,10 +954,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 9
     },
     {
-      "id": "st_year4_animals_029",
+      "id": "st_year4_animals_041",
       "level": "year4",
       "topic": "animals",
       "imageId": "img642",
@@ -653,14 +1005,14 @@
           ],
           "wrong": [
             {
-              "text": "from a tall tree",
-              "reason": "question",
-              "answers": "fromwhere"
-            },
-            {
               "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "from a tall tree",
+              "reason": "question",
+              "answers": "fromwhere"
             }
           ]
         }
@@ -696,10 +1048,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 10
     },
     {
-      "id": "st_year4_animals_027",
+      "id": "st_year4_animals_039",
       "level": "year4",
       "topic": "animals",
       "imageId": "img641",
@@ -787,10 +1139,10 @@
       "warnings": [
         "very long what slot: 'the weight of the two animals using a scale'"
       ],
-      "order": 7
+      "order": 11
     },
     {
-      "id": "st_year4_animals_008",
+      "id": "st_year4_animals_020",
       "level": "year4",
       "topic": "animals",
       "imageId": "img636",
@@ -838,14 +1190,14 @@
           ],
           "wrong": [
             {
+              "text": "before the hunt",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "because it wants to scare others",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "loudly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -871,10 +1223,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 12
     },
     {
-      "id": "st_year4_animals_043",
+      "id": "st_year4_animals_055",
       "level": "year4",
       "topic": "animals",
       "imageId": "img645",
@@ -922,13 +1274,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "on warm evenings",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "near a child's arm",
-              "reason": "question"
+              "text": "because it wants a small meal",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -956,10 +1309,10 @@
       "warnings": [
         "copula source: 'insects' pinned as the complement"
       ],
-      "order": 9
+      "order": 13
     },
     {
-      "id": "st_year4_animals_047",
+      "id": "st_year4_animals_059",
       "level": "year4",
       "topic": "animals",
       "imageId": "img646",
@@ -1003,9 +1356,9 @@
           ],
           "wrong": [
             {
-              "text": "because it watches for danger",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "on the grassland",
@@ -1037,10 +1390,90 @@
       "warnings": [
         "copula source: 'soft' pinned as the complement"
       ],
-      "order": 10
+      "order": 14
     },
     {
-      "id": "st_year4_animals_051",
+      "id": "st_year4_animals_006",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1098",
+      "image": "koleksigambar/basic_year4_animals_cheetah.png",
+      "sourceSentenceId": "s003",
+      "original": "The cheetah is the fastest animal on land.",
+      "translation": {
+        "ms": "Cheetah ialah haiwan paling laju di darat.",
+        "zh": "猎豹是陆地上跑得最快的动物。",
+        "iba": "Cheetah iya nya jelu ti pemadu pantas ba tanah."
+      },
+      "kernel": "The cheetah is the animal on land.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The cheetah is the"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "animal on land."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "fastest",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "across the dry grass",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 1.4,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'animal' pinned as the complement"
+      ],
+      "order": 15
+    },
+    {
+      "id": "st_year4_animals_063",
       "level": "year4",
       "topic": "animals",
       "imageId": "img647",
@@ -1093,9 +1526,9 @@
               "answers": "how"
             },
             {
-              "text": "because it feels hungry again",
+              "text": "after a long nap",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -1123,10 +1556,10 @@
       "warnings": [
         "copula source: 'food' pinned as the complement"
       ],
-      "order": 11
+      "order": 16
     },
     {
-      "id": "st_year4_animals_015",
+      "id": "st_year4_animals_027",
       "level": "year4",
       "topic": "animals",
       "imageId": "img638",
@@ -1179,9 +1612,9 @@
               "answers": "how"
             },
             {
-              "text": "slowly",
+              "text": "because it feels very hungry",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -1209,10 +1642,10 @@
       "warnings": [
         "copula source: 'animals' pinned as the complement"
       ],
-      "order": 12
+      "order": 17
     },
     {
-      "id": "st_year4_animals_022",
+      "id": "st_year4_animals_034",
       "level": "year4",
       "topic": "animals",
       "imageId": "img640",
@@ -1301,10 +1734,10 @@
       "warnings": [
         "copula source: 'animals' pinned as the complement"
       ],
-      "order": 13
+      "order": 18
     },
     {
-      "id": "st_year4_animals_014",
+      "id": "st_year4_animals_026",
       "level": "year4",
       "topic": "animals",
       "imageId": "img638",
@@ -1352,14 +1785,14 @@
           ],
           "wrong": [
             {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "with its strong teeth",
               "reason": "question",
               "answers": "withwhat"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -1387,10 +1820,10 @@
       "warnings": [
         "copula source: 'food' pinned as the complement"
       ],
-      "order": 14
+      "order": 19
     },
     {
-      "id": "st_year4_animals_026",
+      "id": "st_year4_animals_038",
       "level": "year4",
       "topic": "animals",
       "imageId": "img641",
@@ -1438,14 +1871,14 @@
           ],
           "wrong": [
             {
-              "text": "because its thick body is very heavy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "calmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because its thick body is very heavy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1473,10 +1906,10 @@
       "warnings": [
         "copula source: 'lighter' pinned as the complement"
       ],
-      "order": 15
+      "order": 20
     },
     {
-      "id": "st_year4_animals_021",
+      "id": "st_year4_animals_033",
       "level": "year4",
       "topic": "animals",
       "imageId": "img640",
@@ -1535,9 +1968,9 @@
               "answers": "where"
             },
             {
-              "text": "in the green jungle",
+              "text": "proudly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         }
@@ -1563,10 +1996,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 16
+      "order": 21
     },
     {
-      "id": "st_year4_animals_018",
+      "id": "st_year4_animals_030",
       "level": "year4",
       "topic": "animals",
       "imageId": "img639",
@@ -1614,14 +2047,14 @@
           ],
           "wrong": [
             {
-              "text": "the open golden cage",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it wants freedom",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the open golden cage",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1656,7 +2089,7 @@
       "warnings": [
         "possible phrasal-verb particle: 'out'"
       ],
-      "order": 17
+      "order": 22
     },
     {
       "id": "st_year4_animals_001",
@@ -1744,10 +2177,187 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'sings' as a noun"
       ],
-      "order": 18
+      "order": 23
     },
     {
-      "id": "st_year4_animals_058",
+      "id": "st_year4_animals_012",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1100",
+      "image": "koleksigambar/basic_year4_animals_tortoise.png",
+      "sourceSentenceId": "s003",
+      "original": "A tortoise can hide inside its shell.",
+      "translation": {
+        "ms": "Kura-kura boleh bersembunyi di dalam tempurungnya.",
+        "zh": "陆龟可以躲进自己的壳里。",
+        "iba": "Kura-kura ulih belalai dalam kulit iya."
+      },
+      "kernel": "A tortoise can hide.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A tortoise can hide"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "inside its shell",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a high, round shell",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a tortoise",
+        "determiner": "a",
+        "rest": "tortoise",
+        "headLemma": "tortoise",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.3,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 24
+    },
+    {
+      "id": "st_year4_animals_008",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1099",
+      "image": "koleksigambar/basic_year4_animals_hippo.png",
+      "sourceSentenceId": "s001",
+      "original": "The hippo is standing in the river.",
+      "translation": {
+        "ms": "Badak air itu sedang berdiri di dalam sungai.",
+        "zh": "河马正站在河里。",
+        "iba": "Badak ai nya benung berdiri dalam sungai."
+      },
+      "kernel": "The hippo is standing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The hippo is standing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the river",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "its huge mouth",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the hippo",
+        "determiner": "the",
+        "rest": "hippo",
+        "headLemma": "hippo",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.3,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 25
+    },
+    {
+      "id": "st_year4_animals_070",
       "level": "year4",
       "topic": "animals",
       "imageId": "img649",
@@ -1801,14 +2411,14 @@
           ],
           "wrong": [
             {
-              "text": "because it wants to rest",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "on warm days",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1841,10 +2451,180 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 19
+      "order": 26
     },
     {
-      "id": "st_year4_animals_057",
+      "id": "st_year4_animals_004",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1098",
+      "image": "koleksigambar/basic_year4_animals_cheetah.png",
+      "sourceSentenceId": "s001",
+      "original": "The cheetah is running across the dry grass.",
+      "translation": {
+        "ms": "Cheetah itu sedang berlari merentasi rumput kering.",
+        "zh": "猎豹正跑过干草地。",
+        "iba": "Cheetah nya benung belari ngerara rumput rangkai."
+      },
+      "kernel": "The cheetah is running.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The cheetah is running"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "across the dry grass",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "fastest",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "their long tails",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the cheetah",
+        "determiner": "the",
+        "rest": "cheetah",
+        "headLemma": "cheetah",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 27
+    },
+    {
+      "id": "st_year4_animals_013",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1101",
+      "image": "koleksigambar/basic_year4_animals_tyrannosaurus_rex.png",
+      "sourceSentenceId": "s001",
+      "original": "The Tyrannosaurus rex stands on two strong legs.",
+      "translation": {
+        "ms": "Tyrannosaurus rex itu berdiri di atas dua kaki yang kuat.",
+        "zh": "霸王龙用两条强壮的腿站着。",
+        "iba": "Tyrannosaurus rex nya berdiri ba dua iti kaki ti kuat."
+      },
+      "kernel": "The Tyrannosaurus rex stands.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The Tyrannosaurus rex stands"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on two strong legs",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the Tyrannosaurus rex",
+        "determiner": "the",
+        "rest": "tyrannosaurus rex",
+        "headLemma": "rex",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 28
+    },
+    {
+      "id": "st_year4_animals_069",
       "level": "year4",
       "topic": "animals",
       "imageId": "img649",
@@ -1898,14 +2678,14 @@
           ],
           "wrong": [
             {
+              "text": "tightly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "on warm days",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "because it wants to rest",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -1934,10 +2714,10 @@
         "subject descriptor 'friendly python' is not the head of the kernel - dropped",
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'coils' as a noun"
       ],
-      "order": 20
+      "order": 29
     },
     {
-      "id": "st_year4_animals_041",
+      "id": "st_year4_animals_053",
       "level": "year4",
       "topic": "animals",
       "imageId": "img645",
@@ -1985,9 +2765,9 @@
           ],
           "wrong": [
             {
-              "text": "hungry",
+              "text": "a bare arm",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
               "text": "small",
@@ -2021,10 +2801,10 @@
         "subject descriptor 'friendly mosquito' is not the head of the kernel - dropped",
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'hovers' as a noun"
       ],
-      "order": 21
+      "order": 30
     },
     {
-      "id": "st_year4_animals_062",
+      "id": "st_year4_animals_074",
       "level": "year4",
       "topic": "animals",
       "imageId": "img651",
@@ -2072,14 +2852,14 @@
           ],
           "wrong": [
             {
-              "text": "because it is playing hide and seek",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the green grass",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it is playing hide and seek",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2112,10 +2892,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 22
+      "order": 31
     },
     {
-      "id": "st_year4_animals_050",
+      "id": "st_year4_animals_062",
       "level": "year4",
       "topic": "animals",
       "imageId": "img647",
@@ -2171,14 +2951,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after a long nap",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because it feels hungry again",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2202,9 +2982,9 @@
           ],
           "wrong": [
             {
-              "text": "after a long nap",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "because it feels hungry again",
@@ -2237,10 +3017,10 @@
       "warnings": [
         "copula source: 'animals' pinned as the complement"
       ],
-      "order": 23
+      "order": 32
     },
     {
-      "id": "st_year4_animals_011",
+      "id": "st_year4_animals_023",
       "level": "year4",
       "topic": "animals",
       "imageId": "img637",
@@ -2296,14 +3076,14 @@
           ],
           "wrong": [
             {
-              "text": "because it loves the green jungle",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because it loves the green jungle",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2327,14 +3107,14 @@
           ],
           "wrong": [
             {
+              "text": "because it loves the green jungle",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -2370,10 +3150,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 33
     },
     {
-      "id": "st_year4_animals_017",
+      "id": "st_year4_animals_029",
       "level": "year4",
       "topic": "animals",
       "imageId": "img639",
@@ -2440,9 +3220,9 @@
               "answers": "how"
             },
             {
-              "text": "joyfully",
+              "text": "after a long wait",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -2502,10 +3282,10 @@
       "warnings": [
         "copula source: 'free' pinned as the complement"
       ],
-      "order": 25
+      "order": 34
     },
     {
-      "id": "st_year4_animals_025",
+      "id": "st_year4_animals_037",
       "level": "year4",
       "topic": "animals",
       "imageId": "img641",
@@ -2598,14 +3378,14 @@
           ],
           "wrong": [
             {
-              "text": "because its thick body is very heavy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "calmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because its thick body is very heavy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2635,10 +3415,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 35
     },
     {
-      "id": "st_year4_animals_049",
+      "id": "st_year4_animals_061",
       "level": "year4",
       "topic": "animals",
       "imageId": "img647",
@@ -2695,9 +3475,9 @@
               "answers": "how"
             },
             {
-              "text": "because it feels hungry again",
+              "text": "after a long nap",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -2726,9 +3506,9 @@
               "answers": "what"
             },
             {
-              "text": "because it feels hungry again",
+              "text": "a fresh bamboo stick",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2765,10 +3545,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 36
     },
     {
-      "id": "st_year4_animals_055",
+      "id": "st_year4_animals_067",
       "level": "year4",
       "topic": "animals",
       "imageId": "img648",
@@ -2834,9 +3614,8 @@
               "reason": "question"
             },
             {
-              "text": "because it looks for food",
-              "reason": "question",
-              "answers": "why"
+              "text": "from above",
+              "reason": "question"
             }
           ]
         },
@@ -2865,7 +3644,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "the jungle",
+              "text": "the green jungle",
               "reason": "question",
               "answers": "what"
             }
@@ -2894,10 +3673,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 37
     },
     {
-      "id": "st_year4_animals_045",
+      "id": "st_year4_animals_057",
       "level": "year4",
       "topic": "animals",
       "imageId": "img646",
@@ -3017,10 +3796,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 38
     },
     {
-      "id": "st_year4_animals_038",
+      "id": "st_year4_animals_050",
       "level": "year4",
       "topic": "animals",
       "imageId": "img644",
@@ -3077,9 +3856,9 @@
               "answers": "where"
             },
             {
-              "text": "happily",
+              "text": "with a ball of wool",
               "reason": "question",
-              "answers": "how"
+              "answers": "withwhat"
             }
           ]
         },
@@ -3108,7 +3887,7 @@
               "answers": "what"
             },
             {
-              "text": "playful",
+              "text": "small",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -3147,10 +3926,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 39
     },
     {
-      "id": "st_year4_animals_035",
+      "id": "st_year4_animals_047",
       "level": "year4",
       "topic": "animals",
       "imageId": "img643",
@@ -3206,9 +3985,9 @@
               "reason": "question"
             },
             {
-              "text": "gently",
+              "text": "because the ocean water keeps moving",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3237,9 +4016,9 @@
               "answers": "what"
             },
             {
-              "text": "gently",
+              "text": "because the ocean water keeps moving",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -3276,10 +4055,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 40
     },
     {
-      "id": "st_year4_animals_019",
+      "id": "st_year4_animals_031",
       "level": "year4",
       "topic": "animals",
       "imageId": "img639",
@@ -3336,9 +4115,9 @@
               "answers": "where"
             },
             {
-              "text": "happily",
+              "text": "because it wants freedom",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3362,14 +4141,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "little",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "joyfully",
+              "text": "small",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3396,10 +4175,134 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 41
     },
     {
-      "id": "st_year4_animals_030",
+      "id": "st_year4_animals_005",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1098",
+      "image": "koleksigambar/basic_year4_animals_cheetah.png",
+      "sourceSentenceId": "s002",
+      "original": "It has black spots all over its body.",
+      "translation": {
+        "ms": "Ia mempunyai bintik-bintik hitam di seluruh badannya.",
+        "zh": "它全身都有黑色的斑点。",
+        "iba": "Iya bisi bintik chelum ba serata tubuh iya."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "black spots",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "across the dry grass",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "all over its body",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "their long tails",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "fastest",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "spot"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.3,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 42
+    },
+    {
+      "id": "st_year4_animals_042",
       "level": "year4",
       "topic": "animals",
       "imageId": "img642",
@@ -3456,9 +4359,9 @@
               "answers": "fromwhere"
             },
             {
-              "text": "slowly",
+              "text": "because it never eats meat",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3526,10 +4429,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 43
     },
     {
-      "id": "st_year4_animals_034",
+      "id": "st_year4_animals_046",
       "level": "year4",
       "topic": "animals",
       "imageId": "img643",
@@ -3623,9 +4526,9 @@
               "answers": "how"
             },
             {
-              "text": "because the ocean water keeps moving",
+              "text": "its long tentacles",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -3659,7 +4562,7 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 44
     },
     {
       "id": "st_year4_animals_003",
@@ -3766,10 +4669,261 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 45
     },
     {
-      "id": "st_year4_animals_004",
+      "id": "st_year4_animals_011",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1100",
+      "image": "koleksigambar/basic_year4_animals_tortoise.png",
+      "sourceSentenceId": "s002",
+      "original": "It has a high, round shell on its back.",
+      "translation": {
+        "ms": "Ia mempunyai tempurung yang tinggi dan bulat di belakangnya.",
+        "zh": "它背上有一个又高又圆的壳。",
+        "iba": "Iya bisi kulit ti tinggi enggau bulat ba belakang iya."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a high, round shell",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on its back",
+              "reason": "question"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on its back",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a high, round shell",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "shell"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.6,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 2.1
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 46
+    },
+    {
+      "id": "st_year4_animals_010",
+      "level": "year4",
+      "topic": "animals",
+      "imageId": "img1100",
+      "image": "koleksigambar/basic_year4_animals_tortoise.png",
+      "sourceSentenceId": "s001",
+      "original": "The tortoise is walking slowly across the grass.",
+      "translation": {
+        "ms": "Kura-kura itu sedang berjalan perlahan-lahan merentasi rumput.",
+        "zh": "陆龟正慢慢地走过草地。",
+        "iba": "Kura-kura nya benung bejalai perlahan-lahan ngerara rumput."
+      },
+      "kernel": "The tortoise is walking.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The tortoise is walking"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "slowly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a high, round shell",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "across the grass",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "a high, round shell",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the tortoise",
+        "determiner": "the",
+        "rest": "tortoise",
+        "headLemma": "tortoise",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "how",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 4.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 47
+    },
+    {
+      "id": "st_year4_animals_016",
       "level": "year4",
       "topic": "animals",
       "imageId": "img635",
@@ -3833,9 +4987,9 @@
               "reason": "question"
             },
             {
-              "text": "quietly",
+              "text": "because it hears a sound",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3900,9 +5054,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "quietly",
+              "text": "fluffy",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3929,10 +5083,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 48
     },
     {
-      "id": "st_year4_animals_033",
+      "id": "st_year4_animals_045",
       "level": "year4",
       "topic": "animals",
       "imageId": "img643",
@@ -3993,9 +5147,8 @@
               "answers": "where"
             },
             {
-              "text": "because the ocean water keeps moving",
-              "reason": "question",
-              "answers": "why"
+              "text": "through the blue water",
+              "reason": "question"
             }
           ]
         },
@@ -4024,9 +5177,9 @@
               "answers": "what"
             },
             {
-              "text": "gently",
+              "text": "because the ocean water keeps moving",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -4055,10 +5208,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'floats' as a noun"
       ],
-      "order": 37
+      "order": 49
     },
     {
-      "id": "st_year4_animals_039",
+      "id": "st_year4_animals_051",
       "level": "year4",
       "topic": "animals",
       "imageId": "img644",
@@ -4146,7 +5299,7 @@
               "answers": "what"
             },
             {
-              "text": "a ball of wool",
+              "text": "the wool",
               "reason": "question",
               "answers": "what"
             }
@@ -4185,10 +5338,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 50
     },
     {
-      "id": "st_year4_animals_053",
+      "id": "st_year4_animals_065",
       "level": "year4",
       "topic": "animals",
       "imageId": "img648",
@@ -4258,8 +5411,9 @@
               "reason": "question"
             },
             {
-              "text": "from above",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -4319,14 +5473,14 @@
           ],
           "wrong": [
             {
-              "text": "black",
+              "text": "sleek",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "because it looks for food",
+              "text": "the green jungle",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -4353,10 +5507,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 51
     },
     {
-      "id": "st_year4_animals_054",
+      "id": "st_year4_animals_066",
       "level": "year4",
       "topic": "animals",
       "imageId": "img648",
@@ -4416,9 +5570,8 @@
               "reason": "question"
             },
             {
-              "text": "because it looks for food",
-              "reason": "question",
-              "answers": "why"
+              "text": "on a jungle tree branch",
+              "reason": "question"
             }
           ]
         },
@@ -4459,9 +5612,9 @@
               "answers": "what"
             },
             {
-              "text": "because it looks for food",
+              "text": "the green jungle",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -4498,10 +5651,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 52
     },
     {
-      "id": "st_year4_animals_023",
+      "id": "st_year4_animals_035",
       "level": "year4",
       "topic": "animals",
       "imageId": "img640",
@@ -4601,7 +5754,7 @@
               "reason": "question"
             },
             {
-              "text": "in the green jungle",
+              "text": "on a sandy path",
               "reason": "question",
               "answers": "where"
             }
@@ -4627,9 +5780,9 @@
           ],
           "wrong": [
             {
-              "text": "the smaller animals",
+              "text": "big",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "muscular",
@@ -4665,10 +5818,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 53
     },
     {
-      "id": "st_year4_animals_060",
+      "id": "st_year4_animals_072",
       "level": "year4",
       "topic": "animals",
       "imageId": "img650",
@@ -4720,14 +5873,14 @@
           ],
           "wrong": [
             {
-              "text": "because it calls other lions",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "its wide mouth",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it calls other lions",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4792,10 +5945,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 42
+      "order": 54
     },
     {
-      "id": "st_year4_animals_037",
+      "id": "st_year4_animals_049",
       "level": "year4",
       "topic": "animals",
       "imageId": "img644",
@@ -4866,9 +6019,9 @@
               "answers": "withwhat"
             },
             {
-              "text": "because it loves fun games",
+              "text": "with its paw",
               "reason": "question",
-              "answers": "why"
+              "answers": "withwhat"
             }
           ]
         },
@@ -4903,9 +6056,9 @@
               "answers": "withwhat"
             },
             {
-              "text": "because it loves fun games",
+              "text": "after lunch",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -4929,9 +6082,9 @@
           ],
           "wrong": [
             {
-              "text": "because it loves fun games",
+              "text": "the wool",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a ball of wool",
@@ -4963,10 +6116,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 43
+      "order": 55
     },
     {
-      "id": "st_year4_animals_013",
+      "id": "st_year4_animals_025",
       "level": "year4",
       "topic": "animals",
       "imageId": "img638",
@@ -5022,9 +6175,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "with its strong teeth",
               "reason": "question",
-              "answers": "how"
+              "answers": "withwhat"
             },
             {
               "text": "because it feels very hungry",
@@ -5135,10 +6288,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 44
+      "order": 56
     },
     {
-      "id": "st_year4_animals_024",
+      "id": "st_year4_animals_036",
       "level": "year4",
       "topic": "animals",
       "imageId": "img640",
@@ -5206,7 +6359,7 @@
           ],
           "wrong": [
             {
-              "text": "brown",
+              "text": "big",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -5329,9 +6482,9 @@
           ],
           "wrong": [
             {
-              "text": "big",
+              "text": "proudly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "muscular",
@@ -5366,10 +6519,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 45
+      "order": 57
     },
     {
-      "id": "st_year4_animals_010",
+      "id": "st_year4_animals_022",
       "level": "year4",
       "topic": "animals",
       "imageId": "img637",
@@ -5431,9 +6584,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because it loves the green jungle",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "happily",
@@ -5467,9 +6620,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "friendly",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -5496,10 +6649,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 46
+      "order": 58
     },
     {
-      "id": "st_year4_animals_042",
+      "id": "st_year4_animals_054",
       "level": "year4",
       "topic": "animals",
       "imageId": "img645",
@@ -5551,14 +6704,14 @@
           ],
           "wrong": [
             {
-              "text": "a bare arm",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it wants a small meal",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a bare arm",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -5587,7 +6740,7 @@
               "answers": "how"
             },
             {
-              "text": "hungry",
+              "text": "small",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5623,10 +6776,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 47
+      "order": 59
     },
     {
-      "id": "st_year4_animals_028",
+      "id": "st_year4_animals_040",
       "level": "year4",
       "topic": "animals",
       "imageId": "img641",
@@ -5704,14 +6857,14 @@
           ],
           "wrong": [
             {
-              "text": "because its thick body is very heavy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "calmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because its thick body is very heavy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5735,14 +6888,14 @@
           ],
           "wrong": [
             {
-              "text": "because its thick body is very heavy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "its great weight",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because its thick body is very heavy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5766,14 +6919,14 @@
           ],
           "wrong": [
             {
-              "text": "because its thick body is very heavy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "calmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because its thick body is very heavy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5828,12 +6981,12 @@
           ],
           "wrong": [
             {
-              "text": "calmly",
+              "text": "its great weight",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "enormous",
+              "text": "tiny",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5870,10 +7023,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 48
+      "order": 60
     },
     {
-      "id": "st_year4_animals_016",
+      "id": "st_year4_animals_028",
       "level": "year4",
       "topic": "animals",
       "imageId": "img638",
@@ -5976,14 +7129,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it feels very hungry",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "with its strong teeth",
+              "text": "slowly",
               "reason": "question",
-              "answers": "withwhat"
+              "answers": "how"
             }
           ]
         },
@@ -6038,14 +7191,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it feels very hungry",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "slowly",
+              "text": "with its strong teeth",
               "reason": "question",
-              "answers": "how"
+              "answers": "withwhat"
             }
           ]
         },
@@ -6069,9 +7222,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "black",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
               "text": "main",
@@ -6111,10 +7264,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 49
+      "order": 61
     },
     {
-      "id": "st_year4_animals_006",
+      "id": "st_year4_animals_018",
       "level": "year4",
       "topic": "animals",
       "imageId": "img635",
@@ -6186,14 +7339,14 @@
           ],
           "wrong": [
             {
-              "text": "its tall pink ears",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it hears a sound",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its tall pink ears",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -6308,12 +7461,12 @@
           ],
           "wrong": [
             {
-              "text": "fluffy",
+              "text": "its tall pink ears",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
-              "text": "small",
+              "text": "white",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -6350,10 +7503,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 50
+      "order": 62
     },
     {
-      "id": "st_year4_animals_061",
+      "id": "st_year4_animals_073",
       "level": "year4",
       "topic": "animals",
       "imageId": "img650",
@@ -6429,14 +7582,14 @@
           ],
           "wrong": [
             {
-              "text": "its wide mouth",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it calls other lions",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its wide mouth",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -6465,9 +7618,8 @@
               "answers": "why"
             },
             {
-              "text": "loudly",
-              "reason": "question",
-              "answers": "how"
+              "text": "with its mouth wide open",
+              "reason": "question"
             }
           ]
         },
@@ -6496,8 +7648,9 @@
               "answers": "how"
             },
             {
-              "text": "with its mouth wide open",
-              "reason": "question"
+              "text": "loudly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -6521,14 +7674,14 @@
           ],
           "wrong": [
             {
-              "text": "its wide mouth",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it calls other lions",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its wide mouth",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -6583,7 +7736,7 @@
           ],
           "wrong": [
             {
-              "text": "big",
+              "text": "proud",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -6625,10 +7778,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 51
+      "order": 63
     },
     {
-      "id": "st_year4_animals_056",
+      "id": "st_year4_animals_068",
       "level": "year4",
       "topic": "animals",
       "imageId": "img648",
@@ -6704,9 +7857,9 @@
           ],
           "wrong": [
             {
-              "text": "because it looks for food",
+              "text": "the green jungle",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the jungle",
@@ -6740,7 +7893,7 @@
               "answers": "why"
             },
             {
-              "text": "from above",
+              "text": "under the sunlight",
               "reason": "question"
             }
           ]
@@ -6795,9 +7948,9 @@
           ],
           "wrong": [
             {
-              "text": "because it looks for food",
+              "text": "the green jungle",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the jungle",
@@ -6856,9 +8009,9 @@
           ],
           "wrong": [
             {
-              "text": "the green jungle",
+              "text": "sleek",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "the jungle",
@@ -6898,10 +8051,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 52
+      "order": 64
     },
     {
-      "id": "st_year4_animals_048",
+      "id": "st_year4_animals_060",
       "level": "year4",
       "topic": "animals",
       "imageId": "img646",
@@ -7129,14 +8282,14 @@
           ],
           "wrong": [
             {
-              "text": "tall",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "its long neck",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -7171,10 +8324,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 53
+      "order": 65
     },
     {
-      "id": "st_year4_animals_040",
+      "id": "st_year4_animals_052",
       "level": "year4",
       "topic": "animals",
       "imageId": "img644",
@@ -7282,7 +8435,7 @@
               "answers": "when"
             },
             {
-              "text": "with a ball of wool",
+              "text": "with its paw",
               "reason": "question",
               "answers": "withwhat"
             }
@@ -7308,9 +8461,9 @@
           ],
           "wrong": [
             {
-              "text": "because it loves fun games",
+              "text": "a ball of wool",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the wool",
@@ -7339,14 +8492,14 @@
           ],
           "wrong": [
             {
-              "text": "after lunch",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "across the floor",
+              "text": "with a ball of wool",
               "reason": "question",
-              "answers": "where"
+              "answers": "withwhat"
             }
           ]
         },
@@ -7370,12 +8523,12 @@
           ],
           "wrong": [
             {
-              "text": "playful",
+              "text": "a ball of wool",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
-              "text": "fluffy",
+              "text": "small",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -7412,10 +8565,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 54
+      "order": 66
     },
     {
-      "id": "st_year4_animals_036",
+      "id": "st_year4_animals_048",
       "level": "year4",
       "topic": "animals",
       "imageId": "img643",
@@ -7518,12 +8671,12 @@
           ],
           "wrong": [
             {
-              "text": "gently",
+              "text": "because the ocean water keeps moving",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "under their bodies",
+              "text": "through the blue water",
               "reason": "question"
             }
           ]
@@ -7548,14 +8701,14 @@
           ],
           "wrong": [
             {
-              "text": "because the ocean water keeps moving",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "its long tentacles",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because the ocean water keeps moving",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -7579,9 +8732,9 @@
           ],
           "wrong": [
             {
-              "text": "because the ocean water keeps moving",
+              "text": "gently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "in the ocean",
@@ -7652,10 +8805,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 55
+      "order": 67
     },
     {
-      "id": "st_year4_animals_044",
+      "id": "st_year4_animals_056",
       "level": "year4",
       "topic": "animals",
       "imageId": "img645",
@@ -7758,13 +8911,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "on warm evenings",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "near a child's arm",
-              "reason": "question"
+              "text": "softly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -7788,14 +8942,14 @@
           ],
           "wrong": [
             {
-              "text": "a bare arm",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it wants a small meal",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a bare arm",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -7819,14 +8973,13 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "on warm evenings",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "softly",
-              "reason": "question",
-              "answers": "how"
+              "text": "near a child's arm",
+              "reason": "question"
             }
           ]
         },
@@ -7855,9 +9008,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "softly",
+              "text": "small",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -7892,10 +9045,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 56
+      "order": 68
     },
     {
-      "id": "st_year4_animals_052",
+      "id": "st_year4_animals_064",
       "level": "year4",
       "topic": "animals",
       "imageId": "img647",
@@ -7998,9 +9151,9 @@
           ],
           "wrong": [
             {
-              "text": "after a long nap",
+              "text": "because it feels hungry again",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "slowly",
@@ -8060,14 +9213,14 @@
           ],
           "wrong": [
             {
-              "text": "after a long nap",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "because it feels hungry again",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "after a long nap",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -8096,7 +9249,7 @@
               "answers": "what"
             },
             {
-              "text": "large",
+              "text": "main",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -8133,10 +9286,10 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 57
+      "order": 69
     },
     {
-      "id": "st_year4_animals_020",
+      "id": "st_year4_animals_032",
       "level": "year4",
       "topic": "animals",
       "imageId": "img639",
@@ -8212,14 +9365,14 @@
           ],
           "wrong": [
             {
-              "text": "the open golden cage",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it wants freedom",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the open golden cage",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -8243,9 +9396,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "after a long wait",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "joyfully",
@@ -8274,9 +9427,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it wants freedom",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "finally",
@@ -8336,14 +9489,14 @@
           ],
           "wrong": [
             {
-              "text": "after a long wait",
+              "text": "because it wants freedom",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "against the blue sky",
+              "text": "finally",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -8367,12 +9520,12 @@
           ],
           "wrong": [
             {
-              "text": "small",
+              "text": "the open golden cage",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
-              "text": "joyfully",
+              "text": "finally",
               "reason": "question",
               "answers": "how"
             }
@@ -8409,10 +9562,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 58
+      "order": 70
     },
     {
-      "id": "st_year4_animals_009",
+      "id": "st_year4_animals_021",
       "level": "year4",
       "topic": "animals",
       "imageId": "img636",
@@ -8488,14 +9641,14 @@
           ],
           "wrong": [
             {
-              "text": "its sharp teeth",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it wants to scare others",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its sharp teeth",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -8524,9 +9677,9 @@
               "answers": "when"
             },
             {
-              "text": "loudly",
+              "text": "because it wants to scare others",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -8550,14 +9703,14 @@
           ],
           "wrong": [
             {
-              "text": "loudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because it wants to scare others",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "before the hunt",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -8581,14 +9734,14 @@
           ],
           "wrong": [
             {
-              "text": "its sharp teeth",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it wants to scare others",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its sharp teeth",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -8617,9 +9770,9 @@
               "answers": "when"
             },
             {
-              "text": "because it wants to scare others",
+              "text": "loudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -8643,9 +9796,9 @@
           ],
           "wrong": [
             {
-              "text": "loudly",
+              "text": "its sharp teeth",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
               "text": "fierce",
@@ -8685,10 +9838,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 59
+      "order": 71
     },
     {
-      "id": "st_year4_animals_063",
+      "id": "st_year4_animals_075",
       "level": "year4",
       "topic": "animals",
       "imageId": "img651",
@@ -8764,14 +9917,14 @@
           ],
           "wrong": [
             {
-              "text": "because it is playing hide and seek",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the green grass",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it is playing hide and seek",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -8795,9 +9948,9 @@
           ],
           "wrong": [
             {
-              "text": "during the game",
+              "text": "because it is playing hide and seek",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "with wide, nervous eyes",
@@ -8825,9 +9978,9 @@
           ],
           "wrong": [
             {
-              "text": "during the game",
+              "text": "because it is playing hide and seek",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "with wide, nervous eyes",
@@ -8855,14 +10008,14 @@
           ],
           "wrong": [
             {
-              "text": "the green grass",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it is playing hide and seek",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the green grass",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -8886,9 +10039,9 @@
           ],
           "wrong": [
             {
-              "text": "because it is playing hide and seek",
+              "text": "during the game",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "with wide, nervous eyes",
@@ -8916,14 +10069,14 @@
           ],
           "wrong": [
             {
-              "text": "brown",
+              "text": "curious",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "curious",
+              "text": "the green grass",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -8958,10 +10111,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 60
+      "order": 72
     },
     {
-      "id": "st_year4_animals_012",
+      "id": "st_year4_animals_024",
       "level": "year4",
       "topic": "animals",
       "imageId": "img637",
@@ -9068,14 +10221,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because it loves the green jungle",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -9099,14 +10252,14 @@
           ],
           "wrong": [
             {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because it loves the green jungle",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         },
@@ -9161,14 +10314,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because it loves the green jungle",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -9192,7 +10345,7 @@
           ],
           "wrong": [
             {
-              "text": "green",
+              "text": "friendly",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -9234,10 +10387,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 61
+      "order": 73
     },
     {
-      "id": "st_year4_animals_032",
+      "id": "st_year4_animals_044",
       "level": "year4",
       "topic": "animals",
       "imageId": "img642",
@@ -9339,9 +10492,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because it never eats meat",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "from a tall tree",
@@ -9427,9 +10580,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because it never eats meat",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "from a tall tree",
@@ -9458,14 +10611,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "tall",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -9501,10 +10654,10 @@
         "participial describer 'spotted' - check it is not half of a compound noun (spotted dinosaur)",
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 62
+      "order": 74
     },
     {
-      "id": "st_year4_animals_059",
+      "id": "st_year4_animals_071",
       "level": "year4",
       "topic": "animals",
       "imageId": "img649",
@@ -9602,12 +10755,12 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "on warm days",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "across the jungle floor",
+              "text": "on the jungle floor",
               "reason": "question",
               "answers": "where"
             }
@@ -9664,7 +10817,7 @@
               "answers": "how"
             },
             {
-              "text": "on the jungle floor",
+              "text": "across the jungle floor",
               "reason": "question",
               "answers": "where"
             }
@@ -9727,7 +10880,7 @@
       "warnings": [
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 63
+      "order": 75
     }
   ]
 }

@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year4_school.json",
   "tasks": [
     {
-      "id": "st_year4_school_002",
+      "id": "st_year4_school_005",
       "level": "year4",
       "topic": "school",
       "imageId": "img750",
@@ -190,9 +190,9 @@
               "answers": "how"
             },
             {
-              "text": "because his special day feels wonderful",
+              "text": "during the party",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -231,7 +231,89 @@
       "order": 1
     },
     {
-      "id": "st_year4_school_005",
+      "id": "st_year4_school_003",
+      "level": "year4",
+      "topic": "school",
+      "imageId": "img1109",
+      "image": "koleksigambar/basic_year4_school_laptop.png",
+      "sourceSentenceId": "s003",
+      "original": "We use a laptop to search for information.",
+      "translation": {
+        "ms": "Kami menggunakan komputer riba untuk mencari maklumat.",
+        "zh": "我们用笔记本电脑查找资料。",
+        "iba": "Kami ngena komputer riba ngiga keterangan."
+      },
+      "kernel": "We use to search for information.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We use"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "to search for information."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a laptop",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "laptop"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 1.2,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year4_school_008",
       "level": "year4",
       "topic": "school",
       "imageId": "img751",
@@ -279,14 +361,14 @@
           ],
           "wrong": [
             {
-              "text": "because it looks like a seashell",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "after school",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -322,10 +404,92 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
-      "id": "st_year4_school_006",
+      "id": "st_year4_school_002",
+      "level": "year4",
+      "topic": "school",
+      "imageId": "img1109",
+      "image": "koleksigambar/basic_year4_school_laptop.png",
+      "sourceSentenceId": "s002",
+      "original": "The screen shows a colourful map of the world.",
+      "translation": {
+        "ms": "Skrin itu menunjukkan peta dunia yang berwarna-warni.",
+        "zh": "屏幕上显示着一张彩色的世界地图。",
+        "iba": "Skrin nya nunjukka peta dunya ti bemacham warna."
+      },
+      "kernel": "The screen shows.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The screen shows"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a colourful map of the world",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the screen",
+        "determiner": "the",
+        "rest": "screen",
+        "headLemma": "screen",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "map"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.9,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year4_school_009",
       "level": "year4",
       "topic": "school",
       "imageId": "img751",
@@ -379,14 +543,14 @@
           ],
           "wrong": [
             {
-              "text": "after school",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "because it looks like a seashell",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -414,10 +578,10 @@
       "warnings": [
         "copula source: 'unlike' pinned as the complement"
       ],
-      "order": 3
+      "order": 5
     },
     {
-      "id": "st_year4_school_001",
+      "id": "st_year4_school_004",
       "level": "year4",
       "topic": "school",
       "imageId": "img750",
@@ -465,9 +629,9 @@
           ],
           "wrong": [
             {
-              "text": "during the party",
+              "text": "because his special day feels wonderful",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "around his birthday cake",
@@ -499,10 +663,84 @@
       "warnings": [
         "copula source: 'day' pinned as the complement"
       ],
-      "order": 4
+      "order": 6
     },
     {
-      "id": "st_year4_school_003",
+      "id": "st_year4_school_001",
+      "level": "year4",
+      "topic": "school",
+      "imageId": "img1109",
+      "image": "koleksigambar/basic_year4_school_laptop.png",
+      "sourceSentenceId": "s001",
+      "original": "An open laptop is on the school desk.",
+      "translation": {
+        "ms": "Sebuah komputer riba yang terbuka ada di atas meja sekolah.",
+        "zh": "学校的书桌上有一台打开的笔记本电脑。",
+        "iba": "Sebuah komputer riba ti dibuka bisi ba atas mija sekula."
+      },
+      "kernel": "A laptop is on the school desk.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "laptop is on the school desk."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "open",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 1.4,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'on' pinned as the complement"
+      ],
+      "order": 7
+    },
+    {
+      "id": "st_year4_school_006",
       "level": "year4",
       "topic": "school",
       "imageId": "img750",
@@ -550,14 +788,14 @@
           ],
           "wrong": [
             {
-              "text": "excited",
+              "text": "special",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "five bright candles",
+              "text": "excited",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -590,10 +828,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 5
+      "order": 8
     },
     {
-      "id": "st_year4_school_009",
+      "id": "st_year4_school_012",
       "level": "year4",
       "topic": "school",
       "imageId": "img758",
@@ -651,13 +889,13 @@
           ],
           "wrong": [
             {
-              "text": "on the notice board",
+              "text": "at a colourful timetable",
               "reason": "question"
             },
             {
-              "text": "proudly",
+              "text": "in the bright classroom",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -681,13 +919,13 @@
           ],
           "wrong": [
             {
-              "text": "at a colourful timetable",
-              "reason": "question"
+              "text": "in the bright classroom",
+              "reason": "question",
+              "answers": "where"
             },
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a colourful timetable",
+              "reason": "question"
             }
           ]
         }
@@ -719,10 +957,10 @@
       "warnings": [
         "very long what slot: 'a different weekly subject like Math or Art'"
       ],
-      "order": 6
+      "order": 9
     },
     {
-      "id": "st_year4_school_008",
+      "id": "st_year4_school_011",
       "level": "year4",
       "topic": "school",
       "imageId": "img758",
@@ -809,9 +1047,9 @@
               "answers": "what"
             },
             {
-              "text": "cheerful",
+              "text": "proudly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -848,10 +1086,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 7
+      "order": 10
     },
     {
-      "id": "st_year4_school_010",
+      "id": "st_year4_school_013",
       "level": "year4",
       "topic": "school",
       "imageId": "img758",
@@ -919,7 +1157,7 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -950,8 +1188,9 @@
           ],
           "wrong": [
             {
-              "text": "at a colourful timetable",
-              "reason": "question"
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "on the notice board",
@@ -979,8 +1218,9 @@
           ],
           "wrong": [
             {
-              "text": "at a colourful timetable",
-              "reason": "question"
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "on the notice board",
@@ -1040,9 +1280,9 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "proudly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "the timetable",
@@ -1078,10 +1318,10 @@
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'points' as a noun",
         "5 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 8
+      "order": 11
     },
     {
-      "id": "st_year4_school_004",
+      "id": "st_year4_school_007",
       "level": "year4",
       "topic": "school",
       "imageId": "img750",
@@ -1184,9 +1424,9 @@
           ],
           "wrong": [
             {
-              "text": "because his special day feels wonderful",
+              "text": "during the party",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "around his birthday cake",
@@ -1214,9 +1454,9 @@
           ],
           "wrong": [
             {
-              "text": "because his special day feels wonderful",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "around his birthday cake",
@@ -1244,9 +1484,9 @@
           ],
           "wrong": [
             {
-              "text": "because his special day feels wonderful",
+              "text": "during the party",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "around his birthday cake",
@@ -1311,9 +1551,9 @@
           ],
           "wrong": [
             {
-              "text": "excited",
+              "text": "happily",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "special",
@@ -1353,10 +1593,10 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year4_school_007",
+      "id": "st_year4_school_010",
       "level": "year4",
       "topic": "school",
       "imageId": "img751",
@@ -1432,9 +1672,9 @@
           ],
           "wrong": [
             {
-              "text": "the tall pink building",
+              "text": "because it looks like a seashell",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "his head and wonders",
@@ -1463,9 +1703,9 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because it looks like a seashell",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "after school",
@@ -1494,14 +1734,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after school",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because it looks like a seashell",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -1525,9 +1765,9 @@
           ],
           "wrong": [
             {
-              "text": "because it looks like a seashell",
+              "text": "the tall pink building",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "his head and wonders",
@@ -1556,14 +1796,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because it looks like a seashell",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "after school",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -1587,14 +1827,14 @@
           ],
           "wrong": [
             {
-              "text": "the tall pink building",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
-              "text": "strange",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "his head and wonders",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1629,7 +1869,7 @@
       "warnings": [
         "6 slots - more than year4 would normally show at once (3)"
       ],
-      "order": 10
+      "order": 13
     }
   ]
 }
