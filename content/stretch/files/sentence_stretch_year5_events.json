@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year5_events.json",
   "tasks": [
     {
-      "id": "st_year5_events_005",
+      "id": "st_year5_events_009",
       "level": "year5",
       "topic": "events",
       "imageId": "img789",
@@ -185,14 +185,14 @@
           ],
           "wrong": [
             {
-              "text": "because the festival has started",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "at night",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because the festival has started",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -231,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year5_events_028",
+      "id": "st_year5_events_032",
       "level": "year5",
       "topic": "events",
       "imageId": "img794",
@@ -284,9 +284,8 @@
               "answers": "when"
             },
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a kitchen sink",
+              "reason": "question"
             }
           ]
         }
@@ -318,7 +317,7 @@
       "order": 2
     },
     {
-      "id": "st_year5_events_001",
+      "id": "st_year5_events_005",
       "level": "year5",
       "topic": "events",
       "imageId": "img788",
@@ -366,14 +365,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because it is a birthday",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -412,7 +411,7 @@
       "order": 3
     },
     {
-      "id": "st_year5_events_004",
+      "id": "st_year5_events_008",
       "level": "year5",
       "topic": "events",
       "imageId": "img789",
@@ -508,7 +507,7 @@
       "order": 4
     },
     {
-      "id": "st_year5_events_011",
+      "id": "st_year5_events_015",
       "level": "year5",
       "topic": "events",
       "imageId": "img791",
@@ -556,13 +555,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "during the holidays",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "at a celebration",
-              "reason": "question"
             }
           ]
         }
@@ -601,7 +601,85 @@
       "order": 5
     },
     {
-      "id": "st_year5_events_012",
+      "id": "st_year5_events_004",
+      "level": "year5",
+      "topic": "events",
+      "imageId": "img1111",
+      "image": "koleksigambar/basic_year5_events_wash_your_face.png",
+      "sourceSentenceId": "s004",
+      "original": "Cold water makes me feel fresh and awake.",
+      "translation": {
+        "ms": "Air sejuk membuatkan saya berasa segar dan cergas.",
+        "zh": "冷水让我感到清爽又清醒。",
+        "iba": "Ai chelap ngasuh aku segar sereta jaga."
+      },
+      "kernel": "Water makes me feel fresh and awake.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "water makes me feel fresh and awake."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "cold",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on their face",
+              "reason": "question"
+            },
+            {
+              "text": "beside the sink",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 1.4,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 6
+    },
+    {
+      "id": "st_year5_events_016",
       "level": "year5",
       "topic": "events",
       "imageId": "img791",
@@ -655,14 +733,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "during the holidays",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -690,10 +768,10 @@
       "warnings": [
         "copula source: 'tradition' pinned as the complement"
       ],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year5_events_027",
+      "id": "st_year5_events_031",
       "level": "year5",
       "topic": "events",
       "imageId": "img794",
@@ -741,9 +819,8 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a kitchen sink",
+              "reason": "question"
             },
             {
               "text": "after dinner",
@@ -776,10 +853,10 @@
       "warnings": [
         "copula source: 'chore' pinned as the complement"
       ],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year5_events_032",
+      "id": "st_year5_events_036",
       "level": "year5",
       "topic": "events",
       "imageId": "img795",
@@ -833,11 +910,11 @@
           ],
           "wrong": [
             {
-              "text": "at a celebration",
+              "text": "under the colourful bunting",
               "reason": "question"
             },
             {
-              "text": "under the colourful bunting",
+              "text": "in bright costumes",
               "reason": "question"
             }
           ]
@@ -866,10 +943,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year5_events_013",
+      "id": "st_year5_events_017",
       "level": "year5",
       "topic": "events",
       "imageId": "img791",
@@ -913,8 +990,9 @@
           ],
           "wrong": [
             {
-              "text": "at a celebration",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "during the holidays",
@@ -955,10 +1033,10 @@
       "warnings": [
         "participial describer 'Wrapped' - check it is not half of a compound noun (Wrapped presents)"
       ],
-      "order": 9
+      "order": 10
     },
     {
-      "id": "st_year5_events_006",
+      "id": "st_year5_events_010",
       "level": "year5",
       "topic": "events",
       "imageId": "img789",
@@ -1006,14 +1084,14 @@
           ],
           "wrong": [
             {
-              "text": "the spectacular firework display",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the festival has started",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the spectacular firework display",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1048,10 +1126,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 10
+      "order": 11
     },
     {
-      "id": "st_year5_events_022",
+      "id": "st_year5_events_026",
       "level": "year5",
       "topic": "events",
       "imageId": "img793",
@@ -1113,14 +1191,13 @@
           ],
           "wrong": [
             {
-              "text": "along the street",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "during the parade",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "in colourful costumes",
+              "reason": "question"
             }
           ]
         },
@@ -1144,8 +1221,9 @@
           ],
           "wrong": [
             {
-              "text": "in colourful costumes",
-              "reason": "question"
+              "text": "with a parade",
+              "reason": "question",
+              "answers": "withwhat"
             },
             {
               "text": "because everyone enjoys music",
@@ -1180,10 +1258,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 11
+      "order": 12
     },
     {
-      "id": "st_year5_events_002",
+      "id": "st_year5_events_006",
       "level": "year5",
       "topic": "events",
       "imageId": "img788",
@@ -1235,14 +1313,14 @@
           ],
           "wrong": [
             {
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because it is a birthday",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "during the celebration",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -1271,9 +1349,9 @@
               "answers": "how"
             },
             {
-              "text": "because it is a birthday",
+              "text": "during the celebration",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -1303,10 +1381,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 13
     },
     {
-      "id": "st_year5_events_008",
+      "id": "st_year5_events_012",
       "level": "year5",
       "topic": "events",
       "imageId": "img790",
@@ -1393,14 +1471,14 @@
           ],
           "wrong": [
             {
-              "text": "in the morning",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because a sunny day begins",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1437,10 +1515,138 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 14
     },
     {
-      "id": "st_year5_events_010",
+      "id": "st_year5_events_001",
+      "level": "year5",
+      "topic": "events",
+      "imageId": "img1111",
+      "image": "koleksigambar/basic_year5_events_wash_your_face.png",
+      "sourceSentenceId": "s001",
+      "original": "The child is splashing water on their face.",
+      "translation": {
+        "ms": "Kanak-kanak itu sedang memercikkan air ke mukanya.",
+        "zh": "孩子正往脸上泼水。",
+        "iba": "Anak mit nya benung nyimbur ai ngagai muka iya."
+      },
+      "kernel": "The child is splashing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The child is splashing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "water",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on their face",
+              "reason": "question"
+            },
+            {
+              "text": "beside the sink",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on their face",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my face",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "clean",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the child",
+        "determiner": "the",
+        "rest": "child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "water"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.1,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 15
+    },
+    {
+      "id": "st_year5_events_014",
       "level": "year5",
       "topic": "events",
       "imageId": "img791",
@@ -1496,9 +1702,9 @@
               "reason": "question"
             },
             {
-              "text": "because everyone feels grateful",
+              "text": "during the holidays",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -1522,14 +1728,14 @@
           ],
           "wrong": [
             {
-              "text": "because everyone feels grateful",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "during the holidays",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "joyful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1566,10 +1772,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year5_events_015",
+      "id": "st_year5_events_019",
       "level": "year5",
       "topic": "events",
       "imageId": "img792",
@@ -1625,9 +1831,9 @@
               "reason": "question"
             },
             {
-              "text": "because a warm breakfast gives everyone energy",
+              "text": "before school",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -1657,14 +1863,14 @@
           ],
           "wrong": [
             {
-              "text": "because a warm breakfast gives everyone energy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "good",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "before school",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -1701,10 +1907,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year5_events_025",
+      "id": "st_year5_events_029",
       "level": "year5",
       "topic": "events",
       "imageId": "img794",
@@ -1760,9 +1966,9 @@
               "reason": "question"
             },
             {
-              "text": "carefully",
+              "text": "because the kitchen must stay clean",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -1792,14 +1998,14 @@
           ],
           "wrong": [
             {
+              "text": "because the kitchen must stay clean",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "a white plate",
               "reason": "question",
               "answers": "what"
-            },
-            {
-              "text": "helpful",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         }
@@ -1836,10 +2042,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year5_events_020",
+      "id": "st_year5_events_024",
       "level": "year5",
       "topic": "events",
       "imageId": "img793",
@@ -1895,9 +2101,9 @@
               "reason": "question"
             },
             {
-              "text": "because everyone enjoys music",
+              "text": "with a parade",
               "reason": "question",
-              "answers": "why"
+              "answers": "withwhat"
             }
           ]
         },
@@ -1965,10 +2171,255 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year5_events_026",
+      "id": "st_year5_events_002",
+      "level": "year5",
+      "topic": "events",
+      "imageId": "img1111",
+      "image": "koleksigambar/basic_year5_events_wash_your_face.png",
+      "sourceSentenceId": "s002",
+      "original": "I wash my face every morning.",
+      "translation": {
+        "ms": "Saya mencuci muka setiap pagi.",
+        "zh": "我每天早上洗脸。",
+        "iba": "Aku basuh muka tiap pagi."
+      },
+      "kernel": "I wash.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I wash"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "my face",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on their face",
+              "reason": "question"
+            },
+            {
+              "text": "beside the sink",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "howoften",
+          "shape": "phrase",
+          "stage": 3,
+          "question": {
+            "en": "How often?",
+            "ms": "Berapa kerap?",
+            "zh": "多久一次？",
+            "iba": "Berapa kali?"
+          },
+          "options": [
+            {
+              "text": "every morning",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my face",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "face"
+      },
+      "skills": [
+        "what",
+        "howoften"
+      ],
+      "stage": 7,
+      "difficulty": 6.3,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 2.7,
+        "shapes": 2.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 20
+    },
+    {
+      "id": "st_year5_events_003",
+      "level": "year5",
+      "topic": "events",
+      "imageId": "img1111",
+      "image": "koleksigambar/basic_year5_events_wash_your_face.png",
+      "sourceSentenceId": "s003",
+      "original": "A clean towel is hanging beside the sink.",
+      "translation": {
+        "ms": "Sehelai tuala bersih tergantung di sebelah singki.",
+        "zh": "一条干净的毛巾挂在洗手盆旁边。",
+        "iba": "Siti tuala ti bersih begantung di sebelah singki."
+      },
+      "kernel": "A towel is hanging.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "towel is hanging"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "clean",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "beside the sink",
+              "reason": "question"
+            },
+            {
+              "text": "on their face",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "beside the sink",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "clean",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "my face",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 21
+    },
+    {
+      "id": "st_year5_events_030",
       "level": "year5",
       "topic": "events",
       "imageId": "img794",
@@ -2029,8 +2480,9 @@
               "answers": "when"
             },
             {
-              "text": "at a kitchen sink",
-              "reason": "question"
+              "text": "because the kitchen must stay clean",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2059,9 +2511,9 @@
               "answers": "what"
             },
             {
-              "text": "because the kitchen must stay clean",
+              "text": "a white plate",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2098,10 +2550,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 22
     },
     {
-      "id": "st_year5_events_030",
+      "id": "st_year5_events_034",
       "level": "year5",
       "topic": "events",
       "imageId": "img795",
@@ -2189,14 +2641,14 @@
           ],
           "wrong": [
             {
-              "text": "cheerfully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "fun",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "cheerfully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -2233,10 +2685,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 23
     },
     {
-      "id": "st_year5_events_018",
+      "id": "st_year5_events_022",
       "level": "year5",
       "topic": "events",
       "imageId": "img792",
@@ -2296,14 +2748,14 @@
           ],
           "wrong": [
             {
-              "text": "because a warm breakfast gives everyone energy",
+              "text": "for the whole family",
               "reason": "question",
-              "answers": "why"
+              "answers": "forwhom"
             },
             {
-              "text": "before school",
+              "text": "for the family",
               "reason": "question",
-              "answers": "when"
+              "answers": "forwhom"
             }
           ]
         },
@@ -2327,13 +2779,14 @@
           ],
           "wrong": [
             {
-              "text": "because a warm breakfast gives everyone energy",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "at a kitchen stove",
-              "reason": "question"
+              "text": "before school",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -2383,10 +2836,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 24
     },
     {
-      "id": "st_year5_events_016",
+      "id": "st_year5_events_020",
       "level": "year5",
       "topic": "events",
       "imageId": "img792",
@@ -2443,9 +2896,9 @@
               "answers": "when"
             },
             {
-              "text": "slowly",
+              "text": "because a warm breakfast gives everyone energy",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -2501,10 +2954,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 25
     },
     {
-      "id": "st_year5_events_021",
+      "id": "st_year5_events_025",
       "level": "year5",
       "topic": "events",
       "imageId": "img793",
@@ -2612,8 +3065,9 @@
               "answers": "where"
             },
             {
-              "text": "in colourful costumes",
-              "reason": "question"
+              "text": "with a parade",
+              "reason": "question",
+              "answers": "withwhat"
             }
           ]
         },
@@ -2637,14 +3091,14 @@
           ],
           "wrong": [
             {
-              "text": "because everyone enjoys music",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "during the parade",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "smart",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -2677,10 +3131,10 @@
       "warnings": [
         "participial describer 'marching' - check it is not half of a compound noun (marching band)"
       ],
-      "order": 22
+      "order": 26
     },
     {
-      "id": "st_year5_events_023",
+      "id": "st_year5_events_027",
       "level": "year5",
       "topic": "events",
       "imageId": "img793",
@@ -2740,14 +3194,14 @@
           ],
           "wrong": [
             {
-              "text": "because everyone enjoys music",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the parade",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because everyone enjoys music",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2776,9 +3230,9 @@
               "answers": "withwhat"
             },
             {
-              "text": "because everyone enjoys music",
+              "text": "during the parade",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -2847,10 +3301,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 27
     },
     {
-      "id": "st_year5_events_017",
+      "id": "st_year5_events_021",
       "level": "year5",
       "topic": "events",
       "imageId": "img792",
@@ -2956,14 +3410,14 @@
           ],
           "wrong": [
             {
-              "text": "because a warm breakfast gives everyone energy",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "two fresh eggs",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because a warm breakfast gives everyone energy",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2994,10 +3448,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 28
     },
     {
-      "id": "st_year5_events_033",
+      "id": "st_year5_events_037",
       "level": "year5",
       "topic": "events",
       "imageId": "img795",
@@ -3212,10 +3666,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 29
     },
     {
-      "id": "st_year5_events_031",
+      "id": "st_year5_events_035",
       "level": "year5",
       "topic": "events",
       "imageId": "img795",
@@ -3263,14 +3717,14 @@
           ],
           "wrong": [
             {
-              "text": "fun",
+              "text": "happy",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "happy",
+              "text": "cheerfully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -3303,10 +3757,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 30
     },
     {
-      "id": "st_year5_events_007",
+      "id": "st_year5_events_011",
       "level": "year5",
       "topic": "events",
       "imageId": "img789",
@@ -3378,9 +3832,9 @@
           ],
           "wrong": [
             {
-              "text": "the dark sky",
+              "text": "because the festival has started",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the night sky",
@@ -3414,9 +3868,9 @@
               "answers": "when"
             },
             {
-              "text": "loudly",
+              "text": "because the festival has started",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3440,9 +3894,9 @@
           ],
           "wrong": [
             {
-              "text": "because the festival has started",
+              "text": "the dark sky",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the night sky",
@@ -3502,9 +3956,9 @@
           ],
           "wrong": [
             {
-              "text": "the dark sky",
+              "text": "bright",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "the spectacular firework display",
@@ -3544,10 +3998,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 27
+      "order": 31
     },
     {
-      "id": "st_year5_events_009",
+      "id": "st_year5_events_013",
       "level": "year5",
       "topic": "events",
       "imageId": "img790",
@@ -3619,14 +4073,14 @@
           ],
           "wrong": [
             {
-              "text": "both arms",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because a sunny day begins",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "both arms",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3650,9 +4104,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "in the morning",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "because a sunny day begins",
@@ -3712,14 +4166,14 @@
           ],
           "wrong": [
             {
+              "text": "because a sunny day begins",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "in the morning",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         },
@@ -3743,14 +4197,14 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "both arms",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "cheerful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -3785,10 +4239,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 28
+      "order": 32
     },
     {
-      "id": "st_year5_events_029",
+      "id": "st_year5_events_033",
       "level": "year5",
       "topic": "events",
       "imageId": "img794",
@@ -3891,9 +4345,9 @@
           ],
           "wrong": [
             {
-              "text": "because the kitchen must stay clean",
+              "text": "after dinner",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "at a kitchen sink",
@@ -3921,9 +4375,9 @@
           ],
           "wrong": [
             {
-              "text": "a white plate",
+              "text": "because the kitchen must stay clean",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "every plate",
@@ -3982,14 +4436,14 @@
           ],
           "wrong": [
             {
-              "text": "a white plate",
+              "text": "helpful",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "every plate",
+              "text": "common",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -4024,10 +4478,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 29
+      "order": 33
     },
     {
-      "id": "st_year5_events_019",
+      "id": "st_year5_events_023",
       "level": "year5",
       "topic": "events",
       "imageId": "img792",
@@ -4095,9 +4549,9 @@
           ],
           "wrong": [
             {
-              "text": "two fresh eggs",
+              "text": "because a warm breakfast gives everyone energy",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a warm meal",
@@ -4126,13 +4580,14 @@
           ],
           "wrong": [
             {
-              "text": "before school",
+              "text": "because a warm breakfast gives everyone energy",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "at a kitchen stove",
-              "reason": "question"
+              "text": "for the family",
+              "reason": "question",
+              "answers": "forwhom"
             }
           ]
         },
@@ -4156,9 +4611,9 @@
           ],
           "wrong": [
             {
-              "text": "before school",
+              "text": "because a warm breakfast gives everyone energy",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "at a kitchen stove",
@@ -4192,9 +4647,9 @@
           ],
           "wrong": [
             {
-              "text": "two fresh eggs",
+              "text": "because a warm breakfast gives everyone energy",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a warm meal",
@@ -4223,14 +4678,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
-              "text": "good",
+              "text": "cheerful",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "a warm meal",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -4265,10 +4720,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 30
+      "order": 34
     },
     {
-      "id": "st_year5_events_024",
+      "id": "st_year5_events_028",
       "level": "year5",
       "topic": "events",
       "imageId": "img793",
@@ -4380,8 +4835,9 @@
               "answers": "when"
             },
             {
-              "text": "in colourful costumes",
-              "reason": "question"
+              "text": "with a parade",
+              "reason": "question",
+              "answers": "withwhat"
             }
           ]
         },
@@ -4410,8 +4866,9 @@
               "answers": "how"
             },
             {
-              "text": "in colourful costumes",
-              "reason": "question"
+              "text": "along the street",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4471,9 +4928,8 @@
               "answers": "when"
             },
             {
-              "text": "along the street",
-              "reason": "question",
-              "answers": "where"
+              "text": "in colourful costumes",
+              "reason": "question"
             }
           ]
         },
@@ -4540,10 +4996,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 31
+      "order": 35
     },
     {
-      "id": "st_year5_events_003",
+      "id": "st_year5_events_007",
       "level": "year5",
       "topic": "events",
       "imageId": "img788",
@@ -4619,12 +5075,12 @@
           ],
           "wrong": [
             {
-              "text": "their party hats",
+              "text": "because it is a birthday",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "the small table",
+              "text": "his birthday",
               "reason": "question",
               "answers": "what"
             }
@@ -4686,9 +5142,9 @@
               "answers": "why"
             },
             {
-              "text": "proudly",
+              "text": "during the celebration",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -4712,12 +5168,12 @@
           ],
           "wrong": [
             {
-              "text": "because it is a birthday",
+              "text": "their party hats",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "the small table",
+              "text": "his birthday",
               "reason": "question",
               "answers": "what"
             }
@@ -4774,14 +5230,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
-              "text": "his birthday",
+              "text": "their party hats",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "colourful",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -4817,10 +5273,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 32
+      "order": 36
     },
     {
-      "id": "st_year5_events_014",
+      "id": "st_year5_events_018",
       "level": "year5",
       "topic": "events",
       "imageId": "img791",
@@ -4974,9 +5430,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because everyone feels grateful",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "at a celebration",
@@ -5047,7 +5503,7 @@
         "participial describer 'loving' - check it is not half of a compound noun (loving family)",
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 33
+      "order": 37
     }
   ]
 }

@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year5_food.json",
   "tasks": [
     {
-      "id": "st_year5_food_004",
+      "id": "st_year5_food_008",
       "level": "year5",
       "topic": "food",
       "imageId": "img797",
@@ -185,14 +185,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after school",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because small slices are easy to eat",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -231,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year5_food_032",
+      "id": "st_year5_food_036",
       "level": "year5",
       "topic": "food",
       "imageId": "img804",
@@ -279,14 +279,13 @@
           ],
           "wrong": [
             {
+              "text": "between two slices of bread",
+              "reason": "question"
+            },
+            {
               "text": "at lunch",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -325,7 +324,99 @@
       "order": 2
     },
     {
-      "id": "st_year5_food_028",
+      "id": "st_year5_food_002",
+      "level": "year5",
+      "topic": "food",
+      "imageId": "img1112",
+      "image": "koleksigambar/basic_year5_food_stew.png",
+      "sourceSentenceId": "s002",
+      "original": "It has big chunks of chicken, potato and carrot.",
+      "translation": {
+        "ms": "Ia ada ketulan besar ayam, kentang dan lobak merah.",
+        "zh": "里面有大块的鸡肉、土豆和胡萝卜。",
+        "iba": "Iya bisi ketul besai manuk, ubi kentang enggau lobak mirah."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "big chunks of chicken, potato and carrot",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in a clay pot",
+              "reason": "question"
+            },
+            {
+              "text": "from the pot",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "chunk"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year5_food_032",
       "level": "year5",
       "topic": "food",
       "imageId": "img803",
@@ -378,9 +469,9 @@
               "answers": "when"
             },
             {
-              "text": "carefully",
+              "text": "because the soft rice is sticky",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -406,10 +497,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year5_food_005",
+      "id": "st_year5_food_009",
       "level": "year5",
       "topic": "food",
       "imageId": "img797",
@@ -463,14 +554,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "after school",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "because small slices are easy to eat",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -496,10 +587,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year5_food_014",
+      "id": "st_year5_food_018",
       "level": "year5",
       "topic": "food",
       "imageId": "img799",
@@ -552,9 +643,9 @@
               "answers": "when"
             },
             {
-              "text": "slowly",
+              "text": "in a kitchen",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         }
@@ -580,10 +671,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year5_food_025",
+      "id": "st_year5_food_029",
       "level": "year5",
       "topic": "food",
       "imageId": "img802",
@@ -631,14 +722,14 @@
           ],
           "wrong": [
             {
+              "text": "on Friday nights",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "eagerly",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because the melted cheese stretches",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -666,10 +757,10 @@
       "warnings": [
         "copula source: 'meal' pinned as the complement"
       ],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year5_food_008",
+      "id": "st_year5_food_012",
       "level": "year5",
       "topic": "food",
       "imageId": "img798",
@@ -757,10 +848,10 @@
       "warnings": [
         "copula source: 'source' pinned as the complement"
       ],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year5_food_001",
+      "id": "st_year5_food_005",
       "level": "year5",
       "topic": "food",
       "imageId": "img796",
@@ -813,8 +904,9 @@
               "answers": "why"
             },
             {
-              "text": "with fresh lettuce",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -842,10 +934,10 @@
       "warnings": [
         "copula source: 'meal' pinned as the complement"
       ],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year5_food_027",
+      "id": "st_year5_food_031",
       "level": "year5",
       "topic": "food",
       "imageId": "img803",
@@ -893,14 +985,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because the soft rice is sticky",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "at lunch",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -928,10 +1020,10 @@
       "warnings": [
         "copula source: 'food' pinned as the complement"
       ],
-      "order": 9
+      "order": 10
     },
     {
-      "id": "st_year5_food_018",
+      "id": "st_year5_food_022",
       "level": "year5",
       "topic": "food",
       "imageId": "img800",
@@ -985,9 +1077,8 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a paper menu",
+              "reason": "question"
             },
             {
               "text": "at a menu",
@@ -1019,10 +1110,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 10
+      "order": 11
     },
     {
-      "id": "st_year5_food_040",
+      "id": "st_year5_food_044",
       "level": "year5",
       "topic": "food",
       "imageId": "img806",
@@ -1070,12 +1161,12 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "before the match",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
-              "text": "on a giant scale",
+              "text": "in a playful cartoon style",
               "reason": "question"
             }
           ]
@@ -1104,10 +1195,10 @@
       "warnings": [
         "copula source: 'tool' pinned as the complement"
       ],
-      "order": 11
+      "order": 12
     },
     {
-      "id": "st_year5_food_013",
+      "id": "st_year5_food_017",
       "level": "year5",
       "topic": "food",
       "imageId": "img799",
@@ -1209,10 +1300,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 12
+      "order": 13
     },
     {
-      "id": "st_year5_food_010",
+      "id": "st_year5_food_014",
       "level": "year5",
       "topic": "food",
       "imageId": "img798",
@@ -1308,10 +1399,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 14
     },
     {
-      "id": "st_year5_food_007",
+      "id": "st_year5_food_011",
       "level": "year5",
       "topic": "food",
       "imageId": "img798",
@@ -1359,14 +1450,14 @@
           ],
           "wrong": [
             {
+              "text": "roasted",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "a crispy golden drumstick",
-              "reason": "question",
-              "answers": "what"
             }
           ]
         }
@@ -1394,10 +1485,101 @@
       "warnings": [
         "subject descriptor 'chicken drumstick' is not the head of the kernel - dropped"
       ],
-      "order": 14
+      "order": 15
     },
     {
-      "id": "st_year5_food_031",
+      "id": "st_year5_food_001",
+      "level": "year5",
+      "topic": "food",
+      "imageId": "img1112",
+      "image": "koleksigambar/basic_year5_food_stew.png",
+      "sourceSentenceId": "s001",
+      "original": "The stew is cooking in a clay pot.",
+      "translation": {
+        "ms": "Rebusan itu sedang dimasak di dalam periuk tanah liat.",
+        "zh": "炖菜正在陶锅里煮着。",
+        "iba": "Lauk rebus nya benung ditanak dalam periuk tanah liat."
+      },
+      "kernel": "The stew is cooking.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The stew is cooking"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in a clay pot",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the stew",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "hot",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the stew",
+        "determiner": "the",
+        "rest": "stew",
+        "headLemma": "stew",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 16
+    },
+    {
+      "id": "st_year5_food_035",
       "level": "year5",
       "topic": "food",
       "imageId": "img804",
@@ -1445,12 +1627,12 @@
           ],
           "wrong": [
             {
-              "text": "because it has fresh lettuce and tomato",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "a thick sandwich",
+              "text": "a fresh sandwich",
               "reason": "question",
               "answers": "what"
             }
@@ -1485,10 +1667,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year5_food_022",
+      "id": "st_year5_food_026",
       "level": "year5",
       "topic": "food",
       "imageId": "img801",
@@ -1540,13 +1722,14 @@
           ],
           "wrong": [
             {
+              "text": "because the thick red sauce tastes rich",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "at dinner",
               "reason": "question",
               "answers": "when"
-            },
-            {
-              "text": "from the hot pasta",
-              "reason": "question"
             }
           ]
         },
@@ -1575,9 +1758,9 @@
               "answers": "how"
             },
             {
-              "text": "because the thick red sauce tastes rich",
+              "text": "gently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -1605,10 +1788,10 @@
       "warnings": [
         "copula source: 'dish' pinned as the complement"
       ],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year5_food_009",
+      "id": "st_year5_food_013",
       "level": "year5",
       "topic": "food",
       "imageId": "img798",
@@ -1660,14 +1843,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because chicken gives us protein",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "at dinner",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -1697,13 +1880,13 @@
           ],
           "wrong": [
             {
+              "text": "on a plate",
+              "reason": "question"
+            },
+            {
               "text": "because chicken gives us protein",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "on a plate",
-              "reason": "question"
             }
           ]
         }
@@ -1731,10 +1914,10 @@
       "warnings": [
         "copula source: 'meal' pinned as the complement"
       ],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year5_food_024",
+      "id": "st_year5_food_028",
       "level": "year5",
       "topic": "food",
       "imageId": "img802",
@@ -1790,9 +1973,9 @@
           ],
           "wrong": [
             {
-              "text": "eagerly",
+              "text": "because the melted cheese stretches",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "on Friday nights",
@@ -1821,9 +2004,9 @@
           ],
           "wrong": [
             {
-              "text": "because the melted cheese stretches",
+              "text": "eagerly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "on Friday nights",
@@ -1858,10 +2041,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year5_food_017",
+      "id": "st_year5_food_021",
       "level": "year5",
       "topic": "food",
       "imageId": "img800",
@@ -1988,10 +2171,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year5_food_033",
+      "id": "st_year5_food_037",
       "level": "year5",
       "topic": "food",
       "imageId": "img804",
@@ -2117,10 +2300,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year5_food_030",
+      "id": "st_year5_food_034",
       "level": "year5",
       "topic": "food",
       "imageId": "img804",
@@ -2217,8 +2400,9 @@
               "answers": "when"
             },
             {
-              "text": "between two slices of bread",
-              "reason": "question"
+              "text": "because it has fresh lettuce and tomato",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2250,10 +2434,253 @@
       "warnings": [
         "participial describer 'sliced' - check it is not half of a compound noun (sliced sandwich)"
       ],
-      "order": 21
+      "order": 23
     },
     {
-      "id": "st_year5_food_035",
+      "id": "st_year5_food_003",
+      "level": "year5",
+      "topic": "food",
+      "imageId": "img1112",
+      "image": "koleksigambar/basic_year5_food_stew.png",
+      "sourceSentenceId": "s003",
+      "original": "Hot steam is rising from the pot.",
+      "translation": {
+        "ms": "Wap panas sedang naik dari periuk itu.",
+        "zh": "热气正从锅里冒出来。",
+        "iba": "Wap angat benung niki ari periuk nya."
+      },
+      "kernel": "Steam is rising.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "steam is rising"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "hot",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "from the pot",
+              "reason": "question"
+            },
+            {
+              "text": "with a wooden ladle",
+              "reason": "question",
+              "answers": "withwhat"
+            }
+          ]
+        },
+        {
+          "kind": "fromwhere",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "From where?",
+            "ms": "Dari mana?",
+            "zh": "从哪里？",
+            "iba": "Ari dini?"
+          },
+          "options": [
+            {
+              "text": "from the pot",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "hot",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "the stew",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "fromwhere"
+      ],
+      "stage": 7,
+      "difficulty": 7.8,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 5.0,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 24
+    },
+    {
+      "id": "st_year5_food_004",
+      "level": "year5",
+      "topic": "food",
+      "imageId": "img1112",
+      "image": "koleksigambar/basic_year5_food_stew.png",
+      "sourceSentenceId": "s004",
+      "original": "We serve the stew with a wooden ladle.",
+      "translation": {
+        "ms": "Kami menghidangkan rebusan itu dengan senduk kayu.",
+        "zh": "我们用木勺盛炖菜。",
+        "iba": "Kami nyenduk lauk rebus nya enggau senduk kayu."
+      },
+      "kernel": "We serve.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We serve"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the stew",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with a wooden ladle",
+              "reason": "question",
+              "answers": "withwhat"
+            },
+            {
+              "text": "in a clay pot",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "withwhat",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "With what?",
+            "ms": "Dengan apa?",
+            "zh": "用什么？",
+            "iba": "Ngena nama?"
+          },
+          "options": [
+            {
+              "text": "with a wooden ladle",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the stew",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "stew"
+      },
+      "skills": [
+        "what",
+        "withwhat"
+      ],
+      "stage": 7,
+      "difficulty": 8.2,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 4.0,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 25
+    },
+    {
+      "id": "st_year5_food_039",
       "level": "year5",
       "topic": "food",
       "imageId": "img805",
@@ -2309,9 +2736,9 @@
               "reason": "question"
             },
             {
-              "text": "on cold days",
+              "text": "with a spoon",
               "reason": "question",
-              "answers": "when"
+              "answers": "withwhat"
             }
           ]
         },
@@ -2335,12 +2762,12 @@
           ],
           "wrong": [
             {
-              "text": "because it warms our bodies",
+              "text": "gently",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
-              "text": "gently",
+              "text": "slowly",
               "reason": "question",
               "answers": "how"
             }
@@ -2379,10 +2806,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 26
     },
     {
-      "id": "st_year5_food_021",
+      "id": "st_year5_food_025",
       "level": "year5",
       "topic": "food",
       "imageId": "img801",
@@ -2440,14 +2867,14 @@
           ],
           "wrong": [
             {
-              "text": "because the thick red sauce tastes rich",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the hot spaghetti",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because the thick red sauce tastes rich",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2482,9 +2909,9 @@
               "answers": "how"
             },
             {
-              "text": "at dinner",
+              "text": "Italian",
               "reason": "question",
-              "answers": "when"
+              "answers": "whatkind"
             }
           ]
         }
@@ -2518,10 +2945,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 27
     },
     {
-      "id": "st_year5_food_036",
+      "id": "st_year5_food_040",
       "level": "year5",
       "topic": "food",
       "imageId": "img805",
@@ -2579,14 +3006,14 @@
           ],
           "wrong": [
             {
-              "text": "her soup",
+              "text": "the hot orange soup",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "because it warms our bodies",
+              "text": "her soup",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         },
@@ -2627,9 +3054,9 @@
               "answers": "how"
             },
             {
-              "text": "because it warms our bodies",
+              "text": "her soup",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         }
@@ -2663,10 +3090,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 28
     },
     {
-      "id": "st_year5_food_002",
+      "id": "st_year5_food_006",
       "level": "year5",
       "topic": "food",
       "imageId": "img796",
@@ -2761,9 +3188,9 @@
               "reason": "question"
             },
             {
-              "text": "happily",
+              "text": "at lunch",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -2787,14 +3214,14 @@
           ],
           "wrong": [
             {
-              "text": "a thick juicy burger",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it tastes delicious",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a thick juicy burger",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -2832,10 +3259,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 29
     },
     {
-      "id": "st_year5_food_037",
+      "id": "st_year5_food_041",
       "level": "year5",
       "topic": "food",
       "imageId": "img805",
@@ -2896,7 +3323,7 @@
               "answers": "withwhat"
             },
             {
-              "text": "from the hot soup",
+              "text": "in it",
               "reason": "question"
             }
           ]
@@ -2932,9 +3359,9 @@
               "answers": "what"
             },
             {
-              "text": "because it warms our bodies",
+              "text": "the hot orange soup",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             }
           ]
         },
@@ -2963,9 +3390,9 @@
               "answers": "what"
             },
             {
-              "text": "the hot orange soup",
+              "text": "because it warms our bodies",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         }
@@ -3003,10 +3430,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 30
     },
     {
-      "id": "st_year5_food_012",
+      "id": "st_year5_food_016",
       "level": "year5",
       "topic": "food",
       "imageId": "img799",
@@ -3062,11 +3489,12 @@
           ],
           "wrong": [
             {
-              "text": "on a cutting board",
-              "reason": "question"
+              "text": "in a kitchen",
+              "reason": "question",
+              "answers": "where"
             },
             {
-              "text": "carefully",
+              "text": "slowly",
               "reason": "question",
               "answers": "how"
             }
@@ -3092,14 +3520,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because a sharp knife can cut fingers",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "careful",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         },
@@ -3123,14 +3551,14 @@
           ],
           "wrong": [
             {
-              "text": "after lunch",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "a juicy orange",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -3167,10 +3595,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 31
     },
     {
-      "id": "st_year5_food_020",
+      "id": "st_year5_food_024",
       "level": "year5",
       "topic": "food",
       "imageId": "img801",
@@ -3222,9 +3650,9 @@
           ],
           "wrong": [
             {
-              "text": "at dinner",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "from the hot pasta",
@@ -3291,10 +3719,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 32
     },
     {
-      "id": "st_year5_food_016",
+      "id": "st_year5_food_020",
       "level": "year5",
       "topic": "food",
       "imageId": "img800",
@@ -3346,12 +3774,12 @@
           ],
           "wrong": [
             {
-              "text": "polite",
+              "text": "carefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "important",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -3415,10 +3843,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'points' as a noun"
       ],
-      "order": 29
+      "order": 33
     },
     {
-      "id": "st_year5_food_039",
+      "id": "st_year5_food_043",
       "level": "year5",
       "topic": "food",
       "imageId": "img806",
@@ -3478,13 +3906,13 @@
           ],
           "wrong": [
             {
-              "text": "on a giant scale",
+              "text": "in a playful cartoon style",
               "reason": "question"
             },
             {
-              "text": "proudly",
+              "text": "because they must know their weight",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3574,9 +4002,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "before the match",
+              "text": "heavy",
               "reason": "question",
-              "answers": "when"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3606,10 +4034,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 30
+      "order": 34
     },
     {
-      "id": "st_year5_food_019",
+      "id": "st_year5_food_023",
       "level": "year5",
       "topic": "food",
       "imageId": "img800",
@@ -3677,14 +4105,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "polite",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "her favourite dish",
+              "text": "important",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         },
@@ -3708,9 +4136,8 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a paper menu",
+              "reason": "question"
             },
             {
               "text": "at a menu",
@@ -3738,9 +4165,8 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
+              "text": "at a paper menu",
+              "reason": "question"
             },
             {
               "text": "at a menu",
@@ -3799,9 +4225,9 @@
               "answers": "how"
             },
             {
-              "text": "her favourite dish",
+              "text": "important",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3832,10 +4258,10 @@
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'points' as a noun",
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 31
+      "order": 35
     },
     {
-      "id": "st_year5_food_003",
+      "id": "st_year5_food_007",
       "level": "year5",
       "topic": "food",
       "imageId": "img796",
@@ -3899,14 +4325,14 @@
           ],
           "wrong": [
             {
-              "text": "a thick juicy burger",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it tastes delicious",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a thick juicy burger",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3930,14 +4356,14 @@
           ],
           "wrong": [
             {
-              "text": "a thick juicy burger",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it tastes delicious",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a thick juicy burger",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3961,9 +4387,9 @@
           ],
           "wrong": [
             {
-              "text": "at lunch",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "with fresh lettuce",
@@ -3991,9 +4417,9 @@
           ],
           "wrong": [
             {
-              "text": "a thick juicy burger",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
               "text": "popular",
@@ -4039,10 +4465,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 32
+      "order": 36
     },
     {
-      "id": "st_year5_food_029",
+      "id": "st_year5_food_033",
       "level": "year5",
       "topic": "food",
       "imageId": "img803",
@@ -4163,9 +4589,9 @@
               "answers": "why"
             },
             {
-              "text": "at lunch",
+              "text": "carefully",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -4194,7 +4620,7 @@
               "answers": "how"
             },
             {
-              "text": "staple",
+              "text": "steamed",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -4237,10 +4663,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 33
+      "order": 37
     },
     {
-      "id": "st_year5_food_011",
+      "id": "st_year5_food_015",
       "level": "year5",
       "topic": "food",
       "imageId": "img798",
@@ -4366,9 +4792,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "at dinner",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "on a plate",
@@ -4444,10 +4870,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 34
+      "order": 38
     },
     {
-      "id": "st_year5_food_026",
+      "id": "st_year5_food_030",
       "level": "year5",
       "topic": "food",
       "imageId": "img802",
@@ -4542,14 +4968,14 @@
           ],
           "wrong": [
             {
-              "text": "a hot slice",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the melted cheese stretches",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a hot slice",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4652,10 +5078,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 35
+      "order": 39
     },
     {
-      "id": "st_year5_food_006",
+      "id": "st_year5_food_010",
       "level": "year5",
       "topic": "food",
       "imageId": "img797",
@@ -4719,14 +5145,14 @@
           ],
           "wrong": [
             {
-              "text": "because small slices are easy to eat",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the yellow cheese",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because small slices are easy to eat",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4750,14 +5176,14 @@
           ],
           "wrong": [
             {
-              "text": "the yellow cheese",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because small slices are easy to eat",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the yellow cheese",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4812,9 +5238,9 @@
           ],
           "wrong": [
             {
-              "text": "the yellow cheese",
+              "text": "carefully",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
               "text": "firm",
@@ -4860,10 +5286,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 36
+      "order": 40
     },
     {
-      "id": "st_year5_food_023",
+      "id": "st_year5_food_027",
       "level": "year5",
       "topic": "food",
       "imageId": "img801",
@@ -4927,14 +5353,14 @@
           ],
           "wrong": [
             {
-              "text": "the hot spaghetti",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the thick red sauce tastes rich",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the hot spaghetti",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4989,9 +5415,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "at dinner",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "from the hot pasta",
@@ -5024,7 +5450,7 @@
               "answers": "how"
             },
             {
-              "text": "popular",
+              "text": "Italian",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5067,10 +5493,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 37
+      "order": 41
     },
     {
-      "id": "st_year5_food_034",
+      "id": "st_year5_food_038",
       "level": "year5",
       "topic": "food",
       "imageId": "img804",
@@ -5134,9 +5560,9 @@
           ],
           "wrong": [
             {
-              "text": "a thick sandwich",
+              "text": "because it has fresh lettuce and tomato",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a fresh sandwich",
@@ -5165,9 +5591,9 @@
           ],
           "wrong": [
             {
-              "text": "because it has fresh lettuce and tomato",
+              "text": "a thick sandwich",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a fresh sandwich",
@@ -5274,10 +5700,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 38
+      "order": 42
     },
     {
-      "id": "st_year5_food_038",
+      "id": "st_year5_food_042",
       "level": "year5",
       "topic": "food",
       "imageId": "img805",
@@ -5341,9 +5767,9 @@
           ],
           "wrong": [
             {
-              "text": "the hot orange soup",
+              "text": "because it warms our bodies",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "her soup",
@@ -5372,9 +5798,9 @@
           ],
           "wrong": [
             {
-              "text": "because it warms our bodies",
+              "text": "the hot orange soup",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "her soup",
@@ -5403,13 +5829,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because it warms our bodies",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "from the hot soup",
-              "reason": "question"
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -5438,9 +5865,9 @@
               "answers": "what"
             },
             {
-              "text": "her soup",
+              "text": "gently",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -5481,10 +5908,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 39
+      "order": 43
     },
     {
-      "id": "st_year5_food_015",
+      "id": "st_year5_food_019",
       "level": "year5",
       "topic": "food",
       "imageId": "img799",
@@ -5619,8 +6046,9 @@
               "answers": "why"
             },
             {
-              "text": "on a cutting board",
-              "reason": "question"
+              "text": "in a kitchen",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -5686,9 +6114,9 @@
               "answers": "how"
             },
             {
-              "text": "sharp",
+              "text": "carefully",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -5723,10 +6151,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 40
+      "order": 44
     },
     {
-      "id": "st_year5_food_041",
+      "id": "st_year5_food_045",
       "level": "year5",
       "topic": "food",
       "imageId": "img806",
@@ -5802,14 +6230,14 @@
           ],
           "wrong": [
             {
-              "text": "the giant scale",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because they must know their weight",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the giant scale",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -5833,9 +6261,9 @@
           ],
           "wrong": [
             {
-              "text": "because they must know their weight",
+              "text": "proudly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "in a playful cartoon style",
@@ -5868,7 +6296,7 @@
               "answers": "when"
             },
             {
-              "text": "on a giant scale",
+              "text": "in a playful cartoon style",
               "reason": "question"
             }
           ]
@@ -5893,14 +6321,14 @@
           ],
           "wrong": [
             {
-              "text": "the giant scale",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because they must know their weight",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the giant scale",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -5924,12 +6352,12 @@
           ],
           "wrong": [
             {
-              "text": "before the match",
+              "text": "proudly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "on a giant scale",
+              "text": "in a playful cartoon style",
               "reason": "question"
             }
           ]
@@ -5997,7 +6425,7 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 41
+      "order": 45
     }
   ]
 }

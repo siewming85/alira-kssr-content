@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year5_life.json",
   "tasks": [
     {
-      "id": "st_year5_life_026",
+      "id": "st_year5_life_028",
       "level": "year5",
       "topic": "life",
       "imageId": "img835",
@@ -185,14 +185,14 @@
           ],
           "wrong": [
             {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because he won first place",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "after the competition",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -224,7 +224,95 @@
       "order": 1
     },
     {
-      "id": "st_year5_life_003",
+      "id": "st_year5_life_001",
+      "level": "year5",
+      "topic": "life",
+      "imageId": "img1116",
+      "image": "koleksigambar/basic_year5_life_be_born.png",
+      "sourceSentenceId": "s002",
+      "original": "The mother is holding her newborn baby.",
+      "translation": {
+        "ms": "Ibu itu sedang mendukung bayinya yang baru lahir.",
+        "zh": "妈妈正抱着她刚出生的婴儿。",
+        "iba": "Indai nya benung megai anak mit iya ti baru ada."
+      },
+      "kernel": "The mother is holding.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The mother is holding"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whom",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "Whom?",
+            "ms": "Siapa?",
+            "zh": "谁？",
+            "iba": "Sapa?"
+          },
+          "options": [
+            {
+              "text": "her newborn baby",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the baby",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the mother",
+        "determiner": "the",
+        "rest": "mother",
+        "headLemma": "mother",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "baby"
+      },
+      "skills": [
+        "whom"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year5_life_005",
       "level": "year5",
       "topic": "life",
       "imageId": "img829",
@@ -272,14 +360,13 @@
           ],
           "wrong": [
             {
-              "text": "bravely",
-              "reason": "question",
-              "answers": "how"
+              "text": "in front of a film camera and clapperboard",
+              "reason": "question"
             },
             {
-              "text": "before every scene",
+              "text": "because every word must sound clear",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         }
@@ -308,10 +395,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 2
+      "order": 3
     },
     {
-      "id": "st_year5_life_028",
+      "id": "st_year5_life_030",
       "level": "year5",
       "topic": "life",
       "imageId": "img835",
@@ -359,14 +446,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "after the competition",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -402,10 +489,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year5_life_009",
+      "id": "st_year5_life_011",
       "level": "year5",
       "topic": "life",
       "imageId": "img830",
@@ -449,14 +536,14 @@
           ],
           "wrong": [
             {
-              "text": "because his act is amazing",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "during the show",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "on stage",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         }
@@ -484,10 +571,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'dream' as a noun"
       ],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year5_life_027",
+      "id": "st_year5_life_029",
       "level": "year5",
       "topic": "life",
       "imageId": "img835",
@@ -540,9 +627,9 @@
               "answers": "how"
             },
             {
-              "text": "because he won first place",
+              "text": "after the competition",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -570,10 +657,10 @@
       "warnings": [
         "copula source: 'moment' pinned as the complement"
       ],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year5_life_017",
+      "id": "st_year5_life_019",
       "level": "year5",
       "topic": "life",
       "imageId": "img832",
@@ -632,9 +719,9 @@
               "answers": "why"
             },
             {
-              "text": "with an employer at an office desk",
+              "text": "after the interview",
               "reason": "question",
-              "answers": "withwhat"
+              "answers": "when"
             }
           ]
         }
@@ -662,10 +749,10 @@
       "warnings": [
         "copula source: 'step' pinned as the complement"
       ],
-      "order": 6
+      "order": 7
     },
     {
-      "id": "st_year5_life_012",
+      "id": "st_year5_life_014",
       "level": "year5",
       "topic": "life",
       "imageId": "img831",
@@ -719,14 +806,14 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "because the circus opens soon",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "under the striped tent",
+              "text": "before the show",
               "reason": "question",
-              "answers": "where"
+              "answers": "when"
             }
           ]
         }
@@ -754,10 +841,10 @@
       "warnings": [
         "copula source: 'show' pinned as the complement"
       ],
-      "order": 7
+      "order": 8
     },
     {
-      "id": "st_year5_life_020",
+      "id": "st_year5_life_022",
       "level": "year5",
       "topic": "life",
       "imageId": "img833",
@@ -805,9 +892,9 @@
           ],
           "wrong": [
             {
-              "text": "on their wedding day",
+              "text": "gently",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "because she feels very happy",
@@ -840,10 +927,10 @@
       "warnings": [
         "copula source: 'event' pinned as the complement"
       ],
-      "order": 8
+      "order": 9
     },
     {
-      "id": "st_year5_life_004",
+      "id": "st_year5_life_006",
       "level": "year5",
       "topic": "life",
       "imageId": "img829",
@@ -887,14 +974,14 @@
           ],
           "wrong": [
             {
+              "text": "before every scene",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "bravely",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because every word must sound clear",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         }
@@ -922,10 +1009,96 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'dream' as a noun"
       ],
-      "order": 9
+      "order": 10
     },
     {
-      "id": "st_year5_life_022",
+      "id": "st_year5_life_002",
+      "level": "year5",
+      "topic": "life",
+      "imageId": "img1116",
+      "image": "koleksigambar/basic_year5_life_be_born.png",
+      "sourceSentenceId": "s003",
+      "original": "The father is smiling at the baby.",
+      "translation": {
+        "ms": "Bapa itu sedang tersenyum kepada bayi itu.",
+        "zh": "爸爸正对着婴儿微笑。",
+        "iba": "Apai nya benung senyum ngagai anak mit nya."
+      },
+      "kernel": "The father is smiling.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The father is smiling"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the baby",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "her newborn baby",
+              "reason": "question",
+              "answers": "whom"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the father",
+        "determiner": "the",
+        "rest": "father",
+        "headLemma": "father",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.3,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 11
+    },
+    {
+      "id": "st_year5_life_024",
       "level": "year5",
       "topic": "life",
       "imageId": "img834",
@@ -979,14 +1152,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "happy",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1021,10 +1194,10 @@
       "warnings": [
         "very long where slot: 'in this peaceful village surrounded by palm trees'"
       ],
-      "order": 10
+      "order": 12
     },
     {
-      "id": "st_year5_life_023",
+      "id": "st_year5_life_025",
       "level": "year5",
       "topic": "life",
       "imageId": "img834",
@@ -1080,12 +1253,12 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "quietly",
               "reason": "question",
               "answers": "how"
             },
             {
-              "text": "beside the tall palm trees",
+              "text": "at the old wooden house",
               "reason": "question",
               "answers": "where"
             }
@@ -1123,14 +1296,14 @@
           ],
           "wrong": [
             {
-              "text": "at the old wooden house",
+              "text": "quietly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             },
             {
-              "text": "beside the tall palm trees",
+              "text": "carefully",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -1154,14 +1327,14 @@
           ],
           "wrong": [
             {
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "beside the tall palm trees",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -1194,10 +1367,10 @@
       "warnings": [
         "object is a bare pronoun: 'him'"
       ],
-      "order": 11
+      "order": 13
     },
     {
-      "id": "st_year5_life_011",
+      "id": "st_year5_life_013",
       "level": "year5",
       "topic": "life",
       "imageId": "img831",
@@ -1258,9 +1431,9 @@
               "answers": "when"
             },
             {
-              "text": "proudly",
+              "text": "because the circus opens soon",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -1289,9 +1462,9 @@
               "answers": "where"
             },
             {
-              "text": "proudly",
+              "text": "before the show",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         }
@@ -1321,10 +1494,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 12
+      "order": 14
     },
     {
-      "id": "st_year5_life_007",
+      "id": "st_year5_life_009",
       "level": "year5",
       "topic": "life",
       "imageId": "img830",
@@ -1385,9 +1558,9 @@
               "answers": "what"
             },
             {
-              "text": "a bow",
+              "text": "because his act is amazing",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             }
           ]
         },
@@ -1416,9 +1589,9 @@
               "answers": "how"
             },
             {
-              "text": "during the show",
+              "text": "on stage",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             }
           ]
         }
@@ -1455,10 +1628,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 13
+      "order": 15
     },
     {
-      "id": "st_year5_life_008",
+      "id": "st_year5_life_010",
       "level": "year5",
       "topic": "life",
       "imageId": "img830",
@@ -1514,7 +1687,7 @@
           ],
           "wrong": [
             {
-              "text": "the proud performer",
+              "text": "their appreciation",
               "reason": "question",
               "answers": "what"
             },
@@ -1545,14 +1718,14 @@
           ],
           "wrong": [
             {
-              "text": "during the show",
+              "text": "on stage",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             },
             {
-              "text": "loudly",
+              "text": "because his act is amazing",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -1582,10 +1755,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 14
+      "order": 16
     },
     {
-      "id": "st_year5_life_002",
+      "id": "st_year5_life_004",
       "level": "year5",
       "topic": "life",
       "imageId": "img829",
@@ -1642,9 +1815,9 @@
               "answers": "when"
             },
             {
-              "text": "because every word must sound clear",
+              "text": "bravely",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -1673,7 +1846,7 @@
               "answers": "what"
             },
             {
-              "text": "a black microphone",
+              "text": "a scene",
               "reason": "question",
               "answers": "what"
             }
@@ -1712,10 +1885,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 15
+      "order": 17
     },
     {
-      "id": "st_year5_life_013",
+      "id": "st_year5_life_015",
       "level": "year5",
       "topic": "life",
       "imageId": "img831",
@@ -1772,9 +1945,9 @@
               "answers": "where"
             },
             {
-              "text": "before the show",
+              "text": "because the circus opens soon",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -1798,14 +1971,14 @@
           ],
           "wrong": [
             {
-              "text": "striped",
+              "text": "because the circus opens soon",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             },
             {
-              "text": "exciting",
+              "text": "before the show",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "when"
             }
           ]
         }
@@ -1842,10 +2015,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 16
+      "order": 18
     },
     {
-      "id": "st_year5_life_001",
+      "id": "st_year5_life_003",
       "level": "year5",
       "topic": "life",
       "imageId": "img829",
@@ -1901,9 +2074,9 @@
               "reason": "question"
             },
             {
-              "text": "before every scene",
+              "text": "bravely",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -1932,9 +2105,9 @@
               "answers": "what"
             },
             {
-              "text": "before every scene",
+              "text": "bravely",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -1973,10 +2146,10 @@
       "warnings": [
         "very long where slot: 'in front of a film camera and clapperboard'"
       ],
-      "order": 17
+      "order": 19
     },
     {
-      "id": "st_year5_life_015",
+      "id": "st_year5_life_017",
       "level": "year5",
       "topic": "life",
       "imageId": "img832",
@@ -2041,9 +2214,9 @@
               "answers": "withwhat"
             },
             {
-              "text": "after the interview",
+              "text": "because she gets the job",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -2098,14 +2271,14 @@
           ],
           "wrong": [
             {
-              "text": "because she gets the job",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the employer's hand",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because she gets the job",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2136,10 +2309,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 20
     },
     {
-      "id": "st_year5_life_024",
+      "id": "st_year5_life_026",
       "level": "year5",
       "topic": "life",
       "imageId": "img834",
@@ -2253,10 +2426,10 @@
       "warnings": [
         "very long where slot: 'on how much has changed since he was young'"
       ],
-      "order": 19
+      "order": 21
     },
     {
-      "id": "st_year5_life_019",
+      "id": "st_year5_life_021",
       "level": "year5",
       "topic": "life",
       "imageId": "img833",
@@ -2316,14 +2489,14 @@
           ],
           "wrong": [
             {
-              "text": "gently",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "on their wedding day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2347,14 +2520,14 @@
           ],
           "wrong": [
             {
+              "text": "gently",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "because she feels very happy",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "on their wedding day",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -2378,14 +2551,14 @@
           ],
           "wrong": [
             {
+              "text": "special",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
               "text": "a pink bouquet",
               "reason": "question",
               "answers": "what"
-            },
-            {
-              "text": "on their wedding day",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -2418,10 +2591,10 @@
       "warnings": [
         "participial describer 'smiling' - check it is not half of a compound noun (smiling bride)"
       ],
-      "order": 20
+      "order": 22
     },
     {
-      "id": "st_year5_life_006",
+      "id": "st_year5_life_008",
       "level": "year5",
       "topic": "life",
       "imageId": "img830",
@@ -2482,9 +2655,9 @@
               "answers": "where"
             },
             {
-              "text": "during the show",
+              "text": "because his act is amazing",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -2513,7 +2686,7 @@
               "answers": "what"
             },
             {
-              "text": "the proud performer",
+              "text": "their appreciation",
               "reason": "question",
               "answers": "what"
             }
@@ -2544,9 +2717,9 @@
               "answers": "what"
             },
             {
-              "text": "young",
+              "text": "during the show",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "when"
             }
           ]
         }
@@ -2583,10 +2756,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 23
     },
     {
-      "id": "st_year5_life_025",
+      "id": "st_year5_life_027",
       "level": "year5",
       "topic": "life",
       "imageId": "img834",
@@ -2766,9 +2939,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "quiet",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
               "text": "quietly",
@@ -2803,10 +2976,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 22
+      "order": 24
     },
     {
-      "id": "st_year5_life_016",
+      "id": "st_year5_life_018",
       "level": "year5",
       "topic": "life",
       "imageId": "img832",
@@ -2904,7 +3077,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "important",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -2935,10 +3108,10 @@
       "warnings": [
         "copula source: 'moment' pinned as the complement"
       ],
-      "order": 23
+      "order": 25
     },
     {
-      "id": "st_year5_life_014",
+      "id": "st_year5_life_016",
       "level": "year5",
       "topic": "life",
       "imageId": "img831",
@@ -3010,14 +3183,14 @@
           ],
           "wrong": [
             {
-              "text": "a golden cane",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the circus opens soon",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a golden cane",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3103,9 +3276,9 @@
           ],
           "wrong": [
             {
-              "text": "before the show",
+              "text": "because the circus opens soon",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "under the striped tent",
@@ -3134,9 +3307,9 @@
           ],
           "wrong": [
             {
-              "text": "cheerful",
+              "text": "a golden cane",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
               "text": "striped",
@@ -3176,10 +3349,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 24
+      "order": 26
     },
     {
-      "id": "st_year5_life_018",
+      "id": "st_year5_life_020",
       "level": "year5",
       "topic": "life",
       "imageId": "img832",
@@ -3286,9 +3459,9 @@
           ],
           "wrong": [
             {
-              "text": "after the interview",
+              "text": "warmly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "with an employer at an office desk",
@@ -3317,9 +3490,9 @@
           ],
           "wrong": [
             {
-              "text": "because she gets the job",
+              "text": "after the interview",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "with an employer at an office desk",
@@ -3379,9 +3552,9 @@
           ],
           "wrong": [
             {
-              "text": "because she gets the job",
+              "text": "warmly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "with an employer at an office desk",
@@ -3410,12 +3583,12 @@
           ],
           "wrong": [
             {
-              "text": "the employer's hand",
+              "text": "happy",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
-              "text": "exciting",
+              "text": "important",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -3452,10 +3625,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 25
+      "order": 27
     },
     {
-      "id": "st_year5_life_010",
+      "id": "st_year5_life_012",
       "level": "year5",
       "topic": "life",
       "imageId": "img830",
@@ -3531,9 +3704,9 @@
           ],
           "wrong": [
             {
-              "text": "because his act is amazing",
+              "text": "the proud performer",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "their appreciation",
@@ -3593,9 +3766,9 @@
           ],
           "wrong": [
             {
-              "text": "during the show",
+              "text": "loudly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "on stage",
@@ -3728,10 +3901,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 26
+      "order": 28
     },
     {
-      "id": "st_year5_life_029",
+      "id": "st_year5_life_031",
       "level": "year5",
       "topic": "life",
       "imageId": "img835",
@@ -3838,14 +4011,14 @@
           ],
           "wrong": [
             {
+              "text": "after the competition",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "because he won first place",
-              "reason": "question",
-              "answers": "why"
             }
           ]
         },
@@ -3900,14 +4073,14 @@
           ],
           "wrong": [
             {
-              "text": "a shiny gold trophy",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because he won first place",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a shiny gold trophy",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3962,14 +4135,14 @@
           ],
           "wrong": [
             {
+              "text": "a shiny gold trophy",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "young",
-              "reason": "question",
-              "answers": "whatkind"
             }
           ]
         }
@@ -4004,10 +4177,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 27
+      "order": 29
     },
     {
-      "id": "st_year5_life_005",
+      "id": "st_year5_life_007",
       "level": "year5",
       "topic": "life",
       "imageId": "img829",
@@ -4079,12 +4252,12 @@
           ],
           "wrong": [
             {
-              "text": "because every word must sound clear",
+              "text": "a black microphone",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "his lines",
+              "text": "a scene",
               "reason": "question",
               "answers": "what"
             }
@@ -4110,9 +4283,9 @@
           ],
           "wrong": [
             {
-              "text": "before every scene",
+              "text": "because every word must sound clear",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "in front of a film camera and clapperboard",
@@ -4140,9 +4313,9 @@
           ],
           "wrong": [
             {
-              "text": "before every scene",
+              "text": "because every word must sound clear",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "in front of a film camera and clapperboard",
@@ -4170,9 +4343,9 @@
           ],
           "wrong": [
             {
-              "text": "because every word must sound clear",
+              "text": "bravely",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "in front of a film camera and clapperboard",
@@ -4242,7 +4415,7 @@
               "answers": "whatkind"
             },
             {
-              "text": "a scene",
+              "text": "his lines",
               "reason": "question",
               "answers": "what"
             }
@@ -4279,10 +4452,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 28
+      "order": 30
     },
     {
-      "id": "st_year5_life_021",
+      "id": "st_year5_life_023",
       "level": "year5",
       "topic": "life",
       "imageId": "img833",
@@ -4521,7 +4694,7 @@
         "participial describer 'smiling' - check it is not half of a compound noun (smiling bride)",
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 29
+      "order": 31
     }
   ]
 }

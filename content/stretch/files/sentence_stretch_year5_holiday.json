@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year5_holiday.json",
   "tasks": [
     {
-      "id": "st_year5_holiday_004",
+      "id": "st_year5_holiday_012",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img818",
@@ -190,9 +190,8 @@
               "answers": "why"
             },
             {
-              "text": "in a sunny park",
-              "reason": "question",
-              "answers": "where"
+              "text": "on a blanket",
+              "reason": "question"
             }
           ]
         }
@@ -231,7 +230,189 @@
       "order": 1
     },
     {
-      "id": "st_year5_holiday_008",
+      "id": "st_year5_holiday_002",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1113",
+      "image": "koleksigambar/basic_year5_holiday_insect_spray.png",
+      "sourceSentenceId": "s003",
+      "original": "We pack insect spray for our camping trip.",
+      "translation": {
+        "ms": "Kami membawa semburan serangga untuk perkhemahan kami.",
+        "zh": "我们为露营旅行带上驱虫喷雾。",
+        "iba": "Kami mai semburan serangga lebuh bekemah."
+      },
+      "kernel": "We pack.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We pack"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "insect spray for our camping trip",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "spray"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 2
+    },
+    {
+      "id": "st_year5_holiday_006",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1115",
+      "image": "koleksigambar/basic_year5_holiday_water_bottle.png",
+      "sourceSentenceId": "s002",
+      "original": "It has a screw cap and a carry loop.",
+      "translation": {
+        "ms": "Ia ada penutup berulir dan gelung untuk dibawa.",
+        "zh": "它有一个螺旋瓶盖和一个提环。",
+        "iba": "Iya bisi tutup putar enggau gelung kena mai."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a screw cap and a carry loop",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "beside a rucksack",
+              "reason": "question"
+            },
+            {
+              "text": "before every hike",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "cap"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year5_holiday_016",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img819",
@@ -324,10 +505,95 @@
       "warnings": [
         "very long what slot: 'a teenager how to stand on a surfboard on the beach'"
       ],
-      "order": 2
+      "order": 4
     },
     {
-      "id": "st_year5_holiday_038",
+      "id": "st_year5_holiday_008",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1115",
+      "image": "koleksigambar/basic_year5_holiday_water_bottle.png",
+      "sourceSentenceId": "s004",
+      "original": "A reusable bottle is better for the environment.",
+      "translation": {
+        "ms": "Botol yang boleh diguna semula lebih baik untuk alam sekitar.",
+        "zh": "可重复使用的水壶对环境更好。",
+        "iba": "Botol ti ulih diguna baru manah agi ke alam."
+      },
+      "kernel": "A bottle is better for the environment.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "bottle is better for the environment."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "reusable",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "beside a rucksack",
+              "reason": "question"
+            },
+            {
+              "text": "before every hike",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.7,
+      "difficultyParts": {
+        "kernel": 1.4,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'better' pinned as the complement"
+      ],
+      "order": 5
+    },
+    {
+      "id": "st_year5_holiday_046",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img826",
@@ -375,14 +641,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "at a harbour for a holiday trip",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "because the jetty is narrow",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -410,10 +676,91 @@
       "warnings": [
         "copula source: 'places' pinned as the complement"
       ],
-      "order": 3
+      "order": 6
     },
     {
-      "id": "st_year5_holiday_045",
+      "id": "st_year5_holiday_001",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1113",
+      "image": "koleksigambar/basic_year5_holiday_insect_spray.png",
+      "sourceSentenceId": "s002",
+      "original": "A fine mist is spraying out of the nozzle.",
+      "translation": {
+        "ms": "Semburan halus sedang keluar dari muncungnya.",
+        "zh": "细雾正从喷嘴喷出来。",
+        "iba": "Ambun halus benung nyembur pansut ari muncung."
+      },
+      "kernel": "A mist is spraying out of the nozzle.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "mist is spraying out of the nozzle."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "fine",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.9,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "possible phrasal-verb particle: 'out'"
+      ],
+      "order": 7
+    },
+    {
+      "id": "st_year5_holiday_053",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img828",
@@ -461,13 +808,14 @@
           ],
           "wrong": [
             {
-              "text": "in the dark",
-              "reason": "question"
+              "text": "because the dark room hides her toys",
+              "reason": "question",
+              "answers": "why"
             },
             {
-              "text": "at night",
+              "text": "slowly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -495,10 +843,10 @@
       "warnings": [
         "copula source: 'item' pinned as the complement"
       ],
-      "order": 4
+      "order": 8
     },
     {
-      "id": "st_year5_holiday_022",
+      "id": "st_year5_holiday_030",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img822",
@@ -546,9 +894,8 @@
           ],
           "wrong": [
             {
-              "text": "at night",
-              "reason": "question",
-              "answers": "when"
+              "text": "throughout the night",
+              "reason": "question"
             },
             {
               "text": "peacefully",
@@ -581,10 +928,10 @@
       "warnings": [
         "copula source: 'part' pinned as the complement"
       ],
-      "order": 5
+      "order": 9
     },
     {
-      "id": "st_year5_holiday_014",
+      "id": "st_year5_holiday_022",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img820",
@@ -632,14 +979,14 @@
           ],
           "wrong": [
             {
+              "text": "before the holiday",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
               "text": "because the suitcase is small",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "neatly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -667,10 +1014,10 @@
       "warnings": [
         "copula source: 'step' pinned as the complement"
       ],
-      "order": 6
+      "order": 10
     },
     {
-      "id": "st_year5_holiday_029",
+      "id": "st_year5_holiday_037",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img824",
@@ -718,9 +1065,9 @@
           ],
           "wrong": [
             {
-              "text": "because its small wheels roll easily",
+              "text": "quickly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "before every trip",
@@ -753,10 +1100,10 @@
       "warnings": [
         "copula source: 'step' pinned as the complement"
       ],
-      "order": 7
+      "order": 11
     },
     {
-      "id": "st_year5_holiday_006",
+      "id": "st_year5_holiday_014",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img818",
@@ -800,9 +1147,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "in a sunny park",
@@ -835,10 +1182,10 @@
       "warnings": [
         "copula source: 'perfect' pinned as the complement"
       ],
-      "order": 8
+      "order": 12
     },
     {
-      "id": "st_year5_holiday_010",
+      "id": "st_year5_holiday_018",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img819",
@@ -925,10 +1272,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 13
     },
     {
-      "id": "st_year5_holiday_037",
+      "id": "st_year5_holiday_045",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img826",
@@ -976,14 +1323,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "on a sunny day",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because the jetty is narrow",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1011,10 +1358,10 @@
       "warnings": [
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 10
+      "order": 14
     },
     {
-      "id": "st_year5_holiday_009",
+      "id": "st_year5_holiday_017",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img819",
@@ -1097,10 +1444,10 @@
       "warnings": [
         "copula source: 'activity' pinned as the complement"
       ],
-      "order": 11
+      "order": 15
     },
     {
-      "id": "st_year5_holiday_005",
+      "id": "st_year5_holiday_013",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img818",
@@ -1153,9 +1500,8 @@
               "answers": "how"
             },
             {
-              "text": "on a sunny day",
-              "reason": "question",
-              "answers": "when"
+              "text": "on a blanket",
+              "reason": "question"
             }
           ]
         }
@@ -1184,10 +1530,10 @@
         "participial describer 'relaxing' - check it is not half of a compound noun (relaxing way)",
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 12
+      "order": 16
     },
     {
-      "id": "st_year5_holiday_001",
+      "id": "st_year5_holiday_009",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img817",
@@ -1275,10 +1621,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 13
+      "order": 17
     },
     {
-      "id": "st_year5_holiday_012",
+      "id": "st_year5_holiday_020",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img820",
@@ -1369,10 +1715,10 @@
       "warnings": [
         "subject descriptor 'teenager packs' is not the head of the kernel - dropped"
       ],
-      "order": 14
+      "order": 18
     },
     {
-      "id": "st_year5_holiday_017",
+      "id": "st_year5_holiday_025",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img821",
@@ -1420,14 +1766,14 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because the ride is starting",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "colourful",
+              "text": "its bright cars",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -1460,10 +1806,101 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 15
+      "order": 19
     },
     {
-      "id": "st_year5_holiday_032",
+      "id": "st_year5_holiday_005",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1115",
+      "image": "koleksigambar/basic_year5_holiday_water_bottle.png",
+      "sourceSentenceId": "s001",
+      "original": "The water bottle is standing beside a rucksack.",
+      "translation": {
+        "ms": "Botol air itu berdiri di sebelah beg galas.",
+        "zh": "水壶立在背包旁边。",
+        "iba": "Botol ai nya bediri di sebelah beg galas."
+      },
+      "kernel": "The water bottle is standing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The water bottle is standing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "beside a rucksack",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "reusable",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
+              "text": "before every hike",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the water bottle",
+        "determiner": "the",
+        "rest": "water bottle",
+        "headLemma": "bottle",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.5,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 20
+    },
+    {
+      "id": "st_year5_holiday_040",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img825",
@@ -1551,10 +1988,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 16
+      "order": 21
     },
     {
-      "id": "st_year5_holiday_042",
+      "id": "st_year5_holiday_050",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img827",
@@ -1610,14 +2047,14 @@
           ],
           "wrong": [
             {
-              "text": "because the field is flat",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "in a green field",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -1641,14 +2078,14 @@
           ],
           "wrong": [
             {
-              "text": "because the field is flat",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -1676,10 +2113,10 @@
       "warnings": [
         "copula source: 'place' pinned as the complement"
       ],
-      "order": 17
+      "order": 22
     },
     {
-      "id": "st_year5_holiday_018",
+      "id": "st_year5_holiday_026",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img821",
@@ -1731,14 +2168,14 @@
           ],
           "wrong": [
             {
-              "text": "because the ride is starting",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "quickly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "on a sunny day",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -1767,9 +2204,9 @@
               "answers": "where"
             },
             {
-              "text": "because the ride is starting",
+              "text": "quickly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -1799,10 +2236,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 18
+      "order": 23
     },
     {
-      "id": "st_year5_holiday_030",
+      "id": "st_year5_holiday_038",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img824",
@@ -1900,9 +2337,9 @@
               "answers": "how"
             },
             {
-              "text": "because its small wheels roll easily",
+              "text": "before every trip",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         }
@@ -1932,10 +2369,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 19
+      "order": 24
     },
     {
-      "id": "st_year5_holiday_027",
+      "id": "st_year5_holiday_035",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img823",
@@ -1991,14 +2428,14 @@
           ],
           "wrong": [
             {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
               "text": "inside a tent",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "at night",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         },
@@ -2022,14 +2459,14 @@
           ],
           "wrong": [
             {
-              "text": "at night",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "inside a tent",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         }
@@ -2058,10 +2495,10 @@
         "participial describer 'sleeping' - check it is not half of a compound noun (sleeping bag)",
         "copula source: 'gear' pinned as the complement"
       ],
-      "order": 20
+      "order": 25
     },
     {
-      "id": "st_year5_holiday_023",
+      "id": "st_year5_holiday_031",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img822",
@@ -2113,14 +2550,13 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "because the cold air creeps inside",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "at night",
-              "reason": "question",
-              "answers": "when"
+              "text": "throughout the night",
+              "reason": "question"
             }
           ]
         },
@@ -2149,9 +2585,9 @@
               "answers": "when"
             },
             {
-              "text": "inside a tent",
+              "text": "peacefully",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         }
@@ -2179,10 +2615,127 @@
       "warnings": [
         "participial describer 'sleeping' - check it is not half of a compound noun (sleeping bag)"
       ],
-      "order": 21
+      "order": 26
     },
     {
-      "id": "st_year5_holiday_026",
+      "id": "st_year5_holiday_003",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1113",
+      "image": "koleksigambar/basic_year5_holiday_insect_spray.png",
+      "sourceSentenceId": "s004",
+      "original": "Insect spray keeps mosquitoes away at night.",
+      "translation": {
+        "ms": "Semburan serangga menjauhkan nyamuk pada waktu malam.",
+        "zh": "驱虫喷雾晚上能赶走蚊子。",
+        "iba": "Semburan serangga ngasuh nyamuk jauh lebuh malam."
+      },
+      "kernel": "Insect spray keeps away.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Insect spray keeps"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "away"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "mosquitoes",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        },
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "at night",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "insect spray",
+        "determiner": null,
+        "rest": "insect spray",
+        "headLemma": "spray",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "mosquito"
+      },
+      "skills": [
+        "what",
+        "when"
+      ],
+      "stage": 7,
+      "difficulty": 6.2,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 3.5,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 27
+    },
+    {
+      "id": "st_year5_holiday_034",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img823",
@@ -2243,9 +2796,9 @@
               "answers": "when"
             },
             {
-              "text": "inside a tent",
+              "text": "because the tent feels cold",
               "reason": "question",
-              "answers": "where"
+              "answers": "why"
             }
           ]
         },
@@ -2308,10 +2861,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 28
     },
     {
-      "id": "st_year5_holiday_040",
+      "id": "st_year5_holiday_048",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img827",
@@ -2372,9 +2925,9 @@
               "answers": "where"
             },
             {
-              "text": "happily",
+              "text": "because the field is flat",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -2403,9 +2956,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "happily",
+              "text": "the small orange tent",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -2432,10 +2985,123 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 29
     },
     {
-      "id": "st_year5_holiday_015",
+      "id": "st_year5_holiday_004",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1114",
+      "image": "koleksigambar/basic_year5_holiday_swimming_costume.png",
+      "sourceSentenceId": "s001",
+      "original": "A blue swimming costume is lying on a striped towel.",
+      "translation": {
+        "ms": "Sehelai pakaian renang biru terletak di atas tuala berjalur.",
+        "zh": "一件蓝色泳衣放在条纹毛巾上。",
+        "iba": "Siti gari nyemerai biru ditaruh di atas tuala bejalur."
+      },
+      "kernel": "A swimming costume is lying.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "swimming costume is lying"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "blue",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a striped towel",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on a striped towel",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "blue",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.1,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 3.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 30
+    },
+    {
+      "id": "st_year5_holiday_023",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img820",
@@ -2491,9 +3157,9 @@
               "reason": "question"
             },
             {
-              "text": "because the suitcase is small",
+              "text": "neatly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -2517,14 +3183,14 @@
           ],
           "wrong": [
             {
-              "text": "busy",
+              "text": "important",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "neatly",
+              "text": "busy",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -2556,10 +3222,134 @@
       "warnings": [
         "subject descriptor 'folded clothes' is not the head of the kernel - dropped"
       ],
-      "order": 24
+      "order": 31
     },
     {
-      "id": "st_year5_holiday_041",
+      "id": "st_year5_holiday_007",
+      "level": "year5",
+      "topic": "holiday",
+      "imageId": "img1115",
+      "image": "koleksigambar/basic_year5_holiday_water_bottle.png",
+      "sourceSentenceId": "s003",
+      "original": "I fill my water bottle before every hike.",
+      "translation": {
+        "ms": "Saya mengisi botol air saya sebelum setiap pendakian.",
+        "zh": "每次远足前，我都会把水壶装满。",
+        "iba": "Aku ngisi botol ai aku sebedau bejalai jauh."
+      },
+      "kernel": "I fill.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "I fill"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "my water bottle",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "before every hike",
+              "reason": "question",
+              "answers": "when"
+            },
+            {
+              "text": "beside a rucksack",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "before every hike",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "my water bottle",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "i",
+        "determiner": null,
+        "rest": "i",
+        "headLemma": "i",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "bottle"
+      },
+      "skills": [
+        "what",
+        "when"
+      ],
+      "stage": 7,
+      "difficulty": 7.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.5,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 32
+    },
+    {
+      "id": "st_year5_holiday_049",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img827",
@@ -2690,10 +3480,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 33
     },
     {
-      "id": "st_year5_holiday_044",
+      "id": "st_year5_holiday_052",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img828",
@@ -2749,9 +3539,9 @@
               "reason": "question"
             },
             {
-              "text": "because the dark room hides her toys",
+              "text": "at night",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -2780,9 +3570,9 @@
               "answers": "what"
             },
             {
-              "text": "curious",
+              "text": "because the dark room hides her toys",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -2819,10 +3609,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 34
     },
     {
-      "id": "st_year5_holiday_013",
+      "id": "st_year5_holiday_021",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img820",
@@ -2879,9 +3669,9 @@
               "answers": "how"
             },
             {
-              "text": "because the suitcase is small",
+              "text": "before the holiday",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -2944,10 +3734,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 35
     },
     {
-      "id": "st_year5_holiday_036",
+      "id": "st_year5_holiday_044",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img826",
@@ -3004,9 +3794,9 @@
               "answers": "where"
             },
             {
-              "text": "on a sunny day",
+              "text": "because the jetty is narrow",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         },
@@ -3035,9 +3825,9 @@
               "answers": "what"
             },
             {
-              "text": "young",
+              "text": "because the jetty is narrow",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -3076,10 +3866,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'boards' as a noun"
       ],
-      "order": 28
+      "order": 36
     },
     {
-      "id": "st_year5_holiday_033",
+      "id": "st_year5_holiday_041",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img825",
@@ -3135,9 +3925,8 @@
               "reason": "question"
             },
             {
-              "text": "because strong sunlight hurts our skin",
-              "reason": "question",
-              "answers": "why"
+              "text": "on a beach towel",
+              "reason": "question"
             }
           ]
         },
@@ -3205,10 +3994,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 37
     },
     {
-      "id": "st_year5_holiday_034",
+      "id": "st_year5_holiday_042",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img825",
@@ -3260,8 +4049,9 @@
           ],
           "wrong": [
             {
-              "text": "from harmful sun rays",
-              "reason": "question"
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "on a beach towel",
@@ -3289,12 +4079,12 @@
           ],
           "wrong": [
             {
-              "text": "the skin",
+              "text": "the yellow sun cream",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "the yellow sun cream",
+              "text": "the skin",
               "reason": "question",
               "answers": "what"
             }
@@ -3333,10 +4123,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 38
     },
     {
-      "id": "st_year5_holiday_021",
+      "id": "st_year5_holiday_029",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img822",
@@ -3404,9 +4194,9 @@
               "reason": "question"
             },
             {
-              "text": "peacefully",
+              "text": "at night",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -3434,9 +4224,9 @@
               "reason": "question"
             },
             {
-              "text": "tightly",
+              "text": "because the cold air creeps inside",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3466,14 +4256,14 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "young",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "at night",
+              "text": "good",
               "reason": "question",
-              "answers": "when"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3507,10 +4297,10 @@
         "object is a bare pronoun: 'them'",
         "participial describer 'sleeping' - check it is not half of a compound noun (sleeping bag)"
       ],
-      "order": 31
+      "order": 39
     },
     {
-      "id": "st_year5_holiday_003",
+      "id": "st_year5_holiday_011",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img818",
@@ -3571,9 +4361,9 @@
               "answers": "where"
             },
             {
-              "text": "because picnics are fun outdoors",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -3602,9 +4392,9 @@
               "answers": "what"
             },
             {
-              "text": "sunny",
+              "text": "because picnics are fun outdoors",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         },
@@ -3672,10 +4462,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 40
     },
     {
-      "id": "st_year5_holiday_011",
+      "id": "st_year5_holiday_019",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img819",
@@ -3743,12 +4533,12 @@
           ],
           "wrong": [
             {
-              "text": "patiently",
+              "text": "kind",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "popular",
+              "text": "good",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -3909,10 +4699,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 33
+      "order": 41
     },
     {
-      "id": "st_year5_holiday_025",
+      "id": "st_year5_holiday_033",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img823",
@@ -3972,7 +4762,7 @@
           ],
           "wrong": [
             {
-              "text": "on the ground",
+              "text": "inside a tent",
               "reason": "question",
               "answers": "where"
             },
@@ -4003,14 +4793,14 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because the tent feels cold",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "carefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -4034,14 +4824,14 @@
           ],
           "wrong": [
             {
-              "text": "because the tent feels cold",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "at night",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "essential",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -4070,10 +4860,10 @@
       "warnings": [
         "participial describer 'sleeping' - check it is not half of a compound noun (sleeping bag)"
       ],
-      "order": 34
+      "order": 42
     },
     {
-      "id": "st_year5_holiday_020",
+      "id": "st_year5_holiday_028",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img822",
@@ -4160,9 +4950,9 @@
               "answers": "how"
             },
             {
-              "text": "because the cold air creeps inside",
+              "text": "young",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         },
@@ -4216,10 +5006,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 35
+      "order": 43
     },
     {
-      "id": "st_year5_holiday_028",
+      "id": "st_year5_holiday_036",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img823",
@@ -4414,10 +5204,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 36
+      "order": 44
     },
     {
-      "id": "st_year5_holiday_035",
+      "id": "st_year5_holiday_043",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img825",
@@ -4481,9 +5271,9 @@
           ],
           "wrong": [
             {
-              "text": "because strong sunlight hurts our skin",
+              "text": "the yellow sun cream",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "the skin",
@@ -4573,9 +5363,9 @@
           ],
           "wrong": [
             {
-              "text": "the yellow sun cream",
+              "text": "carefully",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
               "text": "the skin",
@@ -4621,10 +5411,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 37
+      "order": 45
     },
     {
-      "id": "st_year5_holiday_031",
+      "id": "st_year5_holiday_039",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img824",
@@ -4719,9 +5509,9 @@
           ],
           "wrong": [
             {
-              "text": "because its small wheels roll easily",
+              "text": "the bright orange suitcase",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "all the traveller's belongings",
@@ -4755,9 +5545,9 @@
               "answers": "why"
             },
             {
-              "text": "before every trip",
+              "text": "quickly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         },
@@ -4786,7 +5576,7 @@
               "answers": "what"
             },
             {
-              "text": "wheeled",
+              "text": "important",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -4829,10 +5619,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 38
+      "order": 46
     },
     {
-      "id": "st_year5_holiday_043",
+      "id": "st_year5_holiday_051",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img827",
@@ -4958,9 +5748,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because the field is flat",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "during their holiday",
@@ -4994,7 +5784,7 @@
               "answers": "how"
             },
             {
-              "text": "pitched",
+              "text": "green",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5037,10 +5827,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 39
+      "order": 47
     },
     {
-      "id": "st_year5_holiday_016",
+      "id": "st_year5_holiday_024",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img820",
@@ -5143,9 +5933,9 @@
           ],
           "wrong": [
             {
-              "text": "because the suitcase is small",
+              "text": "neatly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "in a suitcase",
@@ -5204,9 +5994,9 @@
           ],
           "wrong": [
             {
-              "text": "before the holiday",
+              "text": "because the suitcase is small",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "in a suitcase",
@@ -5234,9 +6024,9 @@
           ],
           "wrong": [
             {
-              "text": "busy",
+              "text": "neatly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "her list",
@@ -5276,10 +6066,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 40
+      "order": 48
     },
     {
-      "id": "st_year5_holiday_007",
+      "id": "st_year5_holiday_015",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img818",
@@ -5382,9 +6172,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because picnics are fun outdoors",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in a sunny park",
@@ -5444,9 +6234,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             },
             {
               "text": "on a blanket",
@@ -5479,9 +6269,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "sunny",
+              "text": "a picnic",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -5516,10 +6306,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 41
+      "order": 49
     },
     {
-      "id": "st_year5_holiday_019",
+      "id": "st_year5_holiday_027",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img821",
@@ -5591,9 +6381,9 @@
           ],
           "wrong": [
             {
-              "text": "its bright cars",
+              "text": "because the ride is starting",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "the rollercoaster",
@@ -5684,9 +6474,9 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "because the ride is starting",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
               "text": "around the track",
@@ -5757,10 +6547,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 42
+      "order": 50
     },
     {
-      "id": "st_year5_holiday_039",
+      "id": "st_year5_holiday_047",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img826",
@@ -5867,9 +6657,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because the jetty is narrow",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "at a harbour for a holiday trip",
@@ -5898,9 +6688,9 @@
           ],
           "wrong": [
             {
-              "text": "because the jetty is narrow",
+              "text": "carefully",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "at a harbour for a holiday trip",
@@ -5929,9 +6719,9 @@
           ],
           "wrong": [
             {
-              "text": "because the jetty is narrow",
+              "text": "his little sister",
               "reason": "question",
-              "answers": "why"
+              "answers": "whom"
             },
             {
               "text": "a small boat",
@@ -5960,9 +6750,9 @@
           ],
           "wrong": [
             {
-              "text": "carefully",
+              "text": "because the jetty is narrow",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "at a harbour for a holiday trip",
@@ -6033,10 +6823,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 43
+      "order": 51
     },
     {
-      "id": "st_year5_holiday_046",
+      "id": "st_year5_holiday_054",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img828",
@@ -6173,9 +6963,9 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because the dark room hides her toys",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in the dark",
@@ -6234,9 +7024,9 @@
           ],
           "wrong": [
             {
-              "text": "because the dark room hides her toys",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "in the dark",
@@ -6306,10 +7096,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 44
+      "order": 52
     },
     {
-      "id": "st_year5_holiday_002",
+      "id": "st_year5_holiday_010",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img817",
@@ -6447,14 +7237,14 @@
           ],
           "wrong": [
             {
-              "text": "hopefully",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "before the trip",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "hopefully",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -6509,14 +7299,14 @@
           ],
           "wrong": [
             {
-              "text": "because rain might spoil the holiday",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "hopefully",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because rain might spoil the holiday",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -6545,7 +7335,7 @@
               "answers": "what"
             },
             {
-              "text": "young",
+              "text": "curious",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -6582,10 +7372,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 45
+      "order": 53
     },
     {
-      "id": "st_year5_holiday_024",
+      "id": "st_year5_holiday_032",
       "level": "year5",
       "topic": "holiday",
       "imageId": "img822",
@@ -6688,9 +7478,9 @@
               "answers": "how"
             },
             {
-              "text": "peacefully",
+              "text": "inside a tent",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -6714,9 +7504,9 @@
           ],
           "wrong": [
             {
-              "text": "because the cold air creeps inside",
+              "text": "tightly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "peacefully",
@@ -6745,9 +7535,9 @@
           ],
           "wrong": [
             {
-              "text": "at night",
+              "text": "tightly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "inside a tent",
@@ -6813,9 +7603,9 @@
               "answers": "how"
             },
             {
-              "text": "peacefully",
+              "text": "memorable",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             }
           ]
         }
@@ -6851,7 +7641,7 @@
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'hugs' as a noun",
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 46
+      "order": 54
     }
   ]
 }

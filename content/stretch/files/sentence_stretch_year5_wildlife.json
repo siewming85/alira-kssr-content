@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year5_wildlife.json",
   "tasks": [
     {
-      "id": "st_year5_wildlife_038",
+      "id": "st_year5_wildlife_050",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img904",
@@ -185,8 +185,9 @@
           ],
           "wrong": [
             {
-              "text": "on the warm desert sand",
-              "reason": "question"
+              "text": "proudly",
+              "reason": "question",
+              "answers": "how"
             },
             {
               "text": "above its body",
@@ -229,7 +230,7 @@
       "order": 1
     },
     {
-      "id": "st_year5_wildlife_005",
+      "id": "st_year5_wildlife_017",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img894",
@@ -323,7 +324,100 @@
       "order": 2
     },
     {
-      "id": "st_year5_wildlife_028",
+      "id": "st_year5_wildlife_011",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1128",
+      "image": "koleksigambar/basic_year5_wildlife_tarantula.png",
+      "sourceSentenceId": "s002",
+      "original": "It has eight thick, furry legs.",
+      "translation": {
+        "ms": "Ia mempunyai lapan kaki yang tebal dan berbulu lebat.",
+        "zh": "它有八条又粗又毛茸茸的腿。",
+        "iba": "Iya bisi lapan kaki ti tebal sereta bebulu lebat."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "eight thick, furry legs",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "across a rock",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "leg"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.1,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 3
+    },
+    {
+      "id": "st_year5_wildlife_040",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img901",
@@ -414,10 +508,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 3
+      "order": 4
     },
     {
-      "id": "st_year5_wildlife_043",
+      "id": "st_year5_wildlife_055",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img905",
@@ -470,8 +564,9 @@
               "answers": "when"
             },
             {
-              "text": "in a harsh snowy environment",
-              "reason": "question"
+              "text": "because it looks for food",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -507,10 +602,194 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year5_wildlife_018",
+      "id": "st_year5_wildlife_008",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1127",
+      "image": "koleksigambar/basic_year5_wildlife_lovebird.png",
+      "sourceSentenceId": "s002",
+      "original": "They have bright green feathers and orange-red faces.",
+      "translation": {
+        "ms": "Burung itu mempunyai bulu hijau terang dan muka merah jingga.",
+        "zh": "它们有鲜绿色的羽毛和橙红色的脸。",
+        "iba": "Sida bisi bulu ijau terang enggau muka mirah oren."
+      },
+      "kernel": "They have.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "They have"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "bright green feathers and orange-red faces",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a branch",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "they",
+        "determiner": null,
+        "rest": "they",
+        "headLemma": "they",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "feather"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.7,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 6
+    },
+    {
+      "id": "st_year5_wildlife_002",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1125",
+      "image": "koleksigambar/basic_year5_wildlife_blobfish.png",
+      "sourceSentenceId": "s002",
+      "original": "It has a soft pink body and a big round nose.",
+      "translation": {
+        "ms": "Ia mempunyai badan merah jambu yang lembut dan hidung bulat yang besar.",
+        "zh": "它有柔软的粉色身体和一个又大又圆的鼻子。",
+        "iba": "Iya bisi tubuh merah jambu ti lembut enggau idung bulat ti besai."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a soft pink body and a big round nose",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the sea",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the sandy sea floor",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "body"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.6,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.7
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "very long what slot: 'a soft pink body and a big round nose'"
+      ],
+      "order": 7
+    },
+    {
+      "id": "st_year5_wildlife_030",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img898",
@@ -558,14 +837,14 @@
           ],
           "wrong": [
             {
+              "text": "from a tall tree",
+              "reason": "question",
+              "answers": "fromwhere"
+            },
+            {
               "text": "because it only eats plants",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "slowly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -593,10 +872,90 @@
       "warnings": [
         "copula source: 'animals' pinned as the complement"
       ],
-      "order": 5
+      "order": 8
     },
     {
-      "id": "st_year5_wildlife_029",
+      "id": "st_year5_wildlife_009",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1127",
+      "image": "koleksigambar/basic_year5_wildlife_lovebird.png",
+      "sourceSentenceId": "s003",
+      "original": "Lovebirds are small parrots from Africa.",
+      "translation": {
+        "ms": "Burung cinta ialah burung bayan kecil dari Afrika.",
+        "zh": "爱情鸟是来自非洲的小鹦鹉。",
+        "iba": "Burung kasih tu burung bayan mit ari Afrika."
+      },
+      "kernel": "Lovebirds are parrots from Africa.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Lovebirds are"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "parrots from Africa."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whatkind",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "What kind?",
+            "ms": "Yang bagaimana?",
+            "zh": "什么样的？",
+            "iba": "Ni macham?"
+          },
+          "options": [
+            {
+              "text": "small",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a branch",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whatkind"
+      ],
+      "stage": 2,
+      "difficulty": 2.3,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 1.0,
+        "shapes": 0.0,
+        "length": 0.3
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [
+        "copula source: 'parrots' pinned as the complement"
+      ],
+      "order": 9
+    },
+    {
+      "id": "st_year5_wildlife_041",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img901",
@@ -679,10 +1038,10 @@
       "warnings": [
         "copula source: 'birds' pinned as the complement"
       ],
-      "order": 6
+      "order": 10
     },
     {
-      "id": "st_year5_wildlife_009",
+      "id": "st_year5_wildlife_021",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img895",
@@ -730,14 +1089,13 @@
           ],
           "wrong": [
             {
+              "text": "at the water's surface",
+              "reason": "question"
+            },
+            {
               "text": "because it waits for food",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -765,10 +1123,10 @@
       "warnings": [
         "copula source: 'reptiles' pinned as the complement"
       ],
-      "order": 7
+      "order": 11
     },
     {
-      "id": "st_year5_wildlife_035",
+      "id": "st_year5_wildlife_047",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img903",
@@ -816,13 +1174,13 @@
           ],
           "wrong": [
             {
+              "text": "on the green grass",
+              "reason": "question"
+            },
+            {
               "text": "gently",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "on the green grass",
-              "reason": "question"
             }
           ]
         }
@@ -850,10 +1208,10 @@
       "warnings": [
         "copula source: 'work' pinned as the complement"
       ],
-      "order": 8
+      "order": 12
     },
     {
-      "id": "st_year5_wildlife_036",
+      "id": "st_year5_wildlife_048",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img903",
@@ -897,13 +1255,13 @@
           ],
           "wrong": [
             {
-              "text": "on the green grass",
-              "reason": "question"
-            },
-            {
               "text": "gently",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "on the green grass",
+              "reason": "question"
             }
           ]
         }
@@ -937,10 +1295,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 13
     },
     {
-      "id": "st_year5_wildlife_008",
+      "id": "st_year5_wildlife_020",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img895",
@@ -984,13 +1342,13 @@
           ],
           "wrong": [
             {
-              "text": "at the water's surface",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "because it waits for food",
-              "reason": "question",
-              "answers": "why"
+              "text": "at the water's surface",
+              "reason": "question"
             }
           ]
         }
@@ -1018,10 +1376,10 @@
       "warnings": [
         "copula source: 'visible' pinned as the complement"
       ],
-      "order": 10
+      "order": 14
     },
     {
-      "id": "st_year5_wildlife_004",
+      "id": "st_year5_wildlife_016",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img894",
@@ -1065,14 +1423,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "because they are good friends",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -1098,10 +1456,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 11
+      "order": 15
     },
     {
-      "id": "st_year5_wildlife_012",
+      "id": "st_year5_wildlife_024",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img896",
@@ -1149,9 +1507,9 @@
           ],
           "wrong": [
             {
-              "text": "long",
+              "text": "because the sand feels warm",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             },
             {
               "text": "tightly",
@@ -1189,10 +1547,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 12
+      "order": 16
     },
     {
-      "id": "st_year5_wildlife_020",
+      "id": "st_year5_wildlife_032",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img899",
@@ -1246,14 +1604,14 @@
           ],
           "wrong": [
             {
+              "text": "big",
+              "reason": "question",
+              "answers": "whatkind"
+            },
+            {
               "text": "because it feels relaxed",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "quietly",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -1286,10 +1644,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 13
+      "order": 17
     },
     {
-      "id": "st_year5_wildlife_039",
+      "id": "st_year5_wildlife_051",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img904",
@@ -1337,12 +1695,12 @@
           ],
           "wrong": [
             {
-              "text": "big",
+              "text": "two big pincers",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
-              "text": "brown",
+              "text": "big",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -1379,10 +1737,89 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'curls' as a noun"
       ],
-      "order": 14
+      "order": 18
     },
     {
-      "id": "st_year5_wildlife_007",
+      "id": "st_year5_wildlife_003",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1125",
+      "image": "koleksigambar/basic_year5_wildlife_blobfish.png",
+      "sourceSentenceId": "s003",
+      "original": "Blobfish live very deep in the sea.",
+      "translation": {
+        "ms": "Ikan blob hidup jauh di dalam laut.",
+        "zh": "水滴鱼生活在很深的海里。",
+        "iba": "Ikan blob idup jauh amat dalam laut."
+      },
+      "kernel": "Blobfish live very deep.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Blobfish live very deep"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the sea",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "blobfish",
+        "determiner": null,
+        "rest": "blobfish",
+        "headLemma": "blobfish",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.3,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 19
+    },
+    {
+      "id": "st_year5_wildlife_019",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img895",
@@ -1442,14 +1879,14 @@
           ],
           "wrong": [
             {
-              "text": "the clear water",
+              "text": "quietly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "large",
+              "text": "because it waits for food",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -1482,10 +1919,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 15
+      "order": 20
     },
     {
-      "id": "st_year5_wildlife_040",
+      "id": "st_year5_wildlife_052",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img904",
@@ -1533,14 +1970,14 @@
           ],
           "wrong": [
             {
-              "text": "brown",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "proudly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because it protects itself",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -1573,10 +2010,177 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 16
+      "order": 21
     },
     {
-      "id": "st_year5_wildlife_010",
+      "id": "st_year5_wildlife_001",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1125",
+      "image": "koleksigambar/basic_year5_wildlife_blobfish.png",
+      "sourceSentenceId": "s001",
+      "original": "The blobfish is resting on the sandy sea floor.",
+      "translation": {
+        "ms": "Ikan blob itu sedang berehat di dasar laut yang berpasir.",
+        "zh": "水滴鱼正趴在沙质的海底休息。",
+        "iba": "Ikan blob nya benung ngetu ba dasar laut ti bepasir."
+      },
+      "kernel": "The blobfish is resting.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The blobfish is resting"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on the sandy sea floor",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the blobfish",
+        "determiner": "the",
+        "rest": "blobfish",
+        "headLemma": "blobfish",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.9,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 22
+    },
+    {
+      "id": "st_year5_wildlife_012",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1128",
+      "image": "koleksigambar/basic_year5_wildlife_tarantula.png",
+      "sourceSentenceId": "s004",
+      "original": "Tarantulas hunt insects at night.",
+      "translation": {
+        "ms": "Tarantula memburu serangga pada waktu malam.",
+        "zh": "狼蛛在夜里捕食昆虫。",
+        "iba": "Tarantula ngiga serangga lebuh malam."
+      },
+      "kernel": "Tarantulas hunt insects.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Tarantulas hunt insects"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "when",
+          "shape": "phrase",
+          "stage": 5,
+          "question": {
+            "en": "When?",
+            "ms": "Bila?",
+            "zh": "什么时候？",
+            "iba": "Kemaya?"
+          },
+          "options": [
+            {
+              "text": "at night",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "eight thick, furry legs",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "tarantulas hunt",
+        "determiner": null,
+        "rest": "tarantulas hunt",
+        "headLemma": "hunt",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "when"
+      ],
+      "stage": 5,
+      "difficulty": 5.2,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.0,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [
+        "verb re-parsed with stand-in 'follows' - spaCy tagged 'insects' as a noun"
+      ],
+      "order": 23
+    },
+    {
+      "id": "st_year5_wildlife_022",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img895",
@@ -1659,10 +2263,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 17
+      "order": 24
     },
     {
-      "id": "st_year5_wildlife_024",
+      "id": "st_year5_wildlife_036",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img900",
@@ -1747,10 +2351,135 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'octopus' as a noun"
       ],
-      "order": 18
+      "order": 25
     },
     {
-      "id": "st_year5_wildlife_044",
+      "id": "st_year5_wildlife_004",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1125",
+      "image": "koleksigambar/basic_year5_wildlife_blobfish.png",
+      "sourceSentenceId": "s004",
+      "original": "Some people call it the ugliest animal in the world.",
+      "translation": {
+        "ms": "Sesetengah orang menggelarnya haiwan paling hodoh di dunia.",
+        "zh": "有人说它是世界上最丑的动物。",
+        "iba": "Sekeda orang ngumbai iya jelu ti paling jai rupa di dunya."
+      },
+      "kernel": "People call the ugliest animal in the world.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "people call"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "the ugliest animal in the world."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howmany",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "How many?",
+            "ms": "Berapa banyak?",
+            "zh": "多少？",
+            "iba": "Berapa iku?"
+          },
+          "options": [
+            {
+              "text": "some",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on the sandy sea floor",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "in the sea",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "it",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the sea",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "on the sandy sea floor",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": {
+        "slotIndex": 1,
+        "headLemma": "it"
+      },
+      "skills": [
+        "what",
+        "howmany"
+      ],
+      "stage": 7,
+      "difficulty": 3.8,
+      "difficultyParts": {
+        "kernel": 1.6,
+        "chips": 1.6,
+        "shapes": 0.0,
+        "length": 0.6
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [
+        "object is a bare pronoun: 'it'"
+      ],
+      "order": 26
+    },
+    {
+      "id": "st_year5_wildlife_056",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img905",
@@ -1806,9 +2535,9 @@
               "reason": "question"
             },
             {
-              "text": "because it looks for food",
+              "text": "calmly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -1836,9 +2565,9 @@
               "reason": "question"
             },
             {
-              "text": "because it looks for food",
+              "text": "calmly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -1866,10 +2595,10 @@
       "warnings": [
         "copula source: 'animals' pinned as the complement"
       ],
-      "order": 19
+      "order": 27
     },
     {
-      "id": "st_year5_wildlife_030",
+      "id": "st_year5_wildlife_042",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img901",
@@ -2028,10 +2757,10 @@
         "object is a bare pronoun: 'it'",
         "possible phrasal-verb particle: 'off'"
       ],
-      "order": 20
+      "order": 28
     },
     {
-      "id": "st_year5_wildlife_014",
+      "id": "st_year5_wildlife_026",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img897",
@@ -2091,13 +2820,13 @@
           ],
           "wrong": [
             {
-              "text": "in a herd",
-              "reason": "question"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "in a herd",
+              "reason": "question"
             }
           ]
         },
@@ -2125,9 +2854,9 @@
               "reason": "question"
             },
             {
-              "text": "because it greets its friends",
+              "text": "happily",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -2188,10 +2917,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 29
     },
     {
-      "id": "st_year5_wildlife_032",
+      "id": "st_year5_wildlife_044",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img902",
@@ -2305,10 +3034,10 @@
         "participial describer 'endangered' - check it is not half of a compound noun (endangered species)",
         "copula source: 'species' pinned as the complement"
       ],
-      "order": 22
+      "order": 30
     },
     {
-      "id": "st_year5_wildlife_034",
+      "id": "st_year5_wildlife_046",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img903",
@@ -2439,10 +3168,119 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 31
     },
     {
-      "id": "st_year5_wildlife_021",
+      "id": "st_year5_wildlife_007",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1127",
+      "image": "koleksigambar/basic_year5_wildlife_lovebird.png",
+      "sourceSentenceId": "s001",
+      "original": "Two lovebirds are sitting close together on a branch.",
+      "translation": {
+        "ms": "Dua ekor burung cinta sedang duduk rapat-rapat di atas dahan.",
+        "zh": "两只爱情鸟紧挨着坐在树枝上。",
+        "iba": "Dua iku burung kasih benung duduk semak-semak ba dan."
+      },
+      "kernel": "Lovebirds are sitting close together.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "lovebirds are sitting close together"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "howmany",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "How many?",
+            "ms": "Berapa banyak?",
+            "zh": "多少？",
+            "iba": "Berapa iku?"
+          },
+          "options": [
+            {
+              "text": "two",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on a branch",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on a branch",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "howmany",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 6.9,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 3.7,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 32
+    },
+    {
+      "id": "st_year5_wildlife_033",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img899",
@@ -2498,8 +3336,9 @@
               "reason": "question"
             },
             {
-              "text": "among green foliage",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -2528,9 +3367,9 @@
               "answers": "what"
             },
             {
-              "text": "its strong arms",
+              "text": "quietly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -2567,10 +3406,124 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 33
     },
     {
-      "id": "st_year5_wildlife_017",
+      "id": "st_year5_wildlife_006",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1126",
+      "image": "koleksigambar/basic_year5_wildlife_chameleon.png",
+      "sourceSentenceId": "s003",
+      "original": "Its eyes can look in two different directions.",
+      "translation": {
+        "ms": "Matanya boleh memandang ke dua arah yang berlainan.",
+        "zh": "它的眼睛能看向两个不同的方向。",
+        "iba": "Mata iya ulih merati ke dua arah ti berbeza."
+      },
+      "kernel": "Eyes can look.",
+      "parts": [
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "eyes can look"
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whose",
+          "shape": "word",
+          "stage": 2,
+          "question": {
+            "en": "Whose?",
+            "ms": "Kepunyaan siapa?",
+            "zh": "谁的？",
+            "iba": "Enggi sapa?"
+          },
+          "options": [
+            {
+              "text": "its",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in two different directions",
+              "reason": "question"
+            },
+            {
+              "text": "with its feet",
+              "reason": "question",
+              "answers": "withwhat"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in two different directions",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a thin branch",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": null,
+      "objectNp": null,
+      "skills": [
+        "whose",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.0,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.9,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 34
+    },
+    {
+      "id": "st_year5_wildlife_029",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img898",
@@ -2627,9 +3580,9 @@
               "answers": "fromwhere"
             },
             {
-              "text": "slowly",
+              "text": "because it only eats plants",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -2653,14 +3606,14 @@
           ],
           "wrong": [
             {
-              "text": "tallest",
+              "text": "hungry",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "tall",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -2697,10 +3650,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 25
+      "order": 35
     },
     {
-      "id": "st_year5_wildlife_026",
+      "id": "st_year5_wildlife_038",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img900",
@@ -2788,9 +3741,9 @@
               "answers": "how"
             },
             {
-              "text": "its eight arms",
+              "text": "slowly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -2824,10 +3777,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 36
     },
     {
-      "id": "st_year5_wildlife_015",
+      "id": "st_year5_wildlife_027",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img897",
@@ -2883,14 +3836,14 @@
           ],
           "wrong": [
             {
-              "text": "because it greets its friends",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "its long trunk",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it greets its friends",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2914,14 +3867,14 @@
           ],
           "wrong": [
             {
-              "text": "its long trunk",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
-              "text": "friendly",
+              "text": "grey",
               "reason": "question",
               "answers": "whatkind"
+            },
+            {
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         }
@@ -2955,10 +3908,132 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 37
     },
     {
-      "id": "st_year5_wildlife_042",
+      "id": "st_year5_wildlife_010",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1128",
+      "image": "koleksigambar/basic_year5_wildlife_tarantula.png",
+      "sourceSentenceId": "s001",
+      "original": "The tarantula is walking slowly across a rock.",
+      "translation": {
+        "ms": "Tarantula itu sedang berjalan perlahan-lahan merentasi batu.",
+        "zh": "狼蛛正慢慢地爬过一块岩石。",
+        "iba": "Tarantula nya benung bejalai pelan-pelan nyeberai batu."
+      },
+      "kernel": "The tarantula is walking.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The tarantula is walking"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "how",
+          "shape": "word",
+          "stage": 3,
+          "question": {
+            "en": "How?",
+            "ms": "Bagaimana?",
+            "zh": "怎么样？",
+            "iba": "Baka ni?"
+          },
+          "options": [
+            {
+              "text": "slowly",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "eight thick, furry legs",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "across a rock",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "slowly",
+              "reason": "question",
+              "answers": "how"
+            },
+            {
+              "text": "at night",
+              "reason": "question",
+              "answers": "when"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the tarantula",
+        "determiner": "the",
+        "rest": "tarantula",
+        "headLemma": "tarantula",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "how",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 4.6,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 38
+    },
+    {
+      "id": "st_year5_wildlife_054",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img905",
@@ -3018,9 +4093,9 @@
               "reason": "question"
             },
             {
-              "text": "calmly",
+              "text": "because it looks for food",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         },
@@ -3049,9 +4124,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "the icy sea",
+              "text": "in winter",
               "reason": "question",
-              "answers": "what"
+              "answers": "when"
             }
           ]
         }
@@ -3078,10 +4153,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 28
+      "order": 39
     },
     {
-      "id": "st_year5_wildlife_002",
+      "id": "st_year5_wildlife_014",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img893",
@@ -3199,10 +4274,134 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 40
     },
     {
-      "id": "st_year5_wildlife_001",
+      "id": "st_year5_wildlife_005",
+      "level": "year5",
+      "topic": "wildlife",
+      "imageId": "img1126",
+      "image": "koleksigambar/basic_year5_wildlife_chameleon.png",
+      "sourceSentenceId": "s001",
+      "original": "The chameleon is gripping a thin branch with its feet.",
+      "translation": {
+        "ms": "Sumpah-sumpah itu sedang mencengkam dahan yang nipis dengan kakinya.",
+        "zh": "变色龙正用脚紧紧抓住一根细树枝。",
+        "iba": "Sumpah-sumpah nya benung megai erat dan ti mipis enggau kaki iya."
+      },
+      "kernel": "The chameleon is gripping.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The chameleon is gripping"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a thin branch",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "with its feet",
+              "reason": "question",
+              "answers": "withwhat"
+            },
+            {
+              "text": "in two different directions",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "withwhat",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "With what?",
+            "ms": "Dengan apa?",
+            "zh": "用什么？",
+            "iba": "Ngena nama?"
+          },
+          "options": [
+            {
+              "text": "with its feet",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a thin branch",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the chameleon",
+        "determiner": "the",
+        "rest": "chameleon",
+        "headLemma": "chameleon",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "branch"
+      },
+      "skills": [
+        "what",
+        "withwhat"
+      ],
+      "stage": 7,
+      "difficulty": 8.6,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 4.0,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 41
+    },
+    {
+      "id": "st_year5_wildlife_013",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img893",
@@ -3283,14 +4482,14 @@
           ],
           "wrong": [
             {
-              "text": "gentle",
+              "text": "young",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "slowly",
+              "text": "because the hurt wing needs quiet rest",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             }
           ]
         }
@@ -3327,10 +4526,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 42
     },
     {
-      "id": "st_year5_wildlife_022",
+      "id": "st_year5_wildlife_034",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img899",
@@ -3390,12 +4589,12 @@
           ],
           "wrong": [
             {
-              "text": "because it feels relaxed",
+              "text": "its body",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
-              "text": "its body",
+              "text": "its strong arms",
               "reason": "question",
               "answers": "what"
             }
@@ -3421,12 +4620,12 @@
           ],
           "wrong": [
             {
-              "text": "its strong arms",
+              "text": "because it feels relaxed",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
-              "text": "its body",
+              "text": "its strong arms",
               "reason": "question",
               "answers": "what"
             }
@@ -3457,9 +4656,9 @@
               "answers": "how"
             },
             {
-              "text": "because it feels relaxed",
+              "text": "calm",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3494,10 +4693,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 43
     },
     {
-      "id": "st_year5_wildlife_037",
+      "id": "st_year5_wildlife_049",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img903",
@@ -3656,13 +4855,13 @@
           ],
           "wrong": [
             {
+              "text": "on the green grass",
+              "reason": "question"
+            },
+            {
               "text": "gently",
               "reason": "question",
               "answers": "how"
-            },
-            {
-              "text": "on the green grass",
-              "reason": "question"
             }
           ]
         },
@@ -3722,10 +4921,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 32
+      "order": 44
     },
     {
-      "id": "st_year5_wildlife_025",
+      "id": "st_year5_wildlife_037",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img900",
@@ -3818,14 +5017,14 @@
           ],
           "wrong": [
             {
-              "text": "because it swims through the sea",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "its eight arms",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it swims through the sea",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3854,9 +5053,9 @@
               "answers": "how"
             },
             {
-              "text": "quietly",
+              "text": "its eight arms",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             }
           ]
         }
@@ -3884,10 +5083,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 33
+      "order": 45
     },
     {
-      "id": "st_year5_wildlife_013",
+      "id": "st_year5_wildlife_025",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img896",
@@ -3990,9 +5189,9 @@
           ],
           "wrong": [
             {
-              "text": "because the sand feels warm",
+              "text": "tightly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "on the sand",
@@ -4051,9 +5250,9 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "because the sand feels warm",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "on the sand",
@@ -4086,9 +5285,9 @@
               "answers": "what"
             },
             {
-              "text": "long",
+              "text": "tightly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -4123,10 +5322,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 34
+      "order": 46
     },
     {
-      "id": "st_year5_wildlife_027",
+      "id": "st_year5_wildlife_039",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img900",
@@ -4198,14 +5397,14 @@
           ],
           "wrong": [
             {
-              "text": "its eight arms",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it swims through the sea",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its eight arms",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -4229,12 +5428,12 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because it swims through the sea",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "quietly",
+              "text": "gracefully",
               "reason": "question",
               "answers": "how"
             }
@@ -4260,14 +5459,14 @@
           ],
           "wrong": [
             {
-              "text": "because it swims through the sea",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "its eight arms",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it swims through the sea",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4291,14 +5490,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because it swims through the sea",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "quietly",
+              "text": "in the ocean",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         },
@@ -4322,12 +5521,12 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "its eight arms",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "quietly",
+              "text": "gracefully",
               "reason": "question",
               "answers": "how"
             }
@@ -4364,10 +5563,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 35
+      "order": 47
     },
     {
-      "id": "st_year5_wildlife_023",
+      "id": "st_year5_wildlife_035",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img899",
@@ -4474,12 +5673,12 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because it feels relaxed",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "in the forest foliage",
+              "text": "among green foliage",
               "reason": "question"
             }
           ]
@@ -4570,7 +5769,7 @@
               "answers": "why"
             },
             {
-              "text": "on its knuckles",
+              "text": "in the forest foliage",
               "reason": "question"
             }
           ]
@@ -4595,7 +5794,7 @@
           ],
           "wrong": [
             {
-              "text": "calm",
+              "text": "big",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -4637,10 +5836,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 36
+      "order": 48
     },
     {
-      "id": "st_year5_wildlife_041",
+      "id": "st_year5_wildlife_053",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img904",
@@ -4838,12 +6037,12 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "because it protects itself",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "on the warm desert sand",
+              "text": "above its body",
               "reason": "question"
             }
           ]
@@ -4868,12 +6067,12 @@
           ],
           "wrong": [
             {
-              "text": "proudly",
+              "text": "brown",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "brown",
+              "text": "big",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -4910,10 +6109,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 37
+      "order": 49
     },
     {
-      "id": "st_year5_wildlife_031",
+      "id": "st_year5_wildlife_043",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img901",
@@ -5144,12 +6343,12 @@
           ],
           "wrong": [
             {
-              "text": "black",
+              "text": "proudly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "largest",
+              "text": "small",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5186,10 +6385,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 38
+      "order": 50
     },
     {
-      "id": "st_year5_wildlife_006",
+      "id": "st_year5_wildlife_018",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img894",
@@ -5291,14 +6490,14 @@
           ],
           "wrong": [
             {
-              "text": "because they are good friends",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because they are good friends",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5322,14 +6521,14 @@
           ],
           "wrong": [
             {
-              "text": "because they are good friends",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "happily",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because they are good friends",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5453,10 +6652,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 39
+      "order": 51
     },
     {
-      "id": "st_year5_wildlife_019",
+      "id": "st_year5_wildlife_031",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img898",
@@ -5558,9 +6757,9 @@
           ],
           "wrong": [
             {
-              "text": "because it only eats plants",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "from a tall tree",
@@ -5589,9 +6788,9 @@
           ],
           "wrong": [
             {
-              "text": "because it only eats plants",
+              "text": "slowly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "from a tall tree",
@@ -5677,9 +6876,9 @@
           ],
           "wrong": [
             {
-              "text": "hungry",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
               "text": "tallest",
@@ -5719,10 +6918,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 40
+      "order": 52
     },
     {
-      "id": "st_year5_wildlife_016",
+      "id": "st_year5_wildlife_028",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img897",
@@ -5798,14 +6997,14 @@
           ],
           "wrong": [
             {
-              "text": "its long trunk",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it greets its friends",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its long trunk",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -5859,9 +7058,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it greets its friends",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in a herd",
@@ -5889,14 +7088,14 @@
           ],
           "wrong": [
             {
-              "text": "its long trunk",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because it greets its friends",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "its long trunk",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -5920,9 +7119,9 @@
           ],
           "wrong": [
             {
-              "text": "happily",
+              "text": "because it greets its friends",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in a herd",
@@ -5950,9 +7149,9 @@
           ],
           "wrong": [
             {
-              "text": "its long trunk",
+              "text": "friendly",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             },
             {
               "text": "grey",
@@ -5992,10 +7191,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 41
+      "order": 53
     },
     {
-      "id": "st_year5_wildlife_011",
+      "id": "st_year5_wildlife_023",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img895",
@@ -6071,14 +7270,14 @@
           ],
           "wrong": [
             {
-              "text": "because it waits for food",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the clear water",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it waits for food",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -6162,14 +7361,14 @@
           ],
           "wrong": [
             {
-              "text": "because it waits for food",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the clear water",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because it waits for food",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -6223,7 +7422,7 @@
           ],
           "wrong": [
             {
-              "text": "green",
+              "text": "long",
               "reason": "question",
               "answers": "whatkind"
             },
@@ -6265,10 +7464,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 42
+      "order": 54
     },
     {
-      "id": "st_year5_wildlife_033",
+      "id": "st_year5_wildlife_045",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img902",
@@ -6401,14 +7600,14 @@
           ],
           "wrong": [
             {
-              "text": "because it needs lots of food",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "slowly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "because it needs lots of food",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -6494,7 +7693,7 @@
               "answers": "how"
             },
             {
-              "text": "chubby",
+              "text": "giant",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -6531,10 +7730,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 43
+      "order": 55
     },
     {
-      "id": "st_year5_wildlife_045",
+      "id": "st_year5_wildlife_057",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img905",
@@ -6641,9 +7840,9 @@
           ],
           "wrong": [
             {
-              "text": "because it looks for food",
+              "text": "calmly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "in a harsh snowy environment",
@@ -6671,9 +7870,9 @@
           ],
           "wrong": [
             {
-              "text": "because it looks for food",
+              "text": "in winter",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             },
             {
               "text": "in a harsh snowy environment",
@@ -6732,9 +7931,9 @@
           ],
           "wrong": [
             {
-              "text": "calmly",
+              "text": "because it looks for food",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in a harsh snowy environment",
@@ -6762,12 +7961,12 @@
           ],
           "wrong": [
             {
-              "text": "white",
+              "text": "calmly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             },
             {
-              "text": "strong",
+              "text": "polar",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -6804,10 +8003,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 44
+      "order": 56
     },
     {
-      "id": "st_year5_wildlife_003",
+      "id": "st_year5_wildlife_015",
       "level": "year5",
       "topic": "wildlife",
       "imageId": "img893",
@@ -6910,7 +8109,7 @@
               "answers": "how"
             },
             {
-              "text": "at a sanctuary",
+              "text": "with proper care",
               "reason": "question"
             }
           ]
@@ -6940,7 +8139,7 @@
               "answers": "how"
             },
             {
-              "text": "at a sanctuary",
+              "text": "with proper care",
               "reason": "question"
             }
           ]
@@ -6970,7 +8169,7 @@
               "answers": "how"
             },
             {
-              "text": "with proper care",
+              "text": "at a sanctuary",
               "reason": "question"
             }
           ]
@@ -7027,14 +8226,14 @@
           ],
           "wrong": [
             {
-              "text": "young",
+              "text": "gentle",
               "reason": "question",
               "answers": "whatkind"
             },
             {
-              "text": "gentle",
+              "text": "slowly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -7069,7 +8268,7 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 45
+      "order": 57
     }
   ]
 }

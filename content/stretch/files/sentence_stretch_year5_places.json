@@ -137,7 +137,7 @@
   "authoredOptionsFile": "output\\sentence_stretch_options\\year5_places.json",
   "tasks": [
     {
-      "id": "st_year5_places_024",
+      "id": "st_year5_places_039",
       "level": "year5",
       "topic": "places",
       "imageId": "img849",
@@ -190,9 +190,9 @@
               "answers": "why"
             },
             {
-              "text": "through the tall windows",
+              "text": "after school",
               "reason": "question",
-              "answers": "where"
+              "answers": "when"
             }
           ]
         }
@@ -231,7 +231,7 @@
       "order": 1
     },
     {
-      "id": "st_year5_places_048",
+      "id": "st_year5_places_063",
       "level": "year5",
       "topic": "places",
       "imageId": "img854",
@@ -325,7 +325,7 @@
       "order": 2
     },
     {
-      "id": "st_year5_places_015",
+      "id": "st_year5_places_030",
       "level": "year5",
       "topic": "places",
       "imageId": "img847",
@@ -373,12 +373,12 @@
           ],
           "wrong": [
             {
-              "text": "in a lively Chinatown street",
+              "text": "at an outdoor restaurant table",
               "reason": "question",
               "answers": "where"
             },
             {
-              "text": "at an outdoor restaurant table",
+              "text": "at a wooden table",
               "reason": "question",
               "answers": "where"
             }
@@ -419,7 +419,101 @@
       "order": 3
     },
     {
-      "id": "st_year5_places_007",
+      "id": "st_year5_places_014",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1120",
+      "image": "koleksigambar/basic_year5_places_train_station.png",
+      "sourceSentenceId": "s003",
+      "original": "The station has a tall arched entrance.",
+      "translation": {
+        "ms": "Stesen itu ada pintu masuk gerbang yang tinggi.",
+        "zh": "车站有一个高高的拱形入口。",
+        "iba": "Stesen nya bisi pintu tama gerbang ti tinggi."
+      },
+      "kernel": "The station has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The station has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a tall arched entrance",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the train station",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "into the station",
+              "reason": "question",
+              "answers": "whereto"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the station",
+        "determiner": "the",
+        "rest": "station",
+        "headLemma": "station",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "entrance"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 3.3,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.2
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 4
+    },
+    {
+      "id": "st_year5_places_022",
       "level": "year5",
       "topic": "places",
       "imageId": "img845",
@@ -467,14 +561,14 @@
           ],
           "wrong": [
             {
+              "text": "because its coffee smells wonderful",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "above the door",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         }
@@ -510,10 +604,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 4
+      "order": 5
     },
     {
-      "id": "st_year5_places_009",
+      "id": "st_year5_places_024",
       "level": "year5",
       "topic": "places",
       "imageId": "img846",
@@ -561,14 +655,14 @@
           ],
           "wrong": [
             {
+              "text": "at the booth",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
               "text": "because a new film begins soon",
               "reason": "question",
               "answers": "why"
-            },
-            {
-              "text": "on a sunny day",
-              "reason": "question",
-              "answers": "when"
             }
           ]
         }
@@ -604,10 +698,196 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 5
+      "order": 6
     },
     {
-      "id": "st_year5_places_022",
+      "id": "st_year5_places_006",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1118",
+      "image": "koleksigambar/basic_year5_places_cruise_ship.png",
+      "sourceSentenceId": "s002",
+      "original": "It has many decks and rows of round windows.",
+      "translation": {
+        "ms": "Ia ada banyak dek dan barisan tingkap bulat.",
+        "zh": "它有很多层甲板和一排排圆窗。",
+        "iba": "Iya bisi mayuh dek enggau baris jenila bulat."
+      },
+      "kernel": "It has.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "It has"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "many decks and rows of round windows",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in cabins on the ship",
+              "reason": "question"
+            },
+            {
+              "text": "on a calm blue sea",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "it",
+        "determiner": null,
+        "rest": "it",
+        "headLemma": "it",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "deck"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.0,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 7
+    },
+    {
+      "id": "st_year5_places_009",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1119",
+      "image": "koleksigambar/basic_year5_places_sports_centre.png",
+      "sourceSentenceId": "s002",
+      "original": "One child is carrying a racket and a sports bag.",
+      "translation": {
+        "ms": "Seorang kanak-kanak sedang membawa raket dan beg sukan.",
+        "zh": "一个孩子拿着球拍和运动包。",
+        "iba": "Seiku anak mit benung mai raket enggau beg sukan."
+      },
+      "kernel": "One child is carrying.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "One child is carrying"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a racket and a sports bag",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "through the window",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "at the sports centre",
+              "reason": "question"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "one child",
+        "determiner": null,
+        "rest": "one child",
+        "headLemma": "child",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "racket"
+      },
+      "skills": [
+        "what"
+      ],
+      "stage": 1,
+      "difficulty": 4.1,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 0.5,
+        "shapes": 1.0,
+        "length": 1.8
+      },
+      "band": "starter",
+      "bandLabel": {
+        "en": "Starter",
+        "ms": "Permulaan",
+        "zh": "入门",
+        "iba": "Pun"
+      },
+      "warnings": [],
+      "order": 8
+    },
+    {
+      "id": "st_year5_places_037",
       "level": "year5",
       "topic": "places",
       "imageId": "img848",
@@ -661,11 +941,12 @@
           ],
           "wrong": [
             {
-              "text": "at the hotel",
-              "reason": "question"
+              "text": "happily",
+              "reason": "question",
+              "answers": "how"
             },
             {
-              "text": "during our holiday",
+              "text": "during their trip",
               "reason": "question",
               "answers": "when"
             }
@@ -701,10 +982,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 6
+      "order": 9
     },
     {
-      "id": "st_year5_places_016",
+      "id": "st_year5_places_031",
       "level": "year5",
       "topic": "places",
       "imageId": "img847",
@@ -752,7 +1033,7 @@
               "reason": "question"
             },
             {
-              "text": "in a lively Chinatown street",
+              "text": "at an outdoor restaurant table",
               "reason": "question",
               "answers": "where"
             }
@@ -782,10 +1063,10 @@
       "warnings": [
         "copula source: 'full' pinned as the complement"
       ],
-      "order": 7
+      "order": 10
     },
     {
-      "id": "st_year5_places_051",
+      "id": "st_year5_places_066",
       "level": "year5",
       "topic": "places",
       "imageId": "img854",
@@ -829,14 +1110,14 @@
           ],
           "wrong": [
             {
-              "text": "on the stage for the audience",
+              "text": "through the doors",
               "reason": "question",
               "answers": "where"
             },
             {
-              "text": "before the show",
+              "text": "because the show starts soon",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             }
           ]
         }
@@ -870,10 +1151,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 8
+      "order": 11
     },
     {
-      "id": "st_year5_places_003",
+      "id": "st_year5_places_018",
       "level": "year5",
       "topic": "places",
       "imageId": "img844",
@@ -926,9 +1207,9 @@
               "answers": "where"
             },
             {
-              "text": "because the river below is wide",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -954,10 +1235,10 @@
         "iba": "Pun"
       },
       "warnings": [],
-      "order": 9
+      "order": 12
     },
     {
-      "id": "st_year5_places_045",
+      "id": "st_year5_places_060",
       "level": "year5",
       "topic": "places",
       "imageId": "img853",
@@ -1005,12 +1286,11 @@
           ],
           "wrong": [
             {
-              "text": "during peak times",
-              "reason": "question",
-              "answers": "when"
+              "text": "at a busy station platform",
+              "reason": "question"
             },
             {
-              "text": "in the morning",
+              "text": "during peak times",
               "reason": "question",
               "answers": "when"
             }
@@ -1040,10 +1320,10 @@
       "warnings": [
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 10
+      "order": 13
     },
     {
-      "id": "st_year5_places_017",
+      "id": "st_year5_places_032",
       "level": "year5",
       "topic": "places",
       "imageId": "img847",
@@ -1091,7 +1371,7 @@
           ],
           "wrong": [
             {
-              "text": "at a wooden table",
+              "text": "at an outdoor restaurant table",
               "reason": "question",
               "answers": "where"
             },
@@ -1126,10 +1406,10 @@
       "warnings": [
         "copula source: 'way' pinned as the complement"
       ],
-      "order": 11
+      "order": 14
     },
     {
-      "id": "st_year5_places_029",
+      "id": "st_year5_places_044",
       "level": "year5",
       "topic": "places",
       "imageId": "img850",
@@ -1182,9 +1462,9 @@
               "answers": "why"
             },
             {
-              "text": "on weekends",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             }
           ]
         }
@@ -1217,10 +1497,192 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 12
+      "order": 15
     },
     {
-      "id": "st_year5_places_001",
+      "id": "st_year5_places_002",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1117",
+      "image": "koleksigambar/basic_year5_places_aquarium.png",
+      "sourceSentenceId": "s002",
+      "original": "A sea turtle is swimming past them.",
+      "translation": {
+        "ms": "Seekor penyu sedang berenang melintasi mereka.",
+        "zh": "一只海龟正从他们面前游过。",
+        "iba": "Siku penyu benung nyemerai mansa sida."
+      },
+      "kernel": "A sea turtle is swimming.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A sea turtle is swimming"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "past them",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a small shark",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the aquarium",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a sea turtle",
+        "determiner": "a",
+        "rest": "sea turtle",
+        "headLemma": "turtle",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.2,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.6
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 16
+    },
+    {
+      "id": "st_year5_places_013",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1120",
+      "image": "koleksigambar/basic_year5_places_train_station.png",
+      "sourceSentenceId": "s002",
+      "original": "A train is waiting at the platform.",
+      "translation": {
+        "ms": "Sebuah kereta api sedang menunggu di platform.",
+        "zh": "一列火车正停在站台等候。",
+        "iba": "Sebuah kereta api benung nganti ba platform."
+      },
+      "kernel": "A train is waiting.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "A train is waiting"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the platform",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a tall arched entrance",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "our tickets",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "a train",
+        "determiner": "a",
+        "rest": "train",
+        "headLemma": "train",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.3,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 17
+    },
+    {
+      "id": "st_year5_places_016",
       "level": "year5",
       "topic": "places",
       "imageId": "img844",
@@ -1268,14 +1730,14 @@
           ],
           "wrong": [
             {
-              "text": "the old stone bridge",
+              "text": "quietly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "because the river below is wide",
+              "text": "old",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         }
@@ -1310,10 +1772,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'arches' as a noun"
       ],
-      "order": 13
+      "order": 18
     },
     {
-      "id": "st_year5_places_010",
+      "id": "st_year5_places_025",
       "level": "year5",
       "topic": "places",
       "imageId": "img846",
@@ -1361,9 +1823,9 @@
           ],
           "wrong": [
             {
-              "text": "the bright cinema",
+              "text": "on a sunny day",
               "reason": "question",
-              "answers": "what"
+              "answers": "when"
             },
             {
               "text": "because a new film begins soon",
@@ -1401,10 +1863,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 14
+      "order": 19
     },
     {
-      "id": "st_year5_places_006",
+      "id": "st_year5_places_021",
       "level": "year5",
       "topic": "places",
       "imageId": "img845",
@@ -1457,9 +1919,9 @@
               "answers": "what"
             },
             {
-              "text": "the small cafe",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -1492,10 +1954,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 15
+      "order": 20
     },
     {
-      "id": "st_year5_places_025",
+      "id": "st_year5_places_040",
       "level": "year5",
       "topic": "places",
       "imageId": "img849",
@@ -1543,9 +2005,9 @@
           ],
           "wrong": [
             {
-              "text": "quiet",
+              "text": "because the big library is near",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             },
             {
               "text": "peaceful",
@@ -1585,10 +2047,10 @@
       "warnings": [
         "copula source: 'visible' pinned as the complement"
       ],
-      "order": 16
+      "order": 21
     },
     {
-      "id": "st_year5_places_020",
+      "id": "st_year5_places_035",
       "level": "year5",
       "topic": "places",
       "imageId": "img848",
@@ -1636,14 +2098,14 @@
           ],
           "wrong": [
             {
-              "text": "during our holiday",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "revolving",
+              "text": "because it turns smoothly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "why"
             }
           ]
         }
@@ -1678,10 +2140,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'flies' as a noun"
       ],
-      "order": 17
+      "order": 22
     },
     {
-      "id": "st_year5_places_050",
+      "id": "st_year5_places_065",
       "level": "year5",
       "topic": "places",
       "imageId": "img854",
@@ -1729,7 +2191,7 @@
           ],
           "wrong": [
             {
-              "text": "the old red theatre",
+              "text": "a large marquee",
               "reason": "question",
               "answers": "what"
             },
@@ -1769,10 +2231,338 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 18
+      "order": 23
     },
     {
-      "id": "st_year5_places_039",
+      "id": "st_year5_places_008",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1118",
+      "image": "koleksigambar/basic_year5_places_cruise_ship.png",
+      "sourceSentenceId": "s004",
+      "original": "Thousands of people sleep in cabins on the ship.",
+      "translation": {
+        "ms": "Beribu-ribu orang tidur di dalam kabin kapal itu.",
+        "zh": "成千上万的人睡在船上的船舱里。",
+        "iba": "Beribu-ribu orang tinduk dalam kabin kapal nya."
+      },
+      "kernel": "Thousands of people sleep.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "Thousands of people sleep"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in cabins on the ship",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "thousands",
+        "determiner": null,
+        "rest": "thousands",
+        "headLemma": "thousand",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 5.9,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 24
+    },
+    {
+      "id": "st_year5_places_005",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1118",
+      "image": "koleksigambar/basic_year5_places_cruise_ship.png",
+      "sourceSentenceId": "s001",
+      "original": "The cruise ship is sailing on a calm blue sea.",
+      "translation": {
+        "ms": "Kapal pesiar itu sedang belayar di laut biru yang tenang.",
+        "zh": "游轮正在平静的蓝色大海上航行。",
+        "iba": "Kapal pesiar nya benung belayar ba laut biru ti tenang."
+      },
+      "kernel": "The cruise ship is sailing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The cruise ship is sailing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on a calm blue sea",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the cruise ship",
+        "determiner": "the",
+        "rest": "cruise ship",
+        "headLemma": "ship",
+        "plural": false,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 6.1,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 1.5
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 25
+    },
+    {
+      "id": "st_year5_places_007",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1118",
+      "image": "koleksigambar/basic_year5_places_cruise_ship.png",
+      "sourceSentenceId": "s003",
+      "original": "The passengers can swim in a pool on the top deck.",
+      "translation": {
+        "ms": "Penumpang boleh berenang di kolam di dek atas.",
+        "zh": "乘客可以在顶层甲板的泳池里游泳。",
+        "iba": "Penumpang ulih nyemerai dalam kolam di dek atas."
+      },
+      "kernel": "The passengers can swim.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The passengers can swim"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in a pool on the top deck",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the passengers",
+        "determiner": "the",
+        "rest": "passengers",
+        "headLemma": "passenger",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 6.5,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 26
+    },
+    {
+      "id": "st_year5_places_001",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1117",
+      "image": "koleksigambar/basic_year5_places_aquarium.png",
+      "sourceSentenceId": "s001",
+      "original": "The children are standing in front of a huge glass tank.",
+      "translation": {
+        "ms": "Kanak-kanak itu sedang berdiri di hadapan tangki kaca yang sangat besar.",
+        "zh": "孩子们正站在一个巨大的玻璃水箱前面。",
+        "iba": "Bala anak mit nya benung bediri di mua tangki kaca ti besai amat."
+      },
+      "kernel": "The children are standing.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "The children are standing"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in front of a huge glass tank",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a small shark",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the aquarium",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "the children",
+        "determiner": "the",
+        "rest": "children",
+        "headLemma": "child",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "where"
+      ],
+      "stage": 4,
+      "difficulty": 6.5,
+      "difficultyParts": {
+        "kernel": 0.8,
+        "chips": 2.6,
+        "shapes": 1.0,
+        "length": 2.1
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 27
+    },
+    {
+      "id": "st_year5_places_054",
       "level": "year5",
       "topic": "places",
       "imageId": "img852",
@@ -1820,14 +2610,14 @@
           ],
           "wrong": [
             {
-              "text": "small",
-              "reason": "question",
-              "answers": "whatkind"
-            },
-            {
               "text": "warmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -1860,10 +2650,10 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 19
+      "order": 28
     },
     {
-      "id": "st_year5_places_046",
+      "id": "st_year5_places_061",
       "level": "year5",
       "topic": "places",
       "imageId": "img853",
@@ -1911,14 +2701,14 @@
           ],
           "wrong": [
             {
-              "text": "a train",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the train station is big",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "a train",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         }
@@ -1951,10 +2741,101 @@
         "iba": "Tumbuh"
       },
       "warnings": [],
-      "order": 20
+      "order": 29
     },
     {
-      "id": "st_year5_places_044",
+      "id": "st_year5_places_012",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1120",
+      "image": "koleksigambar/basic_year5_places_train_station.png",
+      "sourceSentenceId": "s001",
+      "original": "People with suitcases are walking into the station.",
+      "translation": {
+        "ms": "Orang yang membawa beg pakaian sedang berjalan masuk ke stesen.",
+        "zh": "拿着行李箱的人正走进车站。",
+        "iba": "Orang ti mai beg gari benung bejalai tama ke stesen."
+      },
+      "kernel": "People with suitcases are walking.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "People with suitcases are walking"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "whereto",
+          "shape": "phrase",
+          "stage": 6,
+          "question": {
+            "en": "Where to?",
+            "ms": "Ke mana?",
+            "zh": "去哪里？",
+            "iba": "Ngagai dini?"
+          },
+          "options": [
+            {
+              "text": "into the station",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "our tickets",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a tall arched entrance",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "people",
+        "determiner": null,
+        "rest": "people",
+        "headLemma": "people",
+        "plural": true,
+        "pron": false
+      },
+      "objectNp": null,
+      "skills": [
+        "whereto"
+      ],
+      "stage": 6,
+      "difficulty": 6.8,
+      "difficultyParts": {
+        "kernel": 1.0,
+        "chips": 3.9,
+        "shapes": 1.0,
+        "length": 0.9
+      },
+      "band": "growing",
+      "bandLabel": {
+        "en": "Growing",
+        "ms": "Sederhana",
+        "zh": "进阶",
+        "iba": "Tumbuh"
+      },
+      "warnings": [],
+      "order": 30
+    },
+    {
+      "id": "st_year5_places_059",
       "level": "year5",
       "topic": "places",
       "imageId": "img853",
@@ -2033,12 +2914,12 @@
           ],
           "wrong": [
             {
-              "text": "in the morning",
+              "text": "because the train station is big",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "during peak times",
+              "text": "in the morning",
               "reason": "question",
               "answers": "when"
             }
@@ -2066,10 +2947,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 21
+      "order": 31
     },
     {
-      "id": "st_year5_places_005",
+      "id": "st_year5_places_020",
       "level": "year5",
       "topic": "places",
       "imageId": "img845",
@@ -2125,14 +3006,14 @@
           ],
           "wrong": [
             {
-              "text": "above the door",
-              "reason": "question",
-              "answers": "where"
-            },
-            {
               "text": "because its coffee smells wonderful",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "above the door",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -2156,14 +3037,14 @@
           ],
           "wrong": [
             {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
               "text": "above the door",
               "reason": "question",
               "answers": "where"
+            },
+            {
+              "text": "because its coffee smells wonderful",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2193,10 +3074,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 22
+      "order": 32
     },
     {
-      "id": "st_year5_places_019",
+      "id": "st_year5_places_034",
       "level": "year5",
       "topic": "places",
       "imageId": "img848",
@@ -2252,13 +3133,14 @@
           ],
           "wrong": [
             {
-              "text": "at the hotel",
-              "reason": "question"
-            },
-            {
               "text": "during their trip",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "because it turns smoothly",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -2282,13 +3164,13 @@
           ],
           "wrong": [
             {
-              "text": "during their trip",
-              "reason": "question",
-              "answers": "when"
-            },
-            {
               "text": "on top of the hotel",
               "reason": "question"
+            },
+            {
+              "text": "because it turns smoothly",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         }
@@ -2318,10 +3200,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 23
+      "order": 33
     },
     {
-      "id": "st_year5_places_028",
+      "id": "st_year5_places_043",
       "level": "year5",
       "topic": "places",
       "imageId": "img850",
@@ -2383,13 +3265,14 @@
           ],
           "wrong": [
             {
-              "text": "under colourful awnings",
-              "reason": "question"
+              "text": "on weekends",
+              "reason": "question",
+              "answers": "when"
             },
             {
-              "text": "at the market",
+              "text": "because the busy market sells ripe apples",
               "reason": "question",
-              "answers": "where"
+              "answers": "why"
             }
           ]
         },
@@ -2413,14 +3296,14 @@
           ],
           "wrong": [
             {
-              "text": "on weekends",
+              "text": "because the busy market sells ripe apples",
               "reason": "question",
-              "answers": "when"
+              "answers": "why"
             },
             {
-              "text": "happily",
+              "text": "at the market",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             }
           ]
         }
@@ -2450,10 +3333,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 24
+      "order": 34
     },
     {
-      "id": "st_year5_places_026",
+      "id": "st_year5_places_041",
       "level": "year5",
       "topic": "places",
       "imageId": "img849",
@@ -2545,14 +3428,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "through the tall windows",
               "reason": "question",
-              "answers": "how"
+              "answers": "where"
             },
             {
-              "text": "because the big library is near",
+              "text": "after school",
               "reason": "question",
-              "answers": "why"
+              "answers": "when"
             }
           ]
         },
@@ -2581,9 +3464,9 @@
               "answers": "where"
             },
             {
-              "text": "because the big library is near",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         }
@@ -2612,10 +3495,10 @@
       "warnings": [
         "copula source: 'places' pinned as the complement"
       ],
-      "order": 25
+      "order": 35
     },
     {
-      "id": "st_year5_places_011",
+      "id": "st_year5_places_026",
       "level": "year5",
       "topic": "places",
       "imageId": "img846",
@@ -2675,9 +3558,9 @@
               "reason": "question"
             },
             {
-              "text": "happily",
+              "text": "before the movie",
               "reason": "question",
-              "answers": "how"
+              "answers": "when"
             }
           ]
         },
@@ -2701,14 +3584,14 @@
           ],
           "wrong": [
             {
-              "text": "the bright cinema",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "on a sunny day",
+              "text": "a ticket",
               "reason": "question",
-              "answers": "when"
+              "answers": "what"
             }
           ]
         }
@@ -2745,10 +3628,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 26
+      "order": 36
     },
     {
-      "id": "st_year5_places_038",
+      "id": "st_year5_places_053",
       "level": "year5",
       "topic": "places",
       "imageId": "img852",
@@ -2872,10 +3755,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 27
+      "order": 37
     },
     {
-      "id": "st_year5_places_049",
+      "id": "st_year5_places_064",
       "level": "year5",
       "topic": "places",
       "imageId": "img854",
@@ -2938,9 +3821,9 @@
               "answers": "where"
             },
             {
-              "text": "before the show",
+              "text": "on the stage for the audience",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             }
           ]
         },
@@ -2969,9 +3852,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "the old red theatre",
+              "text": "excitedly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             }
           ]
         }
@@ -3000,10 +3883,10 @@
       "warnings": [
         "copula source: 'visible' pinned as the complement"
       ],
-      "order": 28
+      "order": 38
     },
     {
-      "id": "st_year5_places_040",
+      "id": "st_year5_places_055",
       "level": "year5",
       "topic": "places",
       "imageId": "img852",
@@ -3055,14 +3938,14 @@
           ],
           "wrong": [
             {
-              "text": "because its food is delicious",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "warmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "at restaurants",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -3125,10 +4008,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 29
+      "order": 39
     },
     {
-      "id": "st_year5_places_030",
+      "id": "st_year5_places_045",
       "level": "year5",
       "topic": "places",
       "imageId": "img850",
@@ -3180,14 +4063,14 @@
           ],
           "wrong": [
             {
+              "text": "because the busy market sells ripe apples",
+              "reason": "question",
+              "answers": "why"
+            },
+            {
               "text": "at the market",
               "reason": "question",
               "answers": "where"
-            },
-            {
-              "text": "happily",
-              "reason": "question",
-              "answers": "how"
             }
           ]
         },
@@ -3250,10 +4133,267 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 30
+      "order": 40
     },
     {
-      "id": "st_year5_places_041",
+      "id": "st_year5_places_015",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1120",
+      "image": "koleksigambar/basic_year5_places_train_station.png",
+      "sourceSentenceId": "s004",
+      "original": "We bought our tickets at the train station.",
+      "translation": {
+        "ms": "Kami membeli tiket kami di stesen kereta api.",
+        "zh": "我们在火车站买了票。",
+        "iba": "Kami meli tiket kami ba stesen kereta api."
+      },
+      "kernel": "We bought.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We bought"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "our tickets",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the train station",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "at the platform",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the train station",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "our tickets",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a tall arched entrance",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "ticket"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.3,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 41
+    },
+    {
+      "id": "st_year5_places_004",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1117",
+      "image": "koleksigambar/basic_year5_places_aquarium.png",
+      "sourceSentenceId": "s004",
+      "original": "We visited the aquarium on our school trip.",
+      "translation": {
+        "ms": "Kami melawat akuarium itu semasa lawatan sekolah.",
+        "zh": "我们在学校旅行时参观了水族馆。",
+        "iba": "Kami ngabang ka akuarium nya lebuh bejalai enggau sekula."
+      },
+      "kernel": "We visited.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We visited"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "the aquarium",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "on our school trip",
+              "reason": "question"
+            },
+            {
+              "text": "in the water",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "on our school trip",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "the aquarium",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "a small shark",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "aquarium"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.3,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 42
+    },
+    {
+      "id": "st_year5_places_056",
       "level": "year5",
       "topic": "places",
       "imageId": "img852",
@@ -3341,14 +4481,14 @@
           ],
           "wrong": [
             {
-              "text": "because its food is delicious",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "warmly",
               "reason": "question",
               "answers": "how"
+            },
+            {
+              "text": "small",
+              "reason": "question",
+              "answers": "whatkind"
             }
           ]
         }
@@ -3382,10 +4522,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 31
+      "order": 43
     },
     {
-      "id": "st_year5_places_002",
+      "id": "st_year5_places_017",
       "level": "year5",
       "topic": "places",
       "imageId": "img844",
@@ -3437,14 +4577,14 @@
           ],
           "wrong": [
             {
-              "text": "the old stone bridge",
-              "reason": "question",
-              "answers": "what"
-            },
-            {
               "text": "because the river below is wide",
               "reason": "question",
               "answers": "why"
+            },
+            {
+              "text": "the old stone bridge",
+              "reason": "question",
+              "answers": "what"
             }
           ]
         },
@@ -3473,9 +4613,9 @@
               "answers": "how"
             },
             {
-              "text": "the old stone bridge",
+              "text": "old",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -3509,10 +4649,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 32
+      "order": 44
     },
     {
-      "id": "st_year5_places_035",
+      "id": "st_year5_places_050",
       "level": "year5",
       "topic": "places",
       "imageId": "img851",
@@ -3573,9 +4713,9 @@
               "answers": "what"
             },
             {
-              "text": "many curious visitors",
+              "text": "this historic landmark",
               "reason": "question",
-              "answers": "whom"
+              "answers": "what"
             }
           ]
         },
@@ -3604,7 +4744,7 @@
               "answers": "where"
             },
             {
-              "text": "on every side",
+              "text": "in the middle of the square",
               "reason": "question"
             }
           ]
@@ -3644,10 +4784,262 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'stroll' as a noun"
       ],
-      "order": 33
+      "order": 45
     },
     {
-      "id": "st_year5_places_033",
+      "id": "st_year5_places_010",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1119",
+      "image": "koleksigambar/basic_year5_places_sports_centre.png",
+      "sourceSentenceId": "s003",
+      "original": "You can see a basketball court through the window.",
+      "translation": {
+        "ms": "Anda boleh nampak gelanggang bola keranjang melalui tingkap.",
+        "zh": "透过窗户可以看到篮球场。",
+        "iba": "Nuan ulih meda gelanggang bola keranjang ari jenila."
+      },
+      "kernel": "You can see.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "You can see"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a basketball court",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "through the window",
+              "reason": "question",
+              "answers": "where"
+            },
+            {
+              "text": "at the sports centre",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "through the window",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a basketball court",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "you",
+        "determiner": null,
+        "rest": "you",
+        "headLemma": "you",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "court"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.5,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 46
+    },
+    {
+      "id": "st_year5_places_003",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1117",
+      "image": "koleksigambar/basic_year5_places_aquarium.png",
+      "sourceSentenceId": "s003",
+      "original": "They can see a small shark in the water.",
+      "translation": {
+        "ms": "Mereka boleh nampak seekor ikan yu kecil di dalam air.",
+        "zh": "他们能看到水里有一条小鲨鱼。",
+        "iba": "Sida ulih meda siku ikan yu mit dalam ai."
+      },
+      "kernel": "They can see.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "They can see"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "phrase",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "a small shark",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "in the water",
+              "reason": "question"
+            },
+            {
+              "text": "in front of a huge glass tank",
+              "reason": "question"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "in the water",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a small shark",
+              "reason": "question",
+              "answers": "what"
+            },
+            {
+              "text": "the aquarium",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "they",
+        "determiner": null,
+        "rest": "they",
+        "headLemma": "they",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "shark"
+      },
+      "skills": [
+        "what",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 7.5,
+      "difficultyParts": {
+        "kernel": 0.6,
+        "chips": 3.1,
+        "shapes": 2.0,
+        "length": 1.8
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 47
+    },
+    {
+      "id": "st_year5_places_048",
       "level": "year5",
       "topic": "places",
       "imageId": "img851",
@@ -3713,8 +5105,9 @@
               "reason": "question"
             },
             {
-              "text": "near the base of the monument",
-              "reason": "question"
+              "text": "because the old square draws big crowds",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -3743,9 +5136,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "the view",
+              "text": "many curious visitors",
               "reason": "question",
-              "answers": "what"
+              "answers": "whom"
             }
           ]
         }
@@ -3772,10 +5165,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 34
+      "order": 48
     },
     {
-      "id": "st_year5_places_043",
+      "id": "st_year5_places_058",
       "level": "year5",
       "topic": "places",
       "imageId": "img853",
@@ -3831,9 +5224,9 @@
               "reason": "question"
             },
             {
-              "text": "because the train station is big",
+              "text": "tightly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -3862,9 +5255,9 @@
               "answers": "what"
             },
             {
-              "text": "happy",
+              "text": "tightly",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "how"
             }
           ]
         }
@@ -3903,10 +5296,10 @@
       "warnings": [
         "verb re-parsed with stand-in 'follows' - spaCy tagged 'boards' as a noun"
       ],
-      "order": 35
+      "order": 49
     },
     {
-      "id": "st_year5_places_034",
+      "id": "st_year5_places_049",
       "level": "year5",
       "topic": "places",
       "imageId": "img851",
@@ -3972,8 +5365,9 @@
               "reason": "question"
             },
             {
-              "text": "on a bench",
-              "reason": "question"
+              "text": "quietly",
+              "reason": "question",
+              "answers": "how"
             }
           ]
         },
@@ -4001,7 +5395,7 @@
               "reason": "question"
             },
             {
-              "text": "near the base of the monument",
+              "text": "in the middle of the square",
               "reason": "question"
             }
           ]
@@ -4026,14 +5420,14 @@
           ],
           "wrong": [
             {
-              "text": "old",
+              "text": "this historic landmark",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             },
             {
-              "text": "because the old square draws big crowds",
+              "text": "tall",
               "reason": "question",
-              "answers": "why"
+              "answers": "whatkind"
             }
           ]
         }
@@ -4064,10 +5458,165 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 36
+      "order": 50
     },
     {
-      "id": "st_year5_places_021",
+      "id": "st_year5_places_011",
+      "level": "year5",
+      "topic": "places",
+      "imageId": "img1119",
+      "image": "koleksigambar/basic_year5_places_sports_centre.png",
+      "sourceSentenceId": "s004",
+      "original": "We play badminton at the sports centre every Saturday.",
+      "translation": {
+        "ms": "Kami bermain badminton di pusat sukan setiap hari Sabtu.",
+        "zh": "我们每个星期六在体育中心打羽毛球。",
+        "iba": "Kami main badminton ba pusat sukan tiap hari Sabtu."
+      },
+      "kernel": "We play.",
+      "parts": [
+        {
+          "type": "text",
+          "text": "We play"
+        },
+        {
+          "type": "slot",
+          "slot": 0
+        },
+        {
+          "type": "slot",
+          "slot": 1
+        },
+        {
+          "type": "slot",
+          "slot": 2
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "slots": [
+        {
+          "kind": "what",
+          "shape": "word",
+          "stage": 1,
+          "question": {
+            "en": "What?",
+            "ms": "Apa?",
+            "zh": "什么？",
+            "iba": "Nama?"
+          },
+          "options": [
+            {
+              "text": "badminton",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "a"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "at the sports centre",
+              "reason": "question"
+            },
+            {
+              "text": "through the window",
+              "reason": "question",
+              "answers": "where"
+            }
+          ]
+        },
+        {
+          "kind": "where",
+          "shape": "phrase",
+          "stage": 4,
+          "question": {
+            "en": "Where?",
+            "ms": "Di mana?",
+            "zh": "在哪里？",
+            "iba": "Dini?"
+          },
+          "options": [
+            {
+              "text": "at the sports centre",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a basketball court",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        },
+        {
+          "kind": "howoften",
+          "shape": "phrase",
+          "stage": 3,
+          "question": {
+            "en": "How often?",
+            "ms": "Berapa kerap?",
+            "zh": "多久一次？",
+            "iba": "Berapa kali?"
+          },
+          "options": [
+            {
+              "text": "every Saturday",
+              "fromOriginal": true,
+              "source": "original",
+              "article": "an"
+            }
+          ],
+          "wrong": [
+            {
+              "text": "a basketball court",
+              "reason": "question",
+              "answers": "what"
+            }
+          ]
+        }
+      ],
+      "subjectNp": {
+        "text": "we",
+        "determiner": null,
+        "rest": "we",
+        "headLemma": "we",
+        "plural": false,
+        "pron": true
+      },
+      "objectNp": {
+        "slotIndex": 0,
+        "headLemma": "badminton"
+      },
+      "skills": [
+        "what",
+        "howoften",
+        "where"
+      ],
+      "stage": 7,
+      "difficulty": 9.8,
+      "difficultyParts": {
+        "kernel": 0.4,
+        "chips": 5.3,
+        "shapes": 2.0,
+        "length": 2.1
+      },
+      "band": "advanced",
+      "bandLabel": {
+        "en": "Advanced",
+        "ms": "Lanjutan",
+        "zh": "高级",
+        "iba": "Tinggi"
+      },
+      "warnings": [],
+      "order": 51
+    },
+    {
+      "id": "st_year5_places_036",
       "level": "year5",
       "topic": "places",
       "imageId": "img848",
@@ -4124,9 +5673,9 @@
               "answers": "when"
             },
             {
-              "text": "during our holiday",
+              "text": "a revolving door",
               "reason": "question",
-              "answers": "when"
+              "answers": "what"
             }
           ]
         },
@@ -4150,9 +5699,9 @@
           ],
           "wrong": [
             {
-              "text": "because it turns smoothly",
+              "text": "the round glass door",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a revolving door",
@@ -4191,10 +5740,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 37
+      "order": 52
     },
     {
-      "id": "st_year5_places_031",
+      "id": "st_year5_places_046",
       "level": "year5",
       "topic": "places",
       "imageId": "img850",
@@ -4250,9 +5799,9 @@
           ],
           "wrong": [
             {
-              "text": "on weekends",
+              "text": "at the market",
               "reason": "question",
-              "answers": "when"
+              "answers": "where"
             },
             {
               "text": "because the busy market sells ripe apples",
@@ -4348,10 +5897,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 38
+      "order": 53
     },
     {
-      "id": "st_year5_places_036",
+      "id": "st_year5_places_051",
       "level": "year5",
       "topic": "places",
       "imageId": "img851",
@@ -4411,8 +5960,9 @@
               "reason": "question"
             },
             {
-              "text": "in the middle of the square",
-              "reason": "question"
+              "text": "along the pavement",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -4436,14 +5986,14 @@
           ],
           "wrong": [
             {
-              "text": "this historic landmark",
+              "text": "the view",
               "reason": "question",
               "answers": "what"
             },
             {
-              "text": "because the old square draws big crowds",
+              "text": "quietly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             }
           ]
         },
@@ -4467,14 +6017,14 @@
           ],
           "wrong": [
             {
-              "text": "the view",
+              "text": "quietly",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "this historic landmark",
+              "text": "many curious visitors",
               "reason": "question",
-              "answers": "what"
+              "answers": "whom"
             }
           ]
         }
@@ -4501,10 +6051,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 39
+      "order": 54
     },
     {
-      "id": "st_year5_places_012",
+      "id": "st_year5_places_027",
       "level": "year5",
       "topic": "places",
       "imageId": "img846",
@@ -4565,8 +6115,9 @@
               "answers": "when"
             },
             {
-              "text": "beside the entrance",
-              "reason": "question"
+              "text": "because a new film begins soon",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -4590,9 +6141,9 @@
           ],
           "wrong": [
             {
-              "text": "a ticket",
+              "text": "before the movie",
               "reason": "question",
-              "answers": "what"
+              "answers": "when"
             },
             {
               "text": "excited",
@@ -4666,10 +6217,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 40
+      "order": 55
     },
     {
-      "id": "st_year5_places_014",
+      "id": "st_year5_places_029",
       "level": "year5",
       "topic": "places",
       "imageId": "img847",
@@ -4836,10 +6387,10 @@
         "iba": "Tinggi"
       },
       "warnings": [],
-      "order": 41
+      "order": 56
     },
     {
-      "id": "st_year5_places_018",
+      "id": "st_year5_places_033",
       "level": "year5",
       "topic": "places",
       "imageId": "img847",
@@ -4942,12 +6493,11 @@
           ],
           "wrong": [
             {
-              "text": "at a wooden table",
-              "reason": "question",
-              "answers": "where"
+              "text": "under the red lanterns",
+              "reason": "question"
             },
             {
-              "text": "at an outdoor restaurant table",
+              "text": "in a lively Chinatown street",
               "reason": "question",
               "answers": "where"
             }
@@ -4978,7 +6528,7 @@
               "answers": "where"
             },
             {
-              "text": "in a lively Chinatown street",
+              "text": "at an outdoor restaurant table",
               "reason": "question",
               "answers": "where"
             }
@@ -5039,9 +6589,9 @@
               "answers": "whatkind"
             },
             {
-              "text": "chinatown",
+              "text": "a meal",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -5075,10 +6625,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 42
+      "order": 57
     },
     {
-      "id": "st_year5_places_008",
+      "id": "st_year5_places_023",
       "level": "year5",
       "topic": "places",
       "imageId": "img845",
@@ -5142,9 +6692,9 @@
           ],
           "wrong": [
             {
-              "text": "the small cafe",
+              "text": "because its coffee smells wonderful",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a striped awning",
@@ -5235,14 +6785,14 @@
           ],
           "wrong": [
             {
-              "text": "the small cafe",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
-              "text": "cosy",
+              "text": "a striped awning",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -5283,10 +6833,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 43
+      "order": 58
     },
     {
-      "id": "st_year5_places_032",
+      "id": "st_year5_places_047",
       "level": "year5",
       "topic": "places",
       "imageId": "img850",
@@ -5481,10 +7031,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 44
+      "order": 59
     },
     {
-      "id": "st_year5_places_004",
+      "id": "st_year5_places_019",
       "level": "year5",
       "topic": "places",
       "imageId": "img844",
@@ -5579,14 +7129,14 @@
           ],
           "wrong": [
             {
-              "text": "because the river below is wide",
-              "reason": "question",
-              "answers": "why"
-            },
-            {
               "text": "the old stone bridge",
               "reason": "question",
               "answers": "what"
+            },
+            {
+              "text": "because the river below is wide",
+              "reason": "question",
+              "answers": "why"
             }
           ]
         },
@@ -5610,14 +7160,14 @@
           ],
           "wrong": [
             {
-              "text": "slowly",
+              "text": "because the river below is wide",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "over the river",
+              "text": "quietly",
               "reason": "question",
-              "answers": "where"
+              "answers": "how"
             }
           ]
         },
@@ -5689,10 +7239,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 45
+      "order": 60
     },
     {
-      "id": "st_year5_places_027",
+      "id": "st_year5_places_042",
       "level": "year5",
       "topic": "places",
       "imageId": "img849",
@@ -5808,9 +7358,9 @@
           ],
           "wrong": [
             {
-              "text": "after school",
+              "text": "quietly",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
               "text": "through the tall windows",
@@ -5844,7 +7394,7 @@
               "answers": "how"
             },
             {
-              "text": "quiet",
+              "text": "peaceful",
               "reason": "question",
               "answers": "whatkind"
             }
@@ -5887,10 +7437,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 46
+      "order": 61
     },
     {
-      "id": "st_year5_places_023",
+      "id": "st_year5_places_038",
       "level": "year5",
       "topic": "places",
       "imageId": "img848",
@@ -6095,10 +7645,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 47
+      "order": 62
     },
     {
-      "id": "st_year5_places_042",
+      "id": "st_year5_places_057",
       "level": "year5",
       "topic": "places",
       "imageId": "img852",
@@ -6196,9 +7746,9 @@
           ],
           "wrong": [
             {
-              "text": "because its food is delicious",
+              "text": "warmly",
               "reason": "question",
-              "answers": "why"
+              "answers": "how"
             },
             {
               "text": "at restaurants",
@@ -6326,10 +7876,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 48
+      "order": 63
     },
     {
-      "id": "st_year5_places_052",
+      "id": "st_year5_places_067",
       "level": "year5",
       "topic": "places",
       "imageId": "img854",
@@ -6393,9 +7943,9 @@
           ],
           "wrong": [
             {
-              "text": "because the show starts soon",
+              "text": "the old red theatre",
               "reason": "question",
-              "answers": "why"
+              "answers": "what"
             },
             {
               "text": "a large marquee",
@@ -6424,9 +7974,9 @@
           ],
           "wrong": [
             {
-              "text": "the old red theatre",
+              "text": "because the show starts soon",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a large marquee",
@@ -6455,9 +8005,9 @@
           ],
           "wrong": [
             {
-              "text": "excitedly",
+              "text": "because the show starts soon",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "through the doors",
@@ -6486,14 +8036,14 @@
           ],
           "wrong": [
             {
-              "text": "excitedly",
+              "text": "the old red theatre",
               "reason": "question",
-              "answers": "how"
+              "answers": "what"
             },
             {
-              "text": "red",
+              "text": "a large marquee",
               "reason": "question",
-              "answers": "whatkind"
+              "answers": "what"
             }
           ]
         }
@@ -6534,10 +8084,10 @@
       "warnings": [
         "4 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 49
+      "order": 64
     },
     {
-      "id": "st_year5_places_037",
+      "id": "st_year5_places_052",
       "level": "year5",
       "topic": "places",
       "imageId": "img851",
@@ -6640,12 +8190,12 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because the old square draws big crowds",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "near the base of the monument",
+              "text": "on every side",
               "reason": "question"
             }
           ]
@@ -6701,9 +8251,9 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "because the old square draws big crowds",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
               "text": "in the middle of the square",
@@ -6731,14 +8281,14 @@
           ],
           "wrong": [
             {
-              "text": "quietly",
+              "text": "tall",
               "reason": "question",
-              "answers": "how"
+              "answers": "whatkind"
             },
             {
-              "text": "this historic landmark",
+              "text": "old",
               "reason": "question",
-              "answers": "what"
+              "answers": "whatkind"
             }
           ]
         }
@@ -6773,10 +8323,10 @@
       "warnings": [
         "5 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 50
+      "order": 65
     },
     {
-      "id": "st_year5_places_047",
+      "id": "st_year5_places_062",
       "level": "year5",
       "topic": "places",
       "imageId": "img853",
@@ -6888,9 +8438,8 @@
               "answers": "why"
             },
             {
-              "text": "during peak times",
-              "reason": "question",
-              "answers": "when"
+              "text": "at a busy station platform",
+              "reason": "question"
             }
           ]
         },
@@ -6914,13 +8463,14 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
+              "text": "because the train station is big",
               "reason": "question",
-              "answers": "how"
+              "answers": "why"
             },
             {
-              "text": "at a busy station platform",
-              "reason": "question"
+              "text": "during peak times",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -6975,14 +8525,13 @@
           ],
           "wrong": [
             {
-              "text": "tightly",
-              "reason": "question",
-              "answers": "how"
-            },
-            {
-              "text": "during peak times",
+              "text": "in the morning",
               "reason": "question",
               "answers": "when"
+            },
+            {
+              "text": "at a busy station platform",
+              "reason": "question"
             }
           ]
         },
@@ -7048,10 +8597,10 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 51
+      "order": 66
     },
     {
-      "id": "st_year5_places_013",
+      "id": "st_year5_places_028",
       "level": "year5",
       "topic": "places",
       "imageId": "img846",
@@ -7127,9 +8676,9 @@
           ],
           "wrong": [
             {
-              "text": "the bright cinema",
+              "text": "because a new film begins soon",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a ticket",
@@ -7193,8 +8742,9 @@
               "answers": "why"
             },
             {
-              "text": "at the cinema",
-              "reason": "question"
+              "text": "at the booth",
+              "reason": "question",
+              "answers": "where"
             }
           ]
         },
@@ -7218,9 +8768,9 @@
           ],
           "wrong": [
             {
-              "text": "the bright cinema",
+              "text": "because a new film begins soon",
               "reason": "question",
-              "answers": "what"
+              "answers": "why"
             },
             {
               "text": "a ticket",
@@ -7249,13 +8799,14 @@
           ],
           "wrong": [
             {
-              "text": "on a sunny day",
+              "text": "happily",
               "reason": "question",
-              "answers": "when"
+              "answers": "how"
             },
             {
-              "text": "at the cinema",
-              "reason": "question"
+              "text": "before the movie",
+              "reason": "question",
+              "answers": "when"
             }
           ]
         },
@@ -7279,9 +8830,9 @@
           ],
           "wrong": [
             {
-              "text": "the bright cinema",
+              "text": "happily",
               "reason": "question",
-              "answers": "what"
+              "answers": "how"
             },
             {
               "text": "a ticket",
@@ -7322,7 +8873,7 @@
       "warnings": [
         "6 slots - more than year5 would normally show at once (3)"
       ],
-      "order": 52
+      "order": 67
     }
   ]
 }
